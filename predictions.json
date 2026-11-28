@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:41:49.170Z",
+  "generated_at": "2026-11-28T23:42:01.212Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -118,21 +118,21 @@
         ],
         "SG": [
           "Grayson Allen",
-          "Liam McNeeley",
           "Michael Ajayi",
           "Kon Knueppel"
         ],
         "SF": [
-          "Tidjane Salaun"
+          "Royce O'Neale",
+          "Liam McNeeley"
         ],
         "PF": [
-          "Royce O'Neale",
-          "PJ Hall"
+          "Grant Williams",
+          "Tidjane Salaun"
         ],
         "C": [
-          "Grant Williams",
-          "Moussa Diabate",
-          "Hannes Steinbach"
+          "Hannes Steinbach",
+          "PJ Hall",
+          "Moussa Diabate"
         ]
       }
     },
