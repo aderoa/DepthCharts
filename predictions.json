@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:17:40.545Z",
+  "generated_at": "2026-11-28T22:17:47.512Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -983,25 +983,25 @@
       },
       "bench": {
         "PG": [
-          "Tre Johnson",
           "Carlton Carrington",
           "Reece Beekman"
         ],
         "SG": [
-          "Khris Middleton",
+          "Tre Johnson",
           "Tre Mann",
           "Jamir Watkins"
         ],
         "SF": [
+          "Khris Middleton",
           "Justin Champagnie"
         ],
         "PF": [
-          "Alex Sarr",
+          "Will Riley",
           "Anthony Gill",
           "Anthony Davis"
         ],
         "C": [
-          "Will Riley",
+          "Alex Sarr",
           "Felix Okpara",
           "Tristan Vukcevic"
         ]
