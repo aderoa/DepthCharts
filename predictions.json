@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:03:11.273Z",
+  "generated_at": "2026-11-28T22:17:04.365Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -708,14 +708,15 @@
     },
     "ORL": {
       "starters": {
-        "PG": "Jevon Carter",
-        "SG": "Jalen Suggs",
-        "SF": "Desmond Bane",
-        "PF": "Franz Wagner",
-        "C": "Wendell Carter Jr"
+        "PG": "Jalen Suggs",
+        "SG": "Desmond Bane",
+        "SF": "Franz Wagner",
+        "PF": "Wendell Carter Jr",
+        "C": "Goga Bitadze"
       },
       "bench": {
         "PG": [
+          "Jevon Carter",
           "Alex Morales",
           "Anthony Black",
           "Kevin Porter"
@@ -734,7 +735,6 @@
           "Paolo Banchero"
         ],
         "C": [
-          "Goga Bitadze",
           "Colin Castleton",
           "Izaiyah Nelson"
         ]
