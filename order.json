@@ -737,7 +737,7 @@
     "PG": [
       "Jalen Suggs",
       "Jevon Carter",
-      "Alex Morales",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Anthony Black",
@@ -745,21 +745,21 @@
     ],
     "SG": [
       "Desmond Bane",
-      "Jamal Cain",
+      "Alex Morales",
       "__SPACER__",
       "__SEPARATOR__",
       "Noah Penda"
     ],
     "SF": [
       "Franz Wagner",
-      "Tristan Da Silva",
+      "Jamal Cain",
       "Jase Richardson",
       "__SEPARATOR__",
       "Jonathan Isaac"
     ],
     "PF": [
       "Wendell Carter Jr",
-      "__SPACER__",
+      "Tristan Da Silva",
       "__SEPARATOR__",
       "Paolo Banchero"
     ],
