@@ -118,7 +118,6 @@
     "SG": [
       "Sion James",
       "Grayson Allen",
-      "Liam McNeeley",
       "Michael Ajayi",
       "__SEPARATOR__",
       "Kon Knueppel"
@@ -126,6 +125,8 @@
     "SF": [
       "Brandon Miller",
       "Tidjane Salaun",
+      "Liam McNeeley",
+      "__SPACER__",
       "__SPACER__"
     ],
     "PF": [
@@ -137,9 +138,10 @@
     "C": [
       "Ryan Kalkbrenner",
       "Grant Williams",
-      "Moussa Diabate",
       "Hannes Steinbach",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Moussa Diabate"
     ]
   },
   "CHI": {
