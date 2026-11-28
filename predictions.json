@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:01:06.375Z",
+  "generated_at": "2026-11-28T19:05:49.089Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -383,22 +383,22 @@
           "Tyrese Haliburton"
         ],
         "SG": [
-          "Quenton Jackson",
           "TJ McConnell"
         ],
         "SF": [
           "Obi Toppin",
           "Kobe Brown",
-          "Ben Sheppard"
+          "Quenton Jackson"
         ],
         "PF": [
           "Jalen Slawson",
           "Jarace Walker",
-          "Johnny Furphy"
+          "Ben Sheppard"
         ],
         "C": [
           "Jay Huff",
-          "Larry Nance Jr"
+          "Larry Nance Jr",
+          "Johnny Furphy"
         ]
       }
     },
