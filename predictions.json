@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:12:12.030Z",
+  "generated_at": "2026-11-28T23:22:54.359Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -138,7 +138,7 @@
     },
     "CHI": {
       "starters": {
-        "PG": "Josh Giddey",
+        "PG": "Tre Jones",
         "SG": "Buddy Hield",
         "SF": "Isaac Okoro",
         "PF": "Matas Buzelis",
@@ -146,12 +146,12 @@
       },
       "bench": {
         "PG": [
-          "Tre Jones",
-          "Jaylin Sellers"
+          "Dailyn Swain",
+          "Jaylin Sellers",
+          "Josh Giddey"
         ],
         "SG": [
           "Jordan Hawkins",
-          "Dailyn Swain",
           "Norman Powell"
         ],
         "SF": [
