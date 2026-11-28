@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:00:56.714Z",
+  "generated_at": "2026-11-28T18:01:06.375Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -105,7 +105,7 @@
     "CHA": {
       "starters": {
         "PG": "Coby White",
-        "SG": "Sion James",
+        "SG": "Grayson Allen",
         "SF": "Brandon Miller",
         "PF": "Naz Reid",
         "C": "Moussa Diabate"
@@ -117,14 +117,14 @@
           "Dennis Schroeder"
         ],
         "SG": [
+          "Sion James",
           "Liam McNeeley",
           "Michael Ajayi",
           "Kon Knueppel"
         ],
         "SF": [
           "Tidjane Salaun",
-          "Royce O'Neale",
-          "Grayson Allen"
+          "Royce O'Neale"
         ],
         "PF": [
           "Grant Williams",
