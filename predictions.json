@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:40:33.773Z",
+  "generated_at": "2026-11-28T23:08:33.714Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -108,7 +108,7 @@
         "SG": "Sion James",
         "SF": "Brandon Miller",
         "PF": "Naz Reid",
-        "C": "Moussa Diabate"
+        "C": "Ryan Kalkbrenner"
       },
       "bench": {
         "PG": [
@@ -131,7 +131,7 @@
           "PJ Hall"
         ],
         "C": [
-          "Ryan Kalkbrenner",
+          "Moussa Diabate",
           "Hannes Steinbach"
         ]
       }
