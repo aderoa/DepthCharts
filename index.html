@@ -357,6 +357,18 @@ function storageKeyForYear(year) {
   return STORAGE_KEY + '_' + year;
 }
 
+// order.json IS THE 2026-27 CHART, so the copy fetched from GitHub is the one
+// that view is drawn from. It used to be drawn from this browser's own
+// localStorage alone, which GitHub never refreshed: when the local write
+// failed or fell behind (a full store, another device, another tab) a move
+// that HAD reached order.json snapped back on the next reload -- Liam
+// McNeeley returned to SG while order.json had him at SF.
+const GH_KEY = storageKeyForYear('2026-27');
+// Set while a save has not yet reached GitHub; cleared when the push lands.
+// Only then is this browser's copy allowed to outrank the fetched one.
+const UNSYNCED_KEY = 'depthcharts_unsynced';
+function usesGHCache(key) { return key === STORAGE_KEY || key === GH_KEY; }
+
 const ADMIN_KEY = 'hoopsmatic2025';
 const GH_TOKEN_KEY = 'depthcharts_gh_token';
 const GH_REPO = 'aderoa/DepthCharts';
@@ -371,7 +383,7 @@ let ghSaveTimer = null;   // debounce timer for GitHub pushes
 let ghOrdersCache = null; // in-memory cache of the full orders object
 
 function loadAllOrders() {
-  if (_activeStorageKey === STORAGE_KEY && ghOrdersCache) return ghOrdersCache;
+  if (usesGHCache(_activeStorageKey) && ghOrdersCache) return ghOrdersCache;
   try { return JSON.parse(localStorage.getItem(_activeStorageKey)) || {}; }
   catch(e) { return {}; }
 }
@@ -380,18 +392,22 @@ function loadOrdersForYear(year) {
   // view is currently active -- used where a check needs a fixed season
   // (e.g. 2026-27) independent of navigation state.
   const key = storageKeyForYear(year);
-  if (key === STORAGE_KEY && ghOrdersCache) return ghOrdersCache;
+  if (usesGHCache(key) && ghOrdersCache) return ghOrdersCache;
   try { return JSON.parse(localStorage.getItem(key)) || {}; }
   catch(e) { return {}; }
 }
 function saveAllOrders(orders) {
-  if (_activeStorageKey === STORAGE_KEY) ghOrdersCache = orders;
-  try { localStorage.setItem(_activeStorageKey, JSON.stringify(orders)); } catch(e) {}
+  if (usesGHCache(_activeStorageKey)) ghOrdersCache = orders;
+  // A failed local write is no longer silent, and no longer matters to what
+  // is shown: the in-memory copy above is what the view reads.
+  try { localStorage.setItem(_activeStorageKey, JSON.stringify(orders)); }
+  catch(e) { console.warn('Depth chart order not written to this browser (storage full?):', e); }
   // Push to GitHub for whichever season is the actively-maintained one.
   // As of the 2026 offseason that's 2026-27, not the closed-out 2025-26
   // season -- order.json/predictions.json should always represent the
   // current operative depth chart, not a frozen historical one.
   if (isAdmin && _activeStorageKey === storageKeyForYear('2026-27')) {
+    try { localStorage.setItem(UNSYNCED_KEY, String(Date.now())); } catch(e) {}
     clearTimeout(ghSaveTimer);
     ghSaveTimer = setTimeout(async () => {
       await pushToGitHub(orders);
@@ -472,6 +488,21 @@ async function fetchFromGitHub() {
     // Update localStorage and cache
     ghOrdersCache = orders;
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(orders)); } catch(e) {}
+    // The 2026-27 view follows GitHub too -- unless this browser holds a save
+    // that never got there (the tab was closed inside the two-second delay,
+    // or the push failed). Then its copy is kept and said to be unsynced, so
+    // the move is not lost; "Push" sends it.
+    let unsynced = null;
+    try {
+      if (localStorage.getItem(UNSYNCED_KEY)) unsynced = JSON.parse(localStorage.getItem(GH_KEY));
+    } catch(e) {}
+    if (unsynced && Object.keys(unsynced).length) {
+      ghOrdersCache = unsynced;
+      console.warn('This browser has depth chart changes that never reached GitHub; showing them. Use Push to send.');
+      setTimeout(() => { try { showSaveStatus('error'); } catch(e) {} }, 1500);
+    } else {
+      try { localStorage.setItem(GH_KEY, JSON.stringify(orders)); } catch(e) {}
+    }
     console.log('Loaded order.json from GitHub (SHA: ' + ghSHA.slice(0,7) + ')');
     return orders;
   } catch(e) {
@@ -509,6 +540,7 @@ async function pushToGitHub(orders) {
     if (!resp.ok) throw new Error(`GitHub PUT ${resp.status}`);
     const data = await resp.json();
     ghSHA = data.content.sha;
+    try { localStorage.removeItem(UNSYNCED_KEY); } catch(e) {}
     showSaveStatus('github');
     console.log('Pushed order.json to GitHub (SHA: ' + ghSHA.slice(0,7) + ')');
   } catch(e) {
@@ -2786,9 +2818,7 @@ async function copyEliminatedExport() {
   // Ensure projected draft picks are loaded before building the export.
   if (!draftLoaded) { try { await fetchDraftPicks(); } catch(e) {} }
   // Load orders from 26-27 storage (independent from current DOM which shows 25-26)
-  const key2627 = storageKeyForYear('2026-27');
-  let savedOrders = {};
-  try { savedOrders = JSON.parse(localStorage.getItem(key2627)) || {}; } catch(e) {}
+  let savedOrders = loadOrdersForYear('2026-27');
   
   // Build team orders: use saved 26-27 order, fall back to main order, fall back to default
   const mainOrders = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
@@ -2857,9 +2887,7 @@ async function copyEliminatedHalf(half) {
 
   // Load 2026-27 saved orders from localStorage, falling back to main
   // (2025-26) order, then to a default position-grouped order.
-  const key2627 = storageKeyForYear('2026-27');
-  let savedOrders = {};
-  try { savedOrders = JSON.parse(localStorage.getItem(key2627)) || {}; } catch (e) {}
+  let savedOrders = loadOrdersForYear('2026-27');
   const mainOrders = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
   const positions = ['PG', 'SG', 'SF', 'PF', 'C'];
   const teamOrders = {};
@@ -2926,8 +2954,7 @@ async function copyFutureYearExport(year, startIdx, endIdx) {
   // admin charts aren't rendered). Without this they'd fall to default order
   // only; with it, any drag-drop the user did on the 2026-27 view is honored.
   try {
-    const k = storageKeyForYear(year);
-    const saved = JSON.parse(localStorage.getItem(k) || '{}');
+    const saved = loadOrdersForYear(year);
     for (const ab in saved) { if (!teamOrders[ab]) teamOrders[ab] = saved[ab]; }
   } catch(e) {}
   
@@ -2966,8 +2993,7 @@ async function copyFutureYearHalf(year, half) {
   if (!draftLoaded) { try { await fetchDraftPicks(); } catch(e) {} }
   const teamSlice = half === 'first' ? NBA_TEAMS.slice(0, 15) : NBA_TEAMS.slice(15, 30);
 
-  let savedOrders = {};
-  try { savedOrders = JSON.parse(localStorage.getItem(storageKeyForYear(year))) || {}; } catch (e) {}
+  let savedOrders = loadOrdersForYear(year);
   const mainOrders = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
   const positions = ['PG', 'SG', 'SF', 'PF', 'C'];
   const teamOrders = {};
@@ -3064,7 +3090,7 @@ function generateFutureYearExportHTML(teamOrders, teamList, year, endThreshold) 
       let savedOrder = null;
       try {
         const k = (typeof storageKeyForYear === 'function') ? storageKeyForYear(year) : null;
-        if (k) { const s = JSON.parse(localStorage.getItem(k) || '{}'); savedOrder = s[team.abbrev] || null; }
+        if (k) { const s = loadOrdersForYear(year); savedOrder = s[team.abbrev] || null; }
       } catch(e) {}
       if (savedOrder) {
         order = savedOrder;
