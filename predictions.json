@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:08:33.714Z",
+  "generated_at": "2026-11-28T23:08:42.208Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -476,7 +476,7 @@
         "SG": "Cedric Coward",
         "SF": "Jaylen Wells",
         "PF": "Kris Murray",
-        "C": "Zach Edey"
+        "C": "Quinten Post"
       },
       "bench": {
         "PG": [
@@ -499,7 +499,7 @@
           "Jerami Grant"
         ],
         "C": [
-          "Quinten Post",
+          "Zach Edey",
           "Lawson Lovering",
           "Isaiah Stewart"
         ]
