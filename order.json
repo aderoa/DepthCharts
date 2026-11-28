@@ -1012,8 +1012,8 @@
   "WAS": {
     "PG": [
       "Trae Young",
-      "__SPACER__",
       "Carlton Carrington",
+      "__SPACER__",
       "__SEPARATOR__",
       "Reece Beekman"
     ],
@@ -1027,6 +1027,7 @@
     "SF": [
       "AJ Dybantsa",
       "Khris Middleton",
+      "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
@@ -1034,13 +1035,12 @@
       "Bilal Coulibaly",
       "Will Riley",
       "Anthony Gill",
-      "__SPACER__",
       "__SEPARATOR__",
       "Anthony Davis"
     ],
     "C": [
-      "Deandre Ayton",
       "Alex Sarr",
+      "Deandre Ayton",
       "Felix Okpara",
       "__SEPARATOR__",
       "Tristan Vukcevic"
