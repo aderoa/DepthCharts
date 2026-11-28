@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:42:01.212Z",
+  "generated_at": "2026-11-28T23:42:06.539Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -122,16 +122,16 @@
           "Kon Knueppel"
         ],
         "SF": [
-          "Royce O'Neale",
+          "Tidjane Salaun",
           "Liam McNeeley"
         ],
         "PF": [
-          "Grant Williams",
-          "Tidjane Salaun"
+          "Royce O'Neale",
+          "PJ Hall"
         ],
         "C": [
+          "Grant Williams",
           "Hannes Steinbach",
-          "PJ Hall",
           "Moussa Diabate"
         ]
       }
