@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:17:18.660Z",
+  "generated_at": "2026-11-28T22:17:40.545Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -978,7 +978,7 @@
         "PG": "Trae Young",
         "SG": "Kyshawn George",
         "SF": "AJ Dybantsa",
-        "PF": "Alex Sarr",
+        "PF": "Bilal Coulibaly",
         "C": "Deandre Ayton"
       },
       "bench": {
@@ -988,15 +988,15 @@
           "Reece Beekman"
         ],
         "SG": [
-          "Bilal Coulibaly",
+          "Khris Middleton",
           "Tre Mann",
           "Jamir Watkins"
         ],
         "SF": [
-          "Khris Middleton",
           "Justin Champagnie"
         ],
         "PF": [
+          "Alex Sarr",
           "Anthony Gill",
           "Anthony Davis"
         ],
