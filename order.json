@@ -118,7 +118,7 @@
     "SG": [
       "Sion James",
       "Grayson Allen",
-      "__SPACER__",
+      "Liam McNeeley",
       "Michael Ajayi",
       "__SEPARATOR__",
       "Kon Knueppel"
@@ -126,7 +126,6 @@
     "SF": [
       "Brandon Miller",
       "Tidjane Salaun",
-      "Liam McNeeley",
       "__SPACER__"
     ],
     "PF": [
@@ -138,10 +137,9 @@
     "C": [
       "Ryan Kalkbrenner",
       "Grant Williams",
+      "Moussa Diabate",
       "Hannes Steinbach",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Moussa Diabate"
+      "__SPACER__"
     ]
   },
   "CHI": {
@@ -392,8 +390,8 @@
     ],
     "SG": [
       "Kelly Oubre",
-      "Kobe Brown",
       "__SPACER__",
+      "Kobe Brown",
       "__SEPARATOR__",
       "TJ McConnell"
     ],
@@ -415,6 +413,7 @@
       "Ivica Zubac",
       "Jay Huff",
       "Larry Nance Jr",
+      "__SEPARATOR__",
       "Johnny Furphy"
     ]
   },
