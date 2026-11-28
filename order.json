@@ -1014,7 +1014,6 @@
       "Trae Young",
       "Tre Johnson",
       "Carlton Carrington",
-      "__SPACER__",
       "__SEPARATOR__",
       "Reece Beekman"
     ],
@@ -1028,17 +1027,20 @@
     "SF": [
       "AJ Dybantsa",
       "Khris Middleton",
+      "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
-      "Anthony Davis",
-      "Will Riley",
-      "Anthony Gill"
+      "Alex Sarr",
+      "Anthony Gill",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Anthony Davis"
     ],
     "C": [
-      "Alex Sarr",
       "Deandre Ayton",
+      "Will Riley",
       "Felix Okpara",
       "__SEPARATOR__",
       "Tristan Vukcevic"
