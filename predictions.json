@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:11:17.998Z",
+  "generated_at": "2026-11-28T18:00:53.150Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -360,12 +360,12 @@
         ],
         "PF": [
           "Tari Eason",
-          "Oscar Tshiebwe",
           "Quadir Copeland"
         ],
         "C": [
-          "Steven Adams",
-          "Clint Capela"
+          "Clint Capela",
+          "Oscar Tshiebwe",
+          "Steven Adams"
         ]
       }
     },
