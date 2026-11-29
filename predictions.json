@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:36:49.611Z",
+  "generated_at": "2026-11-29T21:36:54.479Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -721,24 +721,24 @@
       "bench": {
         "PG": [
           "Jevon Carter",
+          "Alex Morales",
           "Kevin Porter"
         ],
         "SG": [
           "Jamal Cain",
-          "Alex Morales",
           "Jase Richardson",
           "Noah Penda"
         ],
         "SF": [
+          "Tristan Da Silva",
           "Jonathan Isaac"
         ],
         "PF": [
-          "Tristan Da Silva",
+          "Nikola Vucevic",
           "Paolo Banchero"
         ],
         "C": [
           "Goga Bitadze",
-          "Nikola Vucevic",
           "Colin Castleton",
           "Izaiyah Nelson"
         ]
