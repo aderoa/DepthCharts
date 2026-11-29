@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:28:30.644Z",
+  "generated_at": "2026-11-29T20:40:10.617Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -512,7 +512,7 @@
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
         "SF": "Pelle Larsson",
-        "PF": "Giannis Antetokounmpo",
+        "PF": "Bobby Portis",
         "C": "Bam Adebayo"
       },
       "bench": {
@@ -530,11 +530,11 @@
           "Keshad Johnson"
         ],
         "PF": [
+          "Giannis Antetokounmpo",
           "Simone Fontecchio",
           "Nikola Jovic"
         ],
         "C": [
-          "Bobby Portis",
           "Nick Richards",
           "Vladislav Goldin"
         ]
