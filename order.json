@@ -564,7 +564,6 @@
       "Ryan Rollins",
       "Brayden Burries",
       "Kasparas Jakucionis",
-      "__SPACER__",
       "Kam Jones"
     ],
     "SG": [
@@ -575,17 +574,18 @@
     ],
     "SF": [
       "Jaime Jaquez",
-      "Ousmane Dieng",
-      "AJ Green"
+      "AJ Green",
+      "__SPACER__"
     ],
     "PF": [
       "Kyle Kuzma",
-      "Nate Ament",
+      "Ousmane Dieng",
       "Pete Nance",
       "__SPACER__"
     ],
     "C": [
       "Kel'el Ware",
+      "Nate Ament",
       "Bogoljub Markovic",
       "Jericho Sims",
       "__SPACER__",
