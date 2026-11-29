@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:37:20.364Z",
+  "generated_at": "2026-11-29T01:37:24.732Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -699,11 +699,11 @@
         ],
         "PF": [
           "Kenrich Williams",
-          "Josh Dix",
           "Jaylin Williams",
           "Chet Holmgren"
         ],
         "C": [
+          "Josh Dix",
           "Aday Mara",
           "Thomas Sorber"
         ]
