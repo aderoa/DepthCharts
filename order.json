@@ -431,7 +431,7 @@
     "SG": [
       "Derrick Jones",
       "Kris Dunn",
-      "Gradey Dick",
+      "__SPACER__",
       "Jalen Pickett",
       "__SEPARATOR__",
       "Jordan Miller"
@@ -439,20 +439,20 @@
     "SF": [
       "Brandon Ingram",
       "Max Strus",
-      "Nick Martinelli",
+      "Gradey Dick",
       "__SPACER__"
     ],
     "PF": [
       "Rui Hachimura",
       "Kobe Sanders",
-      "Baba Miller",
+      "Nick Martinelli",
       "__SPACER__"
     ],
     "C": [
       "Brook Lopez",
-      "Yanic Konan Niederhauser",
       "Isaiah Jackson",
-      "__SPACER__"
+      "Baba Miller",
+      "Yanic Konan Niederhauser"
     ]
   },
   "LAL": {
