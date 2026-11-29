@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:07:50.663Z",
+  "generated_at": "2026-11-29T21:21:57.533Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -812,7 +812,7 @@
     },
     "POR": {
       "starters": {
-        "PG": "Jrue Holiday",
+        "PG": "Ja Morant",
         "SG": "Sidy Cissoko",
         "SF": "Toumani Camara",
         "PF": "Deni Avdija",
@@ -820,21 +820,21 @@
       },
       "bench": {
         "PG": [
-          "Scoot Henderson",
-          "Damian Lillard",
-          "Ja Morant"
+          "Jrue Holiday",
+          "Damian Lillard"
         ],
         "SG": [
-          "Jayson Kent",
+          "Scoot Henderson",
           "John Tonje",
           "Shaedon Sharpe"
         ],
         "SF": [
-          "Micah Potter",
+          "Jayson Kent",
           "Vit Krejci"
         ],
         "PF": [
           "Robert Williams",
+          "Micah Potter",
           "Chris Youngblood"
         ],
         "C": [
