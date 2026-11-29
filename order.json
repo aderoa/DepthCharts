@@ -394,13 +394,12 @@
     ],
     "SG": [
       "Kelly Oubre",
-      "Obi Toppin",
+      "Jarace Walker",
       "__SPACER__"
     ],
     "SF": [
       "Aaron Nesmith",
-      "Jarace Walker",
-      "__SPACER__",
+      "Obi Toppin",
       "Kobe Brown",
       "__SEPARATOR__",
       "Quenton Jackson"
@@ -408,6 +407,7 @@
     "PF": [
       "Pascal Siakam",
       "Jalen Slawson",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ben Sheppard"
     ],
