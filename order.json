@@ -679,11 +679,11 @@
       "Landry Shamet",
       "Jose Alvarado",
       "Tyler Nickel",
-      "__SEPARATOR__",
-      "Jordan Clarkson"
+      "__SEPARATOR__"
     ],
     "SF": [
       "Mikal Bridges",
+      "Jordan Clarkson",
       "__SPACER__",
       "Dalton Knecht",
       "__SEPARATOR__",
@@ -691,8 +691,8 @@
     ],
     "PF": [
       "Josh Hart",
-      "__SPACER__",
-      "Pacome Dadiet"
+      "Pacome Dadiet",
+      "__SPACER__"
     ],
     "C": [
       "Karl-Anthony Towns",
