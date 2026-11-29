@@ -635,35 +635,32 @@
       "Jeremiah Fears",
       "Jaron Pierre",
       "AJ Johnson",
-      "__SPACER__",
       "__SEPARATOR__",
       "Dejounte Murray"
     ],
     "SG": [
       "Herb Jones",
       "Jordan Poole",
-      "Bryce McGowens",
-      "__SPACER__"
+      "Bryce McGowens"
     ],
     "SF": [
       "Trey Murphy",
       "Trendon Watford",
       "Julian Reese",
-      "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
     ],
     "PF": [
-      "Zion Williamson",
       "Saddiq Bey",
-      "Karlo Matkovic",
-      "Malik Dia"
+      "Derik Queen",
+      "Malik Dia",
+      "__SEPARATOR__",
+      "Zion Williamson"
     ],
     "C": [
       "Yves Missi",
-      "Derik Queen",
-      "DeAndre Jordan",
-      "__SPACER__"
+      "Karlo Matkovic",
+      "DeAndre Jordan"
     ]
   },
   "NYK": {
