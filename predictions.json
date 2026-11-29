@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:48:40.818Z",
+  "generated_at": "2026-11-29T00:35:46.496Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -218,7 +218,8 @@
         ],
         "SG": [
           "Max Christie",
-          "Sergio De Larrea"
+          "Sergio De Larrea",
+          "Vsevolod Ishchenko"
         ],
         "SF": [
           "Naji Marshall",
@@ -322,7 +323,8 @@
         ],
         "SF": [
           "Georges Niang",
-          "Jimmy Butler"
+          "Jimmy Butler",
+          "Lajae Jones"
         ],
         "PF": [
           "Gui Santos",
@@ -379,11 +381,11 @@
       },
       "bench": {
         "PG": [
-          "TJ McConnell",
           "Braden Smith",
           "Tyrese Haliburton"
         ],
         "SG": [
+          "TJ McConnell",
           "Kobe Brown"
         ],
         "SF": [
@@ -597,7 +599,8 @@
         "PF": [
           "Trey Lyles",
           "Johni Broome",
-          "Jaylen Clark"
+          "Jaylen Clark",
+          "Trey Kaufman-Renn"
         ],
         "C": [
           "Joan Beringer",
@@ -687,7 +690,8 @@
         ],
         "SG": [
           "Brooks Barnhizer",
-          "Cason Wallace"
+          "Cason Wallace",
+          "Otega Oweh"
         ],
         "SF": [
           "Jared McCain",
