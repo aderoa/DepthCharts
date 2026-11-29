@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:18:36.573Z",
+  "generated_at": "2026-11-29T22:18:45.755Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -982,7 +982,7 @@
         "PG": "Trae Young",
         "SG": "Kyshawn George",
         "SF": "AJ Dybantsa",
-        "PF": "Bilal Coulibaly",
+        "PF": "Anthony Davis",
         "C": "Alex Sarr"
       },
       "bench": {
@@ -1000,9 +1000,9 @@
           "Justin Champagnie"
         ],
         "PF": [
+          "Bilal Coulibaly",
           "Will Riley",
-          "Anthony Gill",
-          "Anthony Davis"
+          "Anthony Gill"
         ],
         "C": [
           "Deandre Ayton",
