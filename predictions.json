@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:49:25.017Z",
+  "generated_at": "2026-11-29T21:07:27.713Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -420,21 +420,21 @@
         ],
         "SG": [
           "Kris Dunn",
-          "Gradey Dick",
           "Jalen Pickett",
           "Jordan Miller"
         ],
         "SF": [
           "Max Strus",
-          "Nick Martinelli"
+          "Gradey Dick"
         ],
         "PF": [
           "Kobe Sanders",
-          "Baba Miller"
+          "Nick Martinelli"
         ],
         "C": [
-          "Yanic Konan Niederhauser",
-          "Isaiah Jackson"
+          "Isaiah Jackson",
+          "Baba Miller",
+          "Yanic Konan Niederhauser"
         ]
       }
     },
