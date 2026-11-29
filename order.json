@@ -989,23 +989,27 @@
       "Keyonte George",
       "Brice Sensabaugh",
       "Isaiah Collier",
-      "Kobe Bufkin"
+      "__SPACER__"
     ],
     "SG": [
       "Darryn Peterson",
       "Josh Okogie",
-      "Harrison Ingram"
+      "Kobe Bufkin",
+      "__SPACER__"
     ],
     "SF": [
       "Ace Bailey",
       "Kyle Filipowski",
-      "Jonas Aidoo",
+      "Harrison Ingram",
+      "__SPACER__",
       "__SEPARATOR__",
       "Sviatoslav Mykhailiuk"
     ],
     "PF": [
       "Josh Green",
       "Mo Bamba",
+      "Jonas Aidoo",
+      "__SPACER__",
       "__SEPARATOR__",
       "Lauri Markkanen"
     ],
@@ -1013,6 +1017,7 @@
       "Jusuf Nurkic",
       "Jaxson Hayes",
       "Tony Bradley",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jaren Jackson Jr"
     ]
