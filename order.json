@@ -1026,7 +1026,6 @@
       "Trae Young",
       "Tre Johnson",
       "Carlton Carrington",
-      "__SPACER__",
       "__SEPARATOR__",
       "Reece Beekman"
     ],
@@ -1034,7 +1033,6 @@
       "Kyshawn George",
       "Bilal Coulibaly",
       "Tre Mann",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
@@ -1042,23 +1040,20 @@
       "AJ Dybantsa",
       "Khris Middleton",
       "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
       "Anthony Davis",
       "Will Riley",
-      "Anthony Gill"
+      "Anthony Gill",
+      "Felix Okpara"
     ],
     "C": [
       "Alex Sarr",
       "Deandre Ayton",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Felix Okpara",
       "Tristan Vukcevic"
     ]
   }
