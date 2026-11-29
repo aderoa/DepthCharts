@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:37:44.475Z",
+  "generated_at": "2026-11-29T17:48:15.553Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -666,12 +666,11 @@
           "Dalton Knecht",
           "OG Anunoby"
         ],
-        "PF": [
-          "Mohamed Diawara"
-        ],
+        "PF": [],
         "C": [
-          "Andre Drummond",
-          "James Wiseman"
+          "James Wiseman",
+          "Mohamed Diawara",
+          "Andre Drummond"
         ]
       }
     },
@@ -691,7 +690,8 @@
         "SG": [
           "Jared McCain",
           "Brooks Barnhizer",
-          "Cason Wallace"
+          "Cason Wallace",
+          "Otega Oweh"
         ],
         "SF": [
           "Nique Clifford",
