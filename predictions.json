@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:37:24.732Z",
+  "generated_at": "2026-11-29T01:37:44.475Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -561,10 +561,10 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Pete Nance",
           "Jaime Jaquez"
         ],
         "PF": [
+          "Pete Nance",
           "Jericho Sims",
           "Kyle Kuzma"
         ],
