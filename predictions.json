@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:21:57.533Z",
+  "generated_at": "2026-11-29T21:28:21.506Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -523,14 +523,14 @@
         ],
         "SG": [
           "Myron Gardner",
-          "Tim Hardaway Jr"
-        ],
-        "SF": [
-          "Andrew Wiggins",
           "Keshad Johnson"
         ],
+        "SF": [
+          "Tim Hardaway Jr",
+          "Simone Fontecchio"
+        ],
         "PF": [
-          "Simone Fontecchio",
+          "Andrew Wiggins",
           "Nikola Jovic"
         ],
         "C": [
