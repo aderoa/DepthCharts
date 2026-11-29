@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:49:21.523Z",
+  "generated_at": "2026-11-29T20:49:25.017Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -963,12 +963,12 @@
         "SF": [
           "Josh Okogie",
           "Jonas Aidoo",
-          "Sviatoslav Mykhailiuk",
-          "Lauri Markkanen"
+          "Sviatoslav Mykhailiuk"
         ],
         "PF": [
           "Kyle Filipowski",
-          "Mo Bamba"
+          "Mo Bamba",
+          "Lauri Markkanen"
         ],
         "C": [
           "Jaxson Hayes",
