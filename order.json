@@ -739,41 +739,36 @@
   },
   "ORL": {
     "PG": [
+      "Jalen Suggs",
       "Anthony Black",
-      "Jevon Carter",
-      "Alex Morales",
       "__SPACER__",
+      "Alex Morales",
       "__SEPARATOR__",
       "Kevin Porter"
     ],
     "SG": [
-      "Jalen Suggs",
-      "Jamal Cain",
-      "__SPACER__",
+      "Desmond Bane",
+      "Jevon Carter",
       "Jase Richardson",
       "__SEPARATOR__",
       "Noah Penda"
     ],
     "SF": [
-      "Desmond Bane",
-      "Tristan Da Silva",
-      "__SPACER__",
+      "Franz Wagner",
+      "Jamal Cain",
       "__SPACER__",
       "__SEPARATOR__",
       "Jonathan Isaac"
     ],
     "PF": [
-      "Franz Wagner",
-      "Nikola Vucevic",
-      "__SPACER__",
-      "__SPACER__",
+      "Wendell Carter Jr",
+      "Tristan Da Silva",
       "__SEPARATOR__",
       "Paolo Banchero"
     ],
     "C": [
-      "Wendell Carter Jr",
       "Goga Bitadze",
-      "__SPACER__",
+      "Nikola Vucevic",
       "Colin Castleton",
       "__SEPARATOR__",
       "Izaiyah Nelson"
