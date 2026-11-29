@@ -987,30 +987,25 @@
   "UTA": {
     "PG": [
       "Keyonte George",
+      "Brice Sensabaugh",
       "Isaiah Collier",
       "Kobe Bufkin"
     ],
     "SG": [
       "Darryn Peterson",
-      "Brice Sensabaugh",
-      "Harrison Ingram",
-      "__SPACER__"
+      "Josh Okogie",
+      "Harrison Ingram"
     ],
     "SF": [
       "Ace Bailey",
-      "Josh Okogie",
+      "Kyle Filipowski",
       "Jonas Aidoo",
-      "__SPACER__",
       "__SEPARATOR__",
       "Sviatoslav Mykhailiuk"
     ],
     "PF": [
       "Josh Green",
-      "Kyle Filipowski",
       "Mo Bamba",
-      "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Lauri Markkanen"
     ],
@@ -1018,6 +1013,7 @@
       "Jusuf Nurkic",
       "Jaxson Hayes",
       "Tony Bradley",
+      "__SEPARATOR__",
       "Jaren Jackson Jr"
     ]
   },
