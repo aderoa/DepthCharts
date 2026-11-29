@@ -1050,45 +1050,39 @@ function applyInjuriesJSON(injuries, jsonTime) {
     p.colorCode = base;
   }
 
-  // Priority: injuries_latest (instant, written by Injuries admin on every change)
-  // Fallback: injuries.json + injuries_modifications (legacy path)
-  let latest = {}, latestAt = 0, hadLive = false;
-  try {
-    latestAt = Number(localStorage.getItem('injuries_latest_at')) || 0;
-    const live = localStorage.getItem('injuries_latest');
-    if (live) {
-      latest = JSON.parse(live);
-      hadLive = true;
-    }
-  } catch(e) {}
-
-  // THE NEWER OF THE TWO WINS. injuries_latest used to win always, with
-  // nothing to say how old it was -- so in a browser where the Injuries admin
-  // had stopped writing it (a full store), or was not the one being used
-  // (the report edited on another device), statuses froze at whatever it last
-  // held while injuries.json moved on. jsonTime is when the published file
-  // last changed (its Last-Modified); injuries_latest_at is when this
-  // browser's copy was written (Injuries admin v2.6.2). The local copy keeps
-  // its purpose -- an edit shows here before GitHub Pages has republished --
-  // but only while it really is the newer one. A copy with no time is older.
-  const jsonWins = !!(injuries && injuries.length && jsonTime && latestAt < jsonTime);
-  if (jsonWins) latest = {};
-
-  // If no injuries_latest, build from JSON + modifications (legacy)
-  if (!Object.keys(latest).length) {
-    if (injuries && injuries.length) {
-      for (const e of injuries) latest[e.player] = { status: e.status, injury: e.injury || '' };
-    }
+  // THE PUBLISHED FILE IS THE TRUTH; THIS BROWSER ONLY ADDS WHAT IS TOO NEW
+  // TO BE IN IT YET.
+  //
+  // The copy the Injuries admin leaves in localStorage (injuries_latest) used
+  // to win outright, with nothing to say how old it was -- in a browser where
+  // it had stopped being rewritten, or was never the one being edited, the
+  // statuses froze. Letting whichever was newer win fixed that and broke the
+  // other end: Pages republishes a minute or more after a push and pushes
+  // queue, so an older push landing made the file "newer" than an edit it did
+  // not contain yet, and the edit disappeared until its own push arrived.
+  //
+  // So: injuries.json first, always. Over it, only the players the Injuries
+  // admin (v2.6.3) lists in injuries_recent as edited in this browser within
+  // the last RECENT_MS -- long enough for Pages to catch up, short enough
+  // that a stale copy cannot outlive it.
+  const RECENT_MS = 15 * 60 * 1000;
+  let latest = {};
+  if (injuries && injuries.length) {
+    for (const e of injuries) latest[e.player] = { status: e.status, injury: e.injury || '' };
     try {
-      // Unsaved edits from this browser, only where there is no dated local
-      // copy at all to have been outranked (the pre-v2.6.2 path).
-      const saved = (jsonWins && (hadLive || latestAt)) ? null : localStorage.getItem('injuries_modifications');
-      if (saved) {
-        const mods = JSON.parse(saved);
-        for (const [name, mod] of Object.entries(mods)) {
-          latest[name] = { status: mod.status, injury: mod.injury || '' };
+      const recent = JSON.parse(localStorage.getItem('injuries_recent')) || {};
+      const now = Date.now();
+      for (const [name, r] of Object.entries(recent)) {
+        if (r && r.at && now - r.at >= 0 && now - r.at < RECENT_MS) {
+          latest[name] = { status: r.status, injury: r.injury || '' };
         }
       }
+    } catch(e) {}
+  } else {
+    // The file could not be read: the browser's own copy is better than nothing.
+    try {
+      const live = localStorage.getItem('injuries_latest');
+      if (live) latest = JSON.parse(live) || {};
     } catch(e) {}
   }
 
