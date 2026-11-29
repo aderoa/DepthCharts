@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:48:22.286Z",
+  "generated_at": "2026-11-29T17:48:27.461Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -653,15 +653,15 @@
       "bench": {
         "PG": [
           "Tyler Kolek",
-          "Jaden Akins",
-          "Miles McBride"
+          "Jaden Akins"
         ],
         "SG": [
+          "Miles McBride",
           "Jose Alvarado",
-          "Tyler Nickel",
-          "Jordan Clarkson"
+          "Tyler Nickel"
         ],
         "SF": [
+          "Jordan Clarkson",
           "Dalton Knecht",
           "OG Anunoby"
         ],
