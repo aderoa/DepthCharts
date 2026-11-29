@@ -794,6 +794,34 @@ const TV_CSV_URL = SHEETS_PROXY + '/api/sheet?tab=Sheet3';
 const ROSTER_CSV_URL = SHEETS_PROXY + '/api/sheet?tab=Sheet1';
 const CONTRACTS_CSV_URL = SHEETS_PROXY + '/api/sheet?tab=Sheet6';
 const INJURIES_JSON_URL = 'https://aderoa.github.io/Injuries/injuries.json';
+// THE FILE AS IT IS IN THE REPO, NOT AS PAGES LAST PUBLISHED IT.
+//
+// GitHub Pages republishes a minute or more after each push, and every status
+// change is a push: on a busy night the builds queue and the published
+// injuries.json runs several minutes behind the report. The repository itself
+// has the new file the moment the push lands. So with a GitHub token in this
+// browser (the admin's, the one that saves the orders) the file is read
+// straight from the repo through the API; without one, or if that fails for
+// any reason, from Pages as before.
+const INJURIES_API_URL = 'https://api.github.com/repos/aderoa/Injuries/contents/injuries.json';
+async function fetchInjuriesJSON() {
+  let token = '';
+  try { token = localStorage.getItem(GH_TOKEN_KEY) || ''; } catch(e) {}
+  if (token) {
+    try {
+      const r = await fetch(INJURIES_API_URL + '?t=' + Date.now(), {
+        headers: { 'Authorization': `token ${token}`, 'Accept': 'application/vnd.github.raw' },
+        cache: 'no-store'
+      });
+      if (r.ok) {
+        const j = await r.json();
+        if (Array.isArray(j) && j.length) return j;
+      }
+    } catch(e) {}
+  }
+  const r = await fetch(INJURIES_JSON_URL + '?t=' + Date.now());
+  return r.ok ? await r.json() : null;
+}
 
 let allPlayers = [], tradeValueMap = new Map(), draggedElement = null, draftLoaded = false;
 let OFFSEASON_MOVES = [], _movesLoaded = false;
@@ -2493,7 +2521,7 @@ async function renderExportView(exportParam, withHeadshots) {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR && cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ijR = await fetch(INJURIES_JSON_URL + '?t=' + Date.now()); if (ijR.ok) applyInjuriesJSON(await ijR.json(), Date.parse(ijR.headers.get('last-modified') || '') || 0); } catch(e) {}
+    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
     // Fetch projected draft picks (offseason export only needs them, but cheap).
     await fetchDraftPicks();
 
@@ -3324,7 +3352,7 @@ async function autoRefreshData() {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ijR = await fetch(INJURIES_JSON_URL + '?t=' + Date.now()); if (ijR.ok) applyInjuriesJSON(await ijR.json(), Date.parse(ijR.headers.get('last-modified') || '') || 0); } catch(e) {}
+    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
     await fetchDraftPicks(true);   // re-inject drafted players (roster parse wiped them) + pick up new picks
     renderStaleWarningBanner(detectStaleDepthChartEntries(allPlayers, loadAllOrders()));
     // Re-render current view (stay on future year if active)
@@ -3353,7 +3381,7 @@ async function manualRefresh(btn) {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ijR = await fetch(INJURIES_JSON_URL + '?t=' + Date.now()); if (ijR.ok) applyInjuriesJSON(await ijR.json(), Date.parse(ijR.headers.get('last-modified') || '') || 0); } catch(e) {}
+    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
     await fetchDraftPicks(true);   // re-inject drafted players (roster parse wiped them) + pick up new picks
     renderStaleWarningBanner(detectStaleDepthChartEntries(allPlayers, loadAllOrders()));
     // Re-render current view (stay on future year if active)
@@ -3467,7 +3495,7 @@ async function init() {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR && cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) { console.warn('Contracts parse error:', e); } }
-    try { const ijR = await fetch(INJURIES_JSON_URL + '?t=' + Date.now()); if (ijR.ok) applyInjuriesJSON(await ijR.json(), Date.parse(ijR.headers.get('last-modified') || '') || 0); } catch(e) { console.warn('Injuries JSON unavailable:', e); }
+    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) { console.warn('Injuries JSON unavailable:', e); }
     await fetchDraftPicks(isAdmin);
     document.getElementById('loading').style.display = 'none';
     if (isAdmin && teamParam) {
