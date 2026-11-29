@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:48:15.553Z",
+  "generated_at": "2026-11-29T17:48:22.286Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -662,11 +662,12 @@
           "Jordan Clarkson"
         ],
         "SF": [
-          "Pacome Dadiet",
           "Dalton Knecht",
           "OG Anunoby"
         ],
-        "PF": [],
+        "PF": [
+          "Pacome Dadiet"
+        ],
         "C": [
           "James Wiseman",
           "Mohamed Diawara",
