@@ -1033,6 +1033,8 @@
     "SG": [
       "Kyshawn George",
       "Tre Mann",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
@@ -1040,21 +1042,23 @@
       "AJ Dybantsa",
       "Khris Middleton",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
+      "Anthony Davis",
       "Bilal Coulibaly",
       "Will Riley",
-      "Anthony Gill",
-      "__SEPARATOR__",
-      "Anthony Davis"
+      "Anthony Gill"
     ],
     "C": [
       "Alex Sarr",
       "Deandre Ayton",
-      "Felix Okpara",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Felix Okpara",
       "Tristan Vukcevic"
     ]
   }
