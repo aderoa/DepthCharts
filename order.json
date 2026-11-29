@@ -148,7 +148,6 @@
     "PG": [
       "Tre Jones",
       "Dailyn Swain",
-      "__SPACER__",
       "Jaylin Sellers",
       "__SEPARATOR__",
       "Josh Giddey"
@@ -156,6 +155,7 @@
     "SG": [
       "Buddy Hield",
       "Jordan Hawkins",
+      "__SPACER__",
       "__SEPARATOR__",
       "Norman Powell"
     ],
@@ -166,8 +166,8 @@
     ],
     "PF": [
       "Matas Buzelis",
-      "Zach Collins",
       "Noa Essengue",
+      "Zach Collins",
       "__SEPARATOR__",
       "Caleb Wilson"
     ],
