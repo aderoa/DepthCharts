@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:52:11.211Z",
+  "generated_at": "2026-11-30T23:52:36.628Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -274,18 +274,17 @@
     "DET": {
       "starters": {
         "PG": "Daniss Jenkins",
-        "SG": "Duncan Robinson",
-        "SF": "Ausar Thompson",
-        "PF": "Javonte Green",
+        "SG": "Isaiah Joe",
+        "SF": "Duncan Robinson",
+        "PF": "Ausar Thompson",
         "C": "John Collins"
       },
       "bench": {
         "PG": [
-          "Isaiah Joe",
+          "Elijah Harkless",
           "Cade Cunningham"
         ],
         "SG": [
-          "Elijah Harkless",
           "Chaz Lanier",
           "Ebuka Okorie"
         ],
@@ -294,6 +293,7 @@
           "Kevin Huerter"
         ],
         "PF": [
+          "Javonte Green",
           "Isaac Jones",
           "Taurean Prince"
         ],
