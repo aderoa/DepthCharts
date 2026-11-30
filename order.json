@@ -119,18 +119,17 @@
       "Dennis Schroeder"
     ],
     "SG": [
-      "Sion James",
       "Grayson Allen",
+      "Sion James",
       "Michael Ajayi",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Kon Knueppel",
-      "Vsevolod Ishchenko"
+      "Kon Knueppel"
     ],
     "SF": [
       "Brandon Miller",
       "Tidjane Salaun",
       "Liam McNeeley",
-      "__SPACER__",
       "__SPACER__"
     ],
     "PF": [
@@ -143,8 +142,6 @@
       "Ryan Kalkbrenner",
       "Grant Williams",
       "Hannes Steinbach",
-      "__SPACER__",
-      "__SEPARATOR__",
       "Moussa Diabate"
     ]
   },
