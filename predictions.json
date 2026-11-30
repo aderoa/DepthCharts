@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:50:33.286Z",
+  "generated_at": "2026-11-30T23:51:30.290Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -997,8 +997,7 @@
         "SG": [
           "Bilal Coulibaly",
           "Tre Mann",
-          "Jamir Watkins",
-          "Otega Oweh"
+          "Jamir Watkins"
         ],
         "SF": [
           "Khris Middleton",
@@ -1006,11 +1005,11 @@
         ],
         "PF": [
           "Will Riley",
-          "Anthony Gill",
-          "Felix Okpara"
+          "Anthony Gill"
         ],
         "C": [
           "Deandre Ayton",
+          "Felix Okpara",
           "Tristan Vukcevic"
         ]
       }
