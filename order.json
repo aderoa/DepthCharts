@@ -286,25 +286,26 @@
   "DET": {
     "PG": [
       "Daniss Jenkins",
-      "Isaiah Joe",
-      "__SPACER__",
+      "Elijah Harkless",
       "__SEPARATOR__",
       "Cade Cunningham"
     ],
     "SG": [
-      "Duncan Robinson",
-      "Elijah Harkless",
+      "Isaiah Joe",
+      "__SPACER__",
       "Chaz Lanier",
       "__SEPARATOR__",
       "Ebuka Okorie"
     ],
     "SF": [
-      "Ausar Thompson",
+      "Duncan Robinson",
       "Ron Holland",
       "__SPACER__",
+      "__SEPARATOR__",
       "Kevin Huerter"
     ],
     "PF": [
+      "Ausar Thompson",
       "Javonte Green",
       "Isaac Jones",
       "__SPACER__",
