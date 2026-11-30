@@ -917,14 +917,14 @@
     "PG": [
       "De'Aaron Fox",
       "Jordan McLaughlin",
-      "__SPACER__",
       "Ja'Kobi Gillespie",
-      "__SEPARATOR__",
-      "Dylan Harper"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Stephon Castle",
-      "Keldon Johnson"
+      "Keldon Johnson",
+      "__SPACER__",
+      "Dylan Harper"
     ],
     "SF": [
       "Julian Champagnie",
