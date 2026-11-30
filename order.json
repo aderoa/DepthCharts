@@ -290,40 +290,35 @@
       "Daniss Jenkins",
       "Isaiah Joe",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Cade Cunningham"
     ],
     "SG": [
       "Duncan Robinson",
-      "Chaz Lanier",
-      "__SPACER__",
       "Elijah Harkless",
-      "__SPACER__",
-      "__SPACER__",
+      "Chaz Lanier",
       "__SEPARATOR__",
-      "Kevin Huerter",
       "Ebuka Okorie"
     ],
     "SF": [
       "Ausar Thompson",
-      "Ron Holland"
+      "Ron Holland",
+      "__SPACER__",
+      "Kevin Huerter"
     ],
     "PF": [
       "Javonte Green",
       "Isaac Jones",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Paul Reed",
       "Taurean Prince"
     ],
     "C": [
       "John Collins",
       "Tolu Smith",
       "Ugonna Onyenso",
-      "__SPACER__",
       "__SEPARATOR__",
+      "Paul Reed",
       "Jalen Duren"
     ]
   },
