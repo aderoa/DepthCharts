@@ -916,13 +916,15 @@
   "SAS": {
     "PG": [
       "De'Aaron Fox",
-      "Dylan Harper",
-      "Ja'Kobi Gillespie"
+      "Jordan McLaughlin",
+      "__SPACER__",
+      "Ja'Kobi Gillespie",
+      "__SEPARATOR__",
+      "Dylan Harper"
     ],
     "SG": [
       "Stephon Castle",
-      "Keldon Johnson",
-      "Jordan McLaughlin"
+      "Keldon Johnson"
     ],
     "SF": [
       "Julian Champagnie",
@@ -939,9 +941,11 @@
       "Jayden Quaintance"
     ],
     "C": [
-      "Victor Wembanyama",
       "Luke Kornet",
-      "Tarris Reed"
+      "Tarris Reed",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Victor Wembanyama"
     ]
   },
   "TOR": {
