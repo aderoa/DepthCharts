@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:09:05.948Z",
+  "generated_at": "2026-11-30T22:09:09.345Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -749,8 +749,8 @@
       "starters": {
         "PG": "Tyrese Maxey",
         "SG": "VJ Edgecombe",
-        "SF": "Kentavious Caldwell-Pope",
-        "PF": "LeBron James",
+        "SF": "LeBron James",
+        "PF": "Jabari Walker",
         "C": "Joel Embiid"
       },
       "bench": {
@@ -763,11 +763,11 @@
           "Jaylen Brown"
         ],
         "SF": [
+          "Kentavious Caldwell-Pope",
           "Rayan Rupert",
           "Dean Wade"
         ],
         "PF": [
-          "Jabari Walker",
           "Justin Edwards",
           "Dominick Barlow"
         ],
