@@ -251,36 +251,38 @@
   },
   "DEN": {
     "PG": [
-      "Jamal Murray",
       "Tyus Jones",
-      "Ryan Nembhard"
+      "Ryan Nembhard",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Jamal Murray"
     ],
     "SG": [
-      "Christian Braun",
       "Julian Strawther",
       "Alpha Diallo",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Christian Braun"
     ],
     "SF": [
       "Cameron Johnson",
-      "DeMar DeRozan",
-      "__SPACER__",
       "Bryce Hopkins",
       "__SPACER__",
       "__SEPARATOR__",
-      "Spencer Jones"
+      "DeMar DeRozan"
     ],
     "PF": [
-      "Aaron Gordon",
       "Trevon Brazile",
       "Zeke Nnaji",
-      "Cam Whitmore"
+      "Cam Whitmore",
+      "__SEPARATOR__",
+      "Spencer Jones"
     ],
     "C": [
       "Nikola Jokic",
       "Marvin Bagley",
       "DaRon Holmes",
-      "__SPACER__"
+      "Aaron Gordon"
     ]
   },
   "DET": {
