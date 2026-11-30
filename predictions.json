@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:31:59.593Z",
+  "generated_at": "2026-11-30T19:32:08.907Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -39,7 +39,7 @@
       "starters": {
         "PG": "Derrick White",
         "SG": "Hugo Gonzalez",
-        "SF": "Paul George",
+        "SF": "Baylor Scheierman",
         "PF": "Jayson Tatum",
         "C": "Neemias Queta"
       },
@@ -54,10 +54,10 @@
         ],
         "SF": [
           "Sam Hauser",
-          "Dillon Mitchell"
+          "Dillon Mitchell",
+          "Paul George"
         ],
         "PF": [
-          "Baylor Scheierman",
           "Jordan Walsh"
         ],
         "C": [
