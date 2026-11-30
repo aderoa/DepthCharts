@@ -50,14 +50,16 @@
       "__SPACER__"
     ],
     "SF": [
-      "Paul George",
       "Sam Hauser",
       "Dillon Mitchell",
-      "__SPACER__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Paul George",
+      "Baylor Scheierman"
     ],
     "PF": [
       "Jayson Tatum",
-      "Baylor Scheierman",
       "Jordan Walsh",
       "__SPACER__"
     ],
