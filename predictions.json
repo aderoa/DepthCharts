@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:32:08.907Z",
+  "generated_at": "2026-11-30T19:32:13.535Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -58,11 +58,11 @@
           "Paul George"
         ],
         "PF": [
-          "Jordan Walsh"
+          "Jordan Walsh",
+          "Chris Cenac"
         ],
         "C": [
           "Luka Garza",
-          "Chris Cenac",
           "Amari Williams",
           "Mitchell Robinson"
         ]
