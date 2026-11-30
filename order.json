@@ -248,21 +248,23 @@
   "DEN": {
     "PG": [
       "Jamal Murray",
-      "Julian Strawther",
       "Tyus Jones",
-      "__SPACER__",
-      "__SPACER__"
+      "Ryan Nembhard"
     ],
     "SG": [
       "Christian Braun",
-      "DeMar DeRozan",
-      "Ryan Nembhard"
+      "Julian Strawther",
+      "Alpha Diallo",
+      "__SPACER__"
     ],
     "SF": [
       "Cameron Johnson",
-      "Spencer Jones",
-      "Alpha Diallo",
-      "Bryce Hopkins"
+      "DeMar DeRozan",
+      "__SPACER__",
+      "Bryce Hopkins",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Spencer Jones"
     ],
     "PF": [
       "Aaron Gordon",
