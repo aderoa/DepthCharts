@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:26:53.757Z",
+  "generated_at": "2026-11-30T20:27:06.298Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -624,21 +624,21 @@
           "Dejounte Murray"
         ],
         "SG": [
+          "Bennedict Mathurin",
           "AJ Johnson",
           "Herb Jones"
         ],
         "SF": [
           "Trendon Watford",
-          "Julian Reese",
-          "Bennedict Mathurin",
           "Trey Murphy"
         ],
         "PF": [
           "Derik Queen",
-          "Malik Dia"
+          "Julian Reese"
         ],
         "C": [
           "DeAndre Jordan",
+          "Malik Dia",
           "Yves Missi"
         ]
       }
