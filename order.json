@@ -248,8 +248,8 @@
   },
   "DEN": {
     "PG": [
-      "Tyus Jones",
       "Ryan Nembhard",
+      "Tyus Jones",
       "__SPACER__",
       "__SEPARATOR__",
       "Jamal Murray"
@@ -279,6 +279,7 @@
       "Nikola Jokic",
       "Marvin Bagley",
       "DaRon Holmes",
+      "__SEPARATOR__",
       "Aaron Gordon"
     ]
   },
