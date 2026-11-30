@@ -362,28 +362,28 @@
     "SG": [
       "Amen Thompson",
       "Reed Sheppard",
-      "Isaiah Crawford",
-      "__SPACER__"
+      "Jae'Sean Tate",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Isaiah Crawford"
     ],
     "SF": [
       "Kevin Durant",
       "Bogdan Bogdanovic",
-      "Jae'Sean Tate"
+      "__SPACER__",
+      "__SPACER__"
     ],
     "PF": [
       "Jabari Smith",
       "Tari Eason",
       "Julian Phillips",
-      "Quadir Copeland",
-      "__SPACER__"
+      "Quadir Copeland"
     ],
     "C": [
       "Alperen Sengun",
+      "Steven Adams",
       "Clint Capela",
-      "Oscar Tshiebwe",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Steven Adams"
+      "Oscar Tshiebwe"
     ]
   },
   "IND": {
