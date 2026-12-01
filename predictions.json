@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:18:16.088Z",
+  "generated_at": "2026-12-01T23:18:23.778Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -613,8 +613,8 @@
     "NOP": {
       "starters": {
         "PG": "Jeremiah Fears",
-        "SG": "Bryce McGowens",
-        "SF": "Trey Murphy",
+        "SG": "Trey Murphy",
+        "SF": "Trendon Watford",
         "PF": "Zion Williamson",
         "C": "DeAndre Jordan"
       },
@@ -625,12 +625,12 @@
           "Dejounte Murray"
         ],
         "SG": [
+          "Bryce McGowens",
           "Bennedict Mathurin",
           "AJ Johnson",
           "Herb Jones"
         ],
         "SF": [
-          "Trendon Watford",
           "Julian Reese"
         ],
         "PF": [
