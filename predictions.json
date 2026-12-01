@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:20:02.140Z",
+  "generated_at": "2026-12-01T22:20:11.208Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -240,34 +240,34 @@
     },
     "DEN": {
       "starters": {
-        "PG": "Ryan Nembhard",
+        "PG": "Jamal Murray",
         "SG": "Julian Strawther",
         "SF": "Cameron Johnson",
-        "PF": "Trevon Brazile",
+        "PF": "Aaron Gordon",
         "C": "Nikola Jokic"
       },
       "bench": {
         "PG": [
           "Tyus Jones",
-          "Jamal Murray"
+          "Ryan Nembhard"
         ],
         "SG": [
           "Alpha Diallo",
           "Christian Braun"
         ],
         "SF": [
-          "Bryce Hopkins",
-          "DeMar DeRozan"
+          "DeMar DeRozan",
+          "Bryce Hopkins"
         ],
         "PF": [
+          "Trevon Brazile",
           "Zeke Nnaji",
           "Cam Whitmore",
           "Spencer Jones"
         ],
         "C": [
           "Marvin Bagley",
-          "DaRon Holmes",
-          "Aaron Gordon"
+          "DaRon Holmes"
         ]
       }
     },
