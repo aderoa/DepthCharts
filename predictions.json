@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:48:07.205Z",
+  "generated_at": "2026-12-01T01:48:17.836Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -560,17 +560,17 @@
           "Cormac Ryan"
         ],
         "SF": [
-          "Ousmane Dieng",
           "AJ Green",
+          "Gary Trent Jr",
           "Jaime Jaquez"
         ],
         "PF": [
-          "Pete Nance",
-          "Gary Trent Jr"
+          "Ousmane Dieng",
+          "Jericho Sims"
         ],
         "C": [
+          "Pete Nance",
           "Bogoljub Markovic",
-          "Jericho Sims",
           "Myles Turner"
         ]
       }
