@@ -744,20 +744,20 @@
       "Jalen Suggs",
       "Anthony Black",
       "__SPACER__",
-      "Alex Morales",
-      "__SEPARATOR__",
       "Kevin Porter"
     ],
     "SG": [
       "Desmond Bane",
       "Jevon Carter",
-      "Jase Richardson",
+      "Alex Morales",
+      "__SPACER__",
       "__SEPARATOR__",
       "Noah Penda"
     ],
     "SF": [
       "Franz Wagner",
       "Jamal Cain",
+      "Jase Richardson",
       "__SPACER__",
       "__SEPARATOR__",
       "Jonathan Isaac"
@@ -765,6 +765,8 @@
     "PF": [
       "Wendell Carter Jr",
       "Tristan Da Silva",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Paolo Banchero"
     ],
@@ -772,6 +774,7 @@
       "Goga Bitadze",
       "Nikola Vucevic",
       "Colin Castleton",
+      "__SPACER__",
       "__SEPARATOR__",
       "Izaiyah Nelson"
     ]
