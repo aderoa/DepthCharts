@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:47:43.656Z",
+  "generated_at": "2026-12-01T22:19:54.742Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -38,9 +38,9 @@
     "BOS": {
       "starters": {
         "PG": "Derrick White",
-        "SG": "Baylor Scheierman",
-        "SF": "Jayson Tatum",
-        "PF": "Jordan Walsh",
+        "SG": "Paul George",
+        "SF": "Hugo Gonzalez",
+        "PF": "Jayson Tatum",
         "C": "Neemias Queta"
       },
       "bench": {
@@ -49,16 +49,16 @@
           "Mike Conley"
         ],
         "SG": [
+          "Baylor Scheierman",
           "Ron Harper Jr",
           "Devin Carter"
         ],
         "SF": [
-          "Hugo Gonzalez",
-          "Dillon Mitchell",
-          "Paul George"
+          "Sam Hauser",
+          "Dillon Mitchell"
         ],
         "PF": [
-          "Sam Hauser",
+          "Jordan Walsh",
           "Chris Cenac",
           "Amari Williams"
         ],
