@@ -710,23 +710,21 @@
     ],
     "SG": [
       "Bennett Stirtz",
-      "Jared McCain",
       "Brooks Barnhizer",
       "__SEPARATOR__",
-      "Cason Wallace",
-      "Otega Oweh"
+      "Cason Wallace"
     ],
     "SF": [
       "Ajay Mitchell",
-      "Nique Clifford",
+      "Jared McCain",
       "__SPACER__",
       "__SEPARATOR__",
       "Jalen Williams"
     ],
     "PF": [
       "Micah Peavy",
-      "Kenrich Williams",
       "__SPACER__",
+      "Nique Clifford",
       "__SPACER__",
       "__SEPARATOR__",
       "Jaylin Williams",
@@ -734,6 +732,7 @@
     ],
     "C": [
       "Isaiah Hartenstein",
+      "Kenrich Williams",
       "Josh Dix",
       "__SEPARATOR__",
       "Aday Mara",
