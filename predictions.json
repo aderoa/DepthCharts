@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:40:15.818Z",
+  "generated_at": "2026-12-01T02:40:21.141Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -869,11 +869,11 @@
           "Alex Karaban"
         ],
         "PF": [
-          "Leaky Black"
+          "Leaky Black",
+          "Jonathan Mogbo"
         ],
         "C": [
           "Dylan Cardwell",
-          "Jonathan Mogbo",
           "Mason Plumlee",
           "Maxime Raynaud"
         ]
