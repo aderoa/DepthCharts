@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:47:07.074Z",
+  "generated_at": "2026-12-01T18:36:46.112Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -659,20 +659,20 @@
         ],
         "SG": [
           "Jose Alvarado",
+          "Tyler Nickel",
           "Jordan Clarkson"
         ],
         "SF": [
           "Miles McBride",
-          "Tyler Nickel",
+          "Dalton Knecht",
           "Josh Hart"
         ],
         "PF": [
           "Pacome Dadiet",
-          "Dalton Knecht"
+          "Mohamed Diawara"
         ],
         "C": [
           "James Wiseman",
-          "Mohamed Diawara",
           "Andre Drummond"
         ]
       }
