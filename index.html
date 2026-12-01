@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- BUILD 2026-11-06a · the 2026-27 Presto export (Copy 2026-27 Teams / A-K / L-Z, generateFutureYearExportHTML) honours the red line for Questionable: placed below it on the admin board, he exports in the injury row; above it, in the healthy rows. It used to ignore the separator and put every Questionable player in the healthy rows. || 2026-10-29a · 10-DAY contracts take the non-guaranteed yellow (#e0e000) instead of the two-way purple, on every board and every export; no 2W badge for them. Placement below the line is unchanged. || 2026-10-27b · the ?admin editor reads /api/sheet with nocache, so a contract typed into the sheet shows on the next load instead of up to five minutes later (Worker cache + browser cache). || 2026-10-27a · injury colours only on 2026-27: Out/Doubtful/Questionable/Probable cells no longer paint 2027-28..2030-31, on the admin board or in the copied export (the injury ROW was already 2026-27 only; the cell colour was not). || 2026-10-20a · Questionable is placed, not forced: out of INJURY_ROW_STATUSES, and the export honours the separator for him. Four injury colours instead of one -- Out lightcoral, Doubtful #fdba74, Questionable #ffc94d, Probable #bbf7d0 -- across all THREE cCls() exporters and the admin board, which previously read _ps.sc (contracts only) above the line and hardcoded "injured" below it. || 2026-09-13e · injured players show their salary like everyone else; the red cell carries the status. || 2026-09-13d · injury row and red cells in the Presto export too, not only the admin board. || 2026-09-13c · unsigned draftees off the chart (cap holds, not rotation places). || 2026-09-13b · injuries applied to every team, not just the two not marked eliminated. || 2026-09-13a · injury row on 2026-27 (Out/Doubtful/Questionable below a red line); free agents removed from 2027-28 onward. || 2026-07-13c · removed the "Copy All Eliminated" button from #copyBtns2627 (A-K + L-Z halves cover it). || 2026-07-13b · base 2026-27 page now carries per-season Presto copy buttons for 2027-28..2030-31 (ATL-MEM / MIA-WAS halves) via copyFutureYearHalf() — reads each target year's saved order key, not the live DOM, so no tab-switching needed. Buttons live in #copyBtns2627 (the span actually shown on the 2026-27 landing view; #copyBtns2526 is dead now the season is over). || 2026-07-01c · 2026-27 two-way reads ST 26-27 only; signed rookies override draft pick; headshot backfill from draft DB; per-year future salaries (2027-28..2030-31); ESPN headshots: combiner->direct AND served un-proxied so they actually render; effective contract-end carries it to 2027-28+. RFA/UFA = rookie-scale (guarded) OR two-way OR <=3 YOS (YOS from contracts sheet); short-tenured vets are restricted. -->
+<!-- BUILD 2026-11-30a · no admin word in the page: ?admin opens the editor only when the GitHub token saved in this browser can push to the repo (checkAdmin). || 2026-11-06a · the 2026-27 Presto export (Copy 2026-27 Teams / A-K / L-Z, generateFutureYearExportHTML) honours the red line for Questionable: placed below it on the admin board, he exports in the injury row; above it, in the healthy rows. It used to ignore the separator and put every Questionable player in the healthy rows. || 2026-10-29a · 10-DAY contracts take the non-guaranteed yellow (#e0e000) instead of the two-way purple, on every board and every export; no 2W badge for them. Placement below the line is unchanged. || 2026-10-27b · the ?admin editor reads /api/sheet with nocache, so a contract typed into the sheet shows on the next load instead of up to five minutes later (Worker cache + browser cache). || 2026-10-27a · injury colours only on 2026-27: Out/Doubtful/Questionable/Probable cells no longer paint 2027-28..2030-31, on the admin board or in the copied export (the injury ROW was already 2026-27 only; the cell colour was not). || 2026-10-20a · Questionable is placed, not forced: out of INJURY_ROW_STATUSES, and the export honours the separator for him. Four injury colours instead of one -- Out lightcoral, Doubtful #fdba74, Questionable #ffc94d, Probable #bbf7d0 -- across all THREE cCls() exporters and the admin board, which previously read _ps.sc (contracts only) above the line and hardcoded "injured" below it. || 2026-09-13e · injured players show their salary like everyone else; the red cell carries the status. || 2026-09-13d · injury row and red cells in the Presto export too, not only the admin board. || 2026-09-13c · unsigned draftees off the chart (cap holds, not rotation places). || 2026-09-13b · injuries applied to every team, not just the two not marked eliminated. || 2026-09-13a · injury row on 2026-27 (Out/Doubtful/Questionable below a red line); free agents removed from 2027-28 onward. || 2026-07-13c · removed the "Copy All Eliminated" button from #copyBtns2627 (A-K + L-Z halves cover it). || 2026-07-13b · base 2026-27 page now carries per-season Presto copy buttons for 2027-28..2030-31 (ATL-MEM / MIA-WAS halves) via copyFutureYearHalf() — reads each target year's saved order key, not the live DOM, so no tab-switching needed. Buttons live in #copyBtns2627 (the span actually shown on the 2026-27 landing view; #copyBtns2526 is dead now the season is over). || 2026-07-01c · 2026-27 two-way reads ST 26-27 only; signed rookies override draft pick; headshot backfill from draft DB; per-year future salaries (2027-28..2030-31); ESPN headshots: combiner->direct AND served un-proxied so they actually render; effective contract-end carries it to 2027-28+. RFA/UFA = rookie-scale (guarded) OR two-way OR <=3 YOS (YOS from contracts sheet); short-tenured vets are restricted. -->
 <html lang="en">
 <head>
 <script>
@@ -369,7 +369,6 @@ const GH_KEY = storageKeyForYear('2026-27');
 const UNSYNCED_KEY = 'depthcharts_unsynced';
 function usesGHCache(key) { return key === STORAGE_KEY || key === GH_KEY; }
 
-const ADMIN_KEY = 'hoopsmatic2025';
 const GH_TOKEN_KEY = 'depthcharts_gh_token';
 const GH_REPO = 'aderoa/DepthCharts';
 const GH_FILE = 'order.json';
@@ -461,6 +460,44 @@ function showSaveStatus(mode) {
 function getGHToken() {
   return localStorage.getItem(GH_TOKEN_KEY) || null;
 }
+// ---- Who is the admin ----
+// NOT A PASSWORD IN THE PAGE. The editor used to open for ?admin=<a word
+// written in this file>, which anyone reading the source could copy. It could
+// not save -- a save needs the GitHub token -- but it was a secret that was
+// not one. Now ?admin (any value, old bookmarks included) only ASKS for the
+// editor, and it opens when the GitHub token saved in this browser can push
+// to this repository: the one thing that actually makes an admin.
+//   no token saved      -> asked for once, as a save would
+//   token refused (401) -> forgotten, no editor; reload to enter a new one
+//   token cannot push   -> no editor
+//   GitHub unreachable  -> the editor opens on the saved token; saves will
+//                          say so themselves if they cannot get through
+async function checkAdmin(params) {
+  if (!params.has('admin')) return false;
+  let token = null;
+  try { token = getGHToken(); } catch (e) {}
+  if (!token) token = promptGHToken();
+  if (!token) return false;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH_REPO}`, {
+      headers: { 'Authorization': `token ${token}`, 'Accept': 'application/vnd.github+json' },
+      cache: 'no-store'
+    });
+    if (r.status === 401) {
+      try { localStorage.removeItem(GH_TOKEN_KEY); } catch (e) {}
+      alert('GitHub token expired or invalid. Reload the page to enter a new one.');
+      return false;
+    }
+    if (r.status === 403 || r.status === 404) return r.status === 403 && r.headers.get('x-ratelimit-remaining') === '0';
+    if (!r.ok) return true;
+    const repo = await r.json();
+    return !(repo && repo.permissions && repo.permissions.push === false);
+  } catch (e) {
+    console.warn('Admin check could not reach GitHub:', e);
+    return true;
+  }
+}
+
 function promptGHToken() {
   const token = prompt('Enter your GitHub Personal Access Token (needs repo scope).\nThis is stored locally and used to sync order.json to GitHub.');
   if (token && token.trim()) {
@@ -3407,7 +3444,7 @@ function openHeadshotAudit() {
   const params = new URLSearchParams(window.location.search);
   const q = new URLSearchParams();
   q.set('photos', '1');
-  if (params.get('admin')) q.set('admin', params.get('admin'));
+  if (params.has('admin')) q.set('admin', '1');
   if (params.get('team')) q.set('team', params.get('team').toUpperCase());
   window.open(window.location.pathname + '?' + q.toString(), '_blank', 'noopener');
 }
@@ -3467,14 +3504,13 @@ async function init() {
   const params = new URLSearchParams(window.location.search);
   const exportParam = params.get('export');
   const teamParam = params.get('team')?.toUpperCase();
-  const adminParam = params.get('admin');
-  isAdmin = (adminParam === ADMIN_KEY);
-
   // Export render mode — iframe-friendly, no UI
   if (exportParam) {
     const withHeadshots = params.get('headshots') !== '0';
     return renderExportView(exportParam, withHeadshots);
   }
+  // After the export branch, so an embed never asks anybody for a token.
+  isAdmin = await checkAdmin(params);
 
   // HEADSHOT AUDIT — ?photos=1
   //
