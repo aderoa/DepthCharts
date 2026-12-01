@@ -212,18 +212,17 @@
       "Kyrie Irving",
       "Walter Clayton",
       "Marcus Sasser",
+      "__SEPARATOR__",
       "Sergio De Larrea"
     ],
     "SG": [
-      "Cooper Flagg",
       "Max Christie",
       "Jett Howard",
       "__SEPARATOR__",
-      "Caleb Martin",
-      "Vsevolod Ishchenko"
+      "Caleb Martin"
     ],
     "SF": [
-      "Zaccharie Risacher",
+      "Cooper Flagg",
       "Naji Marshall",
       "__SPACER__",
       "__SEPARATOR__",
@@ -231,6 +230,7 @@
     ],
     "PF": [
       "PJ Washington",
+      "Zaccharie Risacher",
       "Santiago Aldama",
       "__SPACER__",
       "__SEPARATOR__",
