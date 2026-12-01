@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:40:01.426Z",
+  "generated_at": "2026-12-01T02:40:15.818Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -861,18 +861,18 @@
         ],
         "SG": [
           "Emanuel Sharp",
-          "Malik Monk",
           "Daeqwon Plowden",
           "Zach LaVine"
         ],
         "SF": [
-          "Leaky Black",
+          "Malik Monk",
           "Alex Karaban"
         ],
         "PF": [
-          "Dylan Cardwell"
+          "Leaky Black"
         ],
         "C": [
+          "Dylan Cardwell",
           "Jonathan Mogbo",
           "Mason Plumlee",
           "Maxime Raynaud"
