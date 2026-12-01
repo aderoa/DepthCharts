@@ -177,18 +177,22 @@
   },
   "CLE": {
     "PG": [
-      "James Harden",
-      "Tyrese Proctor",
-      "Craig Porter"
+      "Donovan Mitchell",
+      "Craig Porter",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "James Harden"
     ],
     "SG": [
-      "Donovan Mitchell",
+      "Tyrese Proctor",
       "Meleek Thomas",
       "Zack Austin"
     ],
     "SF": [
       "Jaylon Tyson",
       "Sam Merrill",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Norchad Omier"
     ],
     "PF": [
