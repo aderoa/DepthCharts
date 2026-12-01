@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:52:41.312Z",
+  "generated_at": "2026-12-01T00:09:35.687Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -120,7 +120,8 @@
         "SG": [
           "Sion James",
           "Michael Ajayi",
-          "Kon Knueppel"
+          "Kon Knueppel",
+          "Vsevolod Ishchenko"
         ],
         "SF": [
           "Tidjane Salaun",
@@ -546,15 +547,15 @@
       "starters": {
         "PG": "Ryan Rollins",
         "SG": "Tyler Herro",
-        "SF": "Jaime Jaquez",
+        "SF": "Ousmane Dieng",
         "PF": "Kyle Kuzma",
         "C": "Kel'el Ware"
       },
       "bench": {
         "PG": [
           "Brayden Burries",
-          "Kasparas Jakucionis",
-          "Kam Jones"
+          "Kam Jones",
+          "Kasparas Jakucionis"
         ],
         "SG": [
           "Gary Trent Jr",
@@ -562,12 +563,12 @@
           "Cormac Ryan"
         ],
         "SF": [
-          "Pete Nance",
+          "Jaime Jaquez",
           "AJ Green"
         ],
         "PF": [
-          "Ousmane Dieng",
-          "Jericho Sims"
+          "Jericho Sims",
+          "Pete Nance"
         ],
         "C": [
           "Nate Ament",
@@ -997,7 +998,8 @@
         "SG": [
           "Bilal Coulibaly",
           "Tre Mann",
-          "Jamir Watkins"
+          "Jamir Watkins",
+          "Otega Oweh"
         ],
         "SF": [
           "Khris Middleton",
