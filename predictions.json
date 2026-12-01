@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:39:55.893Z",
+  "generated_at": "2026-12-01T02:40:01.426Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -850,7 +850,7 @@
         "PG": "Darius Acuff",
         "SG": "De'Andre Hunter",
         "SF": "Keegan Murray",
-        "PF": "Dylan Cardwell",
+        "PF": "Precious Achiuwa",
         "C": "Domantas Sabonis"
       },
       "bench": {
@@ -870,10 +870,10 @@
           "Alex Karaban"
         ],
         "PF": [
-          "Jonathan Mogbo"
+          "Dylan Cardwell"
         ],
         "C": [
-          "Precious Achiuwa",
+          "Jonathan Mogbo",
           "Mason Plumlee",
           "Maxime Raynaud"
         ]
