@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:20:15.675Z",
+  "generated_at": "2026-12-01T22:20:22.834Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -252,17 +252,17 @@
           "Ryan Nembhard"
         ],
         "SG": [
-          "Alpha Diallo",
           "DeMar DeRozan",
+          "Bryce Hopkins",
           "Christian Braun"
         ],
         "SF": [
-          "Trevon Brazile",
-          "Bryce Hopkins"
+          "Alpha Diallo",
+          "Cam Whitmore"
         ],
         "PF": [
+          "Trevon Brazile",
           "Zeke Nnaji",
-          "Cam Whitmore",
           "Spencer Jones"
         ],
         "C": [
