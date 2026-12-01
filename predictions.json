@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:48:17.836Z",
+  "generated_at": "2026-12-01T02:39:41.435Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -120,7 +120,8 @@
         "SG": [
           "Sion James",
           "Michael Ajayi",
-          "Kon Knueppel"
+          "Kon Knueppel",
+          "Vsevolod Ishchenko"
         ],
         "SF": [
           "Tidjane Salaun",
@@ -613,7 +614,7 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Bryce McGowens",
-        "SF": "Saddiq Bey",
+        "SF": "Trendon Watford",
         "PF": "Zion Williamson",
         "C": "Karlo Matkovic"
       },
@@ -629,7 +630,7 @@
           "Herb Jones"
         ],
         "SF": [
-          "Trendon Watford",
+          "Saddiq Bey",
           "Trey Murphy"
         ],
         "PF": [
