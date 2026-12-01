@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:46:51.608Z",
+  "generated_at": "2026-12-01T03:47:07.074Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -616,7 +616,7 @@
         "SG": "Bryce McGowens",
         "SF": "Trendon Watford",
         "PF": "Zion Williamson",
-        "C": "Karlo Matkovic"
+        "C": "DeAndre Jordan"
       },
       "bench": {
         "PG": [
@@ -638,7 +638,7 @@
           "Julian Reese"
         ],
         "C": [
-          "DeAndre Jordan",
+          "Karlo Matkovic",
           "Malik Dia",
           "Yves Missi"
         ]
@@ -862,7 +862,8 @@
         "SG": [
           "Emanuel Sharp",
           "Malik Monk",
-          "Zach LaVine"
+          "Zach LaVine",
+          "Otega Oweh"
         ],
         "SF": [
           "Daeqwon Plowden",
