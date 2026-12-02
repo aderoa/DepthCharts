@@ -424,14 +424,12 @@
       "Darius Garland",
       "Keaton Wagler",
       "Cam Christie",
-      "__SPACER__",
       "__SEPARATOR__",
       "Bradley Beal"
     ],
     "SG": [
       "Derrick Jones",
       "Kris Dunn",
-      "__SPACER__",
       "Jalen Pickett",
       "__SEPARATOR__",
       "Jordan Miller"
@@ -439,19 +437,18 @@
     "SF": [
       "Brandon Ingram",
       "Max Strus",
-      "Gradey Dick",
-      "__SPACER__"
+      "Gradey Dick"
     ],
     "PF": [
       "Rui Hachimura",
-      "Kobe Sanders",
-      "Nick Martinelli",
-      "__SPACER__"
+      "Baba Miller",
+      "Kobe Sanders"
     ],
     "C": [
       "Brook Lopez",
       "Isaiah Jackson",
-      "Baba Miller",
+      "Nick Martinelli",
+      "__SEPARATOR__",
       "Yanic Konan Niederhauser"
     ]
   },
