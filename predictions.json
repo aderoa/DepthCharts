@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:09:06.658Z",
+  "generated_at": "2026-12-02T22:09:22.400Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -157,7 +157,8 @@
           "Norman Powell"
         ],
         "SF": [
-          "Noa Essengue"
+          "Noa Essengue",
+          "Leonard Miller"
         ],
         "PF": [
           "Patrick Williams",
@@ -166,8 +167,7 @@
         ],
         "C": [
           "Nicolas Claxton",
-          "Tobe Awaka",
-          "Leonard Miller"
+          "Tobe Awaka"
         ]
       }
     },
