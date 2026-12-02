@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:28:36.737Z",
+  "generated_at": "2026-12-02T18:28:45.772Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -480,7 +480,7 @@
         "SG": "Cedric Coward",
         "SF": "Jaylen Wells",
         "PF": "Kris Murray",
-        "C": "Lawson Lovering"
+        "C": "Zach Edey"
       },
       "bench": {
         "PG": [
@@ -489,23 +489,23 @@
         ],
         "SG": [
           "Cam Spencer",
+          "Olivier-Maxence Prosper",
           "Richie Saunders"
         ],
         "SF": [
           "Jahmai Mashack",
-          "Olivier-Maxence Prosper",
+          "Karim Lopez",
           "GG Jackson"
         ],
         "PF": [
           "Taylor Hendricks",
-          "Karim Lopez",
-          "Cameron Boozer",
-          "Jerami Grant"
+          "Lawson Lovering",
+          "Cameron Boozer"
         ],
         "C": [
           "Isaiah Stewart",
           "Quinten Post",
-          "Zach Edey"
+          "Jerami Grant"
         ]
       }
     },
