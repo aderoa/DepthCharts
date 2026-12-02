@@ -146,25 +146,28 @@
     "PG": [
       "Josh Giddey",
       "Tre Jones",
-      "Jaylin Sellers"
+      "Jaylin Sellers",
+      "__SPACER__"
     ],
     "SG": [
       "Buddy Hield",
       "Jordan Hawkins",
       "Dailyn Swain",
+      "__SPACER__",
       "__SEPARATOR__",
       "Norman Powell"
     ],
     "SF": [
       "Isaac Okoro",
       "Noa Essengue",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "Leonard Miller",
+      "__SPACER__"
     ],
     "PF": [
       "Matas Buzelis",
       "Patrick Williams",
       "Zach Collins",
+      "__SPACER__",
       "__SEPARATOR__",
       "Caleb Wilson"
     ],
@@ -172,7 +175,7 @@
       "Jalen Smith",
       "Nicolas Claxton",
       "Tobe Awaka",
-      "Leonard Miller"
+      "__SPACER__"
     ]
   },
   "CLE": {
