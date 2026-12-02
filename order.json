@@ -390,13 +390,16 @@
   },
   "IND": {
     "PG": [
+      "Braden Smith",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Tyrese Haliburton",
       "TJ McConnell",
-      "Braden Smith"
+      "Quenton Jackson"
     ],
     "SG": [
       "Andrew Nembhard",
-      "Quenton Jackson",
       "Kobe Brown",
       "__SEPARATOR__",
       "Ben Sheppard"
@@ -789,7 +792,8 @@
       "Rayan Rupert",
       "__SPACER__",
       "__SEPARATOR__",
-      "Dean Wade"
+      "Dean Wade",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Jabari Walker",
@@ -862,7 +866,8 @@
       "__SPACER__",
       "__SEPARATOR__",
       "Vit Krejci",
-      "Lajae Jones"
+      "Lajae Jones",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
