@@ -362,8 +362,6 @@
       "Amen Thompson",
       "Marcus Smart",
       "Bruce Thornton",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Fred VanVleet"
     ],
@@ -371,15 +369,13 @@
       "Kevin Durant",
       "Reed Sheppard",
       "Jae'Sean Tate",
-      "__SPACER__",
       "__SEPARATOR__",
       "Isaiah Crawford"
     ],
     "SF": [
       "Tari Eason",
       "Bogdan Bogdanovic",
-      "Julian Phillips",
-      "__SPACER__"
+      "Julian Phillips"
     ],
     "PF": [
       "Jabari Smith",
@@ -389,8 +385,7 @@
     "C": [
       "Alperen Sengun",
       "Clint Capela",
-      "Oscar Tshiebwe",
-      "__SPACER__"
+      "Oscar Tshiebwe"
     ]
   },
   "IND": {
