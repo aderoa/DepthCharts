@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:58:59.897Z",
+  "generated_at": "2026-12-02T01:59:21.233Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -343,8 +343,8 @@
     "HOU": {
       "starters": {
         "PG": "Amen Thompson",
-        "SG": "Kevin Durant",
-        "SF": "Tari Eason",
+        "SG": "Reed Sheppard",
+        "SF": "Kevin Durant",
         "PF": "Jabari Smith",
         "C": "Alperen Sengun"
       },
@@ -355,11 +355,11 @@
           "Fred VanVleet"
         ],
         "SG": [
-          "Reed Sheppard",
           "Jae'Sean Tate",
           "Isaiah Crawford"
         ],
         "SF": [
+          "Tari Eason",
           "Bogdan Bogdanovic",
           "Julian Phillips"
         ],
