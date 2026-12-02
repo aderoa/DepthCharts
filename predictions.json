@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:58:50.723Z",
+  "generated_at": "2026-12-02T01:58:59.897Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -856,12 +856,13 @@
       "bench": {
         "PG": [
           "Gabe Vincent",
+          "Malik Monk",
           "Sean Pedulla",
           "Ben Simmons"
         ],
         "SG": [
           "Emanuel Sharp",
-          "Malik Monk",
+          "Leaky Black",
           "Zach LaVine"
         ],
         "SF": [
@@ -870,12 +871,11 @@
         ],
         "PF": [
           "Dylan Cardwell",
-          "Leaky Black",
           "Jonathan Mogbo"
         ],
         "C": [
-          "Mason Plumlee",
-          "Maxime Raynaud"
+          "Maxime Raynaud",
+          "Mason Plumlee"
         ]
       }
     },
