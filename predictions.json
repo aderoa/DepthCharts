@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:18:01.756Z",
+  "generated_at": "2026-12-02T23:35:47.831Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -241,7 +241,7 @@
     "DEN": {
       "starters": {
         "PG": "Jamal Murray",
-        "SG": "Julian Strawther",
+        "SG": "Christian Braun",
         "SF": "Cameron Johnson",
         "PF": "Aaron Gordon",
         "C": "Nikola Jokic"
@@ -252,11 +252,11 @@
           "Ryan Nembhard"
         ],
         "SG": [
-          "DeMar DeRozan",
-          "Bryce Hopkins",
-          "Christian Braun"
+          "Julian Strawther",
+          "Bryce Hopkins"
         ],
         "SF": [
+          "DeMar DeRozan",
           "Alpha Diallo",
           "Cam Whitmore"
         ],
