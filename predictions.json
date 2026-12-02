@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:16:01.914Z",
+  "generated_at": "2026-12-02T18:19:29.212Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -375,7 +375,7 @@
     },
     "IND": {
       "starters": {
-        "PG": "Tyrese Haliburton",
+        "PG": "Braden Smith",
         "SG": "Andrew Nembhard",
         "SF": "Aaron Nesmith",
         "PF": "Pascal Siakam",
@@ -383,11 +383,11 @@
       },
       "bench": {
         "PG": [
+          "Tyrese Haliburton",
           "TJ McConnell",
-          "Braden Smith"
+          "Quenton Jackson"
         ],
         "SG": [
-          "Quenton Jackson",
           "Kobe Brown",
           "Ben Sheppard"
         ],
@@ -765,7 +765,8 @@
         ],
         "SF": [
           "Rayan Rupert",
-          "Dean Wade"
+          "Dean Wade",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Justin Edwards",
@@ -832,7 +833,8 @@
         "SF": [
           "Jayson Kent",
           "Vit Krejci",
-          "Lajae Jones"
+          "Lajae Jones",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Micah Potter",
