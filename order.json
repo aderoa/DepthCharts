@@ -680,30 +680,33 @@
     "PG": [
       "Jalen Brunson",
       "Tyler Kolek",
-      "Jaden Akins"
+      "Jaden Akins",
+      "__SPACER__"
     ],
     "SG": [
+      "OG Anunoby",
       "Landry Shamet",
       "Jose Alvarado",
       "Tyler Nickel",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jordan Clarkson"
     ],
     "SF": [
-      "OG Anunoby",
+      "Mikal Bridges",
       "Miles McBride",
-      "Dalton Knecht",
-      "__SEPARATOR__",
-      "Josh Hart"
+      "Dalton Knecht"
     ],
     "PF": [
-      "Mikal Bridges",
+      "Josh Hart",
       "Pacome Dadiet",
-      "Mohamed Diawara"
+      "Mohamed Diawara",
+      "__SPACER__"
     ],
     "C": [
       "Karl-Anthony Towns",
       "James Wiseman",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Andre Drummond"
