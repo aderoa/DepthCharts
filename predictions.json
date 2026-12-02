@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:52:15.825Z",
+  "generated_at": "2026-12-02T05:39:57.814Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -867,7 +867,8 @@
         ],
         "SF": [
           "Daeqwon Plowden",
-          "Alex Karaban"
+          "Alex Karaban",
+          "Otega Oweh"
         ],
         "PF": [
           "Dylan Cardwell",
@@ -955,21 +956,21 @@
       },
       "bench": {
         "PG": [
-          "Brice Sensabaugh",
+          "Cam Thomas",
           "Isaiah Collier"
         ],
         "SG": [
-          "Josh Okogie",
-          "Cam Thomas"
+          "Brice Sensabaugh",
+          "Kobe Bufkin"
         ],
         "SF": [
-          "Kyle Filipowski",
-          "Kobe Bufkin",
+          "Josh Okogie",
+          "Harrison Ingram",
           "Sviatoslav Mykhailiuk"
         ],
         "PF": [
+          "Kyle Filipowski",
           "Mo Bamba",
-          "Harrison Ingram",
           "Lauri Markkanen"
         ],
         "C": [
