@@ -288,22 +288,24 @@
     "PG": [
       "Daniss Jenkins",
       "Elijah Harkless",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cade Cunningham"
     ],
     "SG": [
       "Isaiah Joe",
-      "__SPACER__",
       "Chaz Lanier",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ebuka Okorie"
     ],
     "SF": [
       "Duncan Robinson",
       "Ron Holland",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Kevin Huerter"
+      "Kevin Huerter",
+      "__SPACER__"
     ],
     "PF": [
       "Ausar Thompson",
@@ -315,10 +317,10 @@
     ],
     "C": [
       "John Collins",
+      "Paul Reed",
       "Tolu Smith",
       "Ugonna Onyenso",
       "__SEPARATOR__",
-      "Paul Reed",
       "Jalen Duren"
     ]
   },
