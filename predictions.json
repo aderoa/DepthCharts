@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:37:27.923Z",
+  "generated_at": "2026-12-03T22:06:34.874Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -749,7 +749,7 @@
       "starters": {
         "PG": "Tyrese Maxey",
         "SG": "VJ Edgecombe",
-        "SF": "Kentavious Caldwell-Pope",
+        "SF": "LeBron James",
         "PF": "Jabari Walker",
         "C": "Adem Bona"
       },
@@ -760,13 +760,12 @@
         ],
         "SG": [
           "Anfernee Simons",
-          "Caleb Love",
-          "LeBron James"
+          "Caleb Love"
         ],
         "SF": [
+          "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "Dean Wade",
-          "Trey Kaufman-Renn"
+          "Dean Wade"
         ],
         "PF": [
           "Justin Edwards",
@@ -833,7 +832,8 @@
         "SF": [
           "Jayson Kent",
           "Chris Youngblood",
-          "Vit Krejci"
+          "Vit Krejci",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Micah Potter",
