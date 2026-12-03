@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:06:44.549Z",
+  "generated_at": "2026-12-03T22:06:51.052Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -755,8 +755,7 @@
       },
       "bench": {
         "PG": [
-          "Labaron Philon",
-          "Jaylen Brown"
+          "Labaron Philon"
         ],
         "SG": [
           "Anfernee Simons",
@@ -765,11 +764,12 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "Dean Wade"
+          "Jaylen Brown"
         ],
         "PF": [
           "Dominick Barlow",
-          "Justin Edwards"
+          "Justin Edwards",
+          "Dean Wade"
         ],
         "C": [
           "Joel Embiid",
