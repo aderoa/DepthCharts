@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:27:28.168Z",
+  "generated_at": "2026-12-03T04:27:42.427Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -408,9 +408,9 @@
     "LAC": {
       "starters": {
         "PG": "Darius Garland",
-        "SG": "Derrick Jones",
-        "SF": "Max Strus",
-        "PF": "Rui Hachimura",
+        "SG": "Max Strus",
+        "SF": "Kobe Sanders",
+        "PF": "Baba Miller",
         "C": "Brook Lopez"
       },
       "bench": {
@@ -425,13 +425,13 @@
           "Jordan Miller"
         ],
         "SF": [
-          "Kobe Sanders",
           "Gradey Dick",
-          "Brandon Ingram"
+          "Brandon Ingram",
+          "Derrick Jones"
         ],
         "PF": [
-          "Baba Miller",
-          "Nick Martinelli"
+          "Nick Martinelli",
+          "Rui Hachimura"
         ],
         "C": [
           "Isaiah Jackson",
