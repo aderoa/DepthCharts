@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:26:17.830Z",
+  "generated_at": "2026-12-03T04:26:25.175Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -951,24 +951,24 @@
         "PG": "Keyonte George",
         "SG": "Darryn Peterson",
         "SF": "Ace Bailey",
-        "PF": "Kyle Filipowski",
+        "PF": "Josh Okogie",
         "C": "Jusuf Nurkic"
       },
       "bench": {
         "PG": [
-          "Cam Thomas",
           "Isaiah Collier"
         ],
         "SG": [
-          "Brice Sensabaugh",
+          "Cam Thomas",
           "Kobe Bufkin"
         ],
         "SF": [
-          "Josh Okogie",
+          "Brice Sensabaugh",
           "Harrison Ingram",
           "Sviatoslav Mykhailiuk"
         ],
         "PF": [
+          "Kyle Filipowski",
           "Jonas Aidoo",
           "Josh Green",
           "Lauri Markkanen"
