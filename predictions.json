@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:24:39.733Z",
+  "generated_at": "2026-12-03T04:25:08.864Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -849,9 +849,9 @@
     "SAC": {
       "starters": {
         "PG": "Darius Acuff",
-        "SG": "De'Andre Hunter",
-        "SF": "Keegan Murray",
-        "PF": "Precious Achiuwa",
+        "SG": "Emanuel Sharp",
+        "SF": "De'Andre Hunter",
+        "PF": "Keegan Murray",
         "C": "Domantas Sabonis"
       },
       "bench": {
@@ -862,16 +862,15 @@
           "Ben Simmons"
         ],
         "SG": [
-          "Emanuel Sharp",
+          "Daeqwon Plowden",
           "Leaky Black",
           "Zach LaVine"
         ],
         "SF": [
-          "Daeqwon Plowden",
-          "Alex Karaban",
-          "Otega Oweh"
+          "Alex Karaban"
         ],
         "PF": [
+          "Precious Achiuwa",
           "Dylan Cardwell",
           "Jonathan Mogbo"
         ],
