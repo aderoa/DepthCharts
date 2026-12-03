@@ -611,23 +611,24 @@
     ],
     "SF": [
       "Jaden McDaniels",
-      "Cody Williams",
       "Isaiah Evans",
+      "__SPACER__",
       "__SEPARATOR__",
       "Anthony Edwards"
     ],
     "PF": [
       "Jonathan Kuminga",
-      "Trey Lyles",
+      "Cody Williams",
       "Johni Broome",
       "__SEPARATOR__",
-      "Jaylen Clark",
-      "Trey Kaufman-Renn"
+      "Jaylen Clark"
     ],
     "C": [
-      "Rudy Gobert",
       "Joan Beringer",
-      "Rocco Zikarsky"
+      "Trey Lyles",
+      "Rocco Zikarsky",
+      "__SEPARATOR__",
+      "Rudy Gobert"
     ]
   },
   "NOP": {
