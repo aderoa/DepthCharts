@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:33:08.899Z",
+  "generated_at": "2026-12-03T00:33:24.831Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -566,11 +566,11 @@
           "Gary Trent Jr"
         ],
         "PF": [
-          "Nate Ament"
+          "Nate Ament",
+          "Jericho Sims"
         ],
         "C": [
           "Pete Nance",
-          "Jericho Sims",
           "Bogoljub Markovic",
           "Myles Turner"
         ]
