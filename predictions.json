@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:26:46.429Z",
+  "generated_at": "2026-12-03T04:26:54.056Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -793,20 +793,20 @@
           "Jalen Green"
         ],
         "SG": [
-          "Jamaree Bouyea"
+          "Jamaree Bouyea",
+          "Koa Peat"
         ],
         "SF": [
           "Luke Kennard",
-          "Koa Peat"
+          "Rasheer Fleming"
         ],
         "PF": [
           "Ryan Dunn",
-          "Rasheer Fleming"
+          "Drew Timme"
         ],
         "C": [
           "Oso Ighodaro",
           "Duop Reath",
-          "Drew Timme",
           "Mark Williams"
         ]
       }
