@@ -777,36 +777,36 @@
       "Tyrese Maxey",
       "Labaron Philon",
       "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Jaylen Brown"
     ],
     "SG": [
       "VJ Edgecombe",
       "Anfernee Simons",
-      "Caleb Love",
-      "__SEPARATOR__",
-      "LeBron James"
+      "Caleb Love"
     ],
     "SF": [
+      "LeBron James",
       "Kentavious Caldwell-Pope",
       "Rayan Rupert",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Dean Wade",
-      "Trey Kaufman-Renn"
+      "Dean Wade"
     ],
     "PF": [
       "Jabari Walker",
       "Justin Edwards",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Dominick Barlow"
+      "Dominick Barlow",
+      "__SPACER__"
     ],
     "C": [
       "Adem Bona",
       "Tacko Fall",
+      "Joel Embiid",
       "__SPACER__",
       "__SEPARATOR__",
-      "Joel Embiid",
       "Ariel Hukporti"
     ]
   },
@@ -861,7 +861,8 @@
       "Jayson Kent",
       "Chris Youngblood",
       "__SEPARATOR__",
-      "Vit Krejci"
+      "Vit Krejci",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
