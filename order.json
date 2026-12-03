@@ -812,10 +812,12 @@
   },
   "PHX": {
     "PG": [
-      "Jalen Green",
       "Collin Gillespie",
       "Pat Spencer",
-      "__SPACER__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Jalen Green"
     ],
     "SG": [
       "Devin Booker",
@@ -836,8 +838,8 @@
       "__SPACER__"
     ],
     "C": [
-      "Oso Ighodaro",
       "Khaman Maluach",
+      "Oso Ighodaro",
       "Duop Reath",
       "Drew Timme",
       "__SEPARATOR__",
