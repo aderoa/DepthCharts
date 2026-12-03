@@ -894,22 +894,20 @@
       "Ben Simmons"
     ],
     "SG": [
-      "De'Andre Hunter",
       "Emanuel Sharp",
+      "Daeqwon Plowden",
       "Leaky Black",
       "__SPACER__",
       "__SEPARATOR__",
       "Zach LaVine"
     ],
     "SF": [
-      "Keegan Murray",
-      "Daeqwon Plowden",
+      "De'Andre Hunter",
       "Alex Karaban",
-      "__SPACER__",
-      "__SPACER__",
-      "Otega Oweh"
+      "__SPACER__"
     ],
     "PF": [
+      "Keegan Murray",
       "Precious Achiuwa",
       "Dylan Cardwell",
       "Jonathan Mogbo",
@@ -918,7 +916,8 @@
     "C": [
       "Domantas Sabonis",
       "Maxime Raynaud",
-      "Mason Plumlee"
+      "Mason Plumlee",
+      "__SPACER__"
     ]
   },
   "SAS": {
