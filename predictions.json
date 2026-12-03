@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:26:54.056Z",
+  "generated_at": "2026-12-03T04:27:03.744Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -789,12 +789,12 @@
       "bench": {
         "PG": [
           "Jordan Goodwin",
-          "Pat Spencer",
-          "Jalen Green"
+          "Pat Spencer"
         ],
         "SG": [
           "Jamaree Bouyea",
-          "Koa Peat"
+          "Koa Peat",
+          "Jalen Green"
         ],
         "SF": [
           "Luke Kennard",
