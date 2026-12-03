@@ -777,9 +777,7 @@
       "Tyrese Maxey",
       "Labaron Philon",
       "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Jaylen Brown"
+      "__SEPARATOR__"
     ],
     "SG": [
       "VJ Edgecombe",
@@ -790,22 +788,19 @@
       "LeBron James",
       "Kentavious Caldwell-Pope",
       "Rayan Rupert",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Dean Wade"
+      "Jaylen Brown"
     ],
     "PF": [
       "Jabari Walker",
       "Dominick Barlow",
       "Justin Edwards",
-      "__SPACER__"
+      "Dean Wade"
     ],
     "C": [
       "Adem Bona",
       "Joel Embiid",
       "Tacko Fall",
-      "__SPACER__",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ]
