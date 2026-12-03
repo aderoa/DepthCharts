@@ -966,28 +966,28 @@
     "SG": [
       "Ja'Kobe Walter",
       "Alijah Martin",
-      "Malachi Smith",
+      "__SPACER__",
       "__SEPARATOR__",
       "RJ Barrett"
     ],
     "SF": [
       "Allen Graves",
+      "Malachi Smith",
       "Kevin McCullar",
       "__SEPARATOR__",
-      "Kawhi Leonard",
-      "Kyle Anderson"
+      "Kawhi Leonard"
     ],
     "PF": [
       "Jamison Battle",
-      "Trayce Jackson-Davis",
+      "Kyle Anderson",
       "__SPACER__",
       "__SEPARATOR__",
       "Scottie Barnes"
     ],
     "C": [
       "Jakob Poeltl",
+      "Trayce Jackson-Davis",
       "Nate Bittle",
-      "__SPACER__",
       "__SEPARATOR__",
       "Collin Murray-Boyles"
     ]
