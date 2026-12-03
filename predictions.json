@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:03:07.890Z",
+  "generated_at": "2026-12-03T21:37:27.923Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -832,17 +832,15 @@
         ],
         "SF": [
           "Jayson Kent",
-          "Vit Krejci",
-          "Lajae Jones",
-          "Vsevolod Ishchenko"
+          "Chris Youngblood",
+          "Vit Krejci"
         ],
         "PF": [
           "Micah Potter",
-          "Chris Youngblood"
+          "Robert Williams"
         ],
         "C": [
           "Branden Carlson",
-          "Robert Williams",
           "Yang Hansen"
         ]
       }
