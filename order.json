@@ -427,28 +427,30 @@
       "Bradley Beal"
     ],
     "SG": [
-      "Derrick Jones",
+      "Max Strus",
       "Kris Dunn",
       "Jalen Pickett",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
     "SF": [
-      "Max Strus",
       "Kobe Sanders",
       "Gradey Dick",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Brandon Ingram"
+      "Brandon Ingram",
+      "Derrick Jones"
     ],
     "PF": [
-      "Rui Hachimura",
       "Baba Miller",
-      "Nick Martinelli"
+      "Nick Martinelli",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Rui Hachimura"
     ],
     "C": [
       "Brook Lopez",
       "Isaiah Jackson",
+      "__SPACER__",
       "__SEPARATOR__",
       "Yanic Konan Niederhauser"
     ]
