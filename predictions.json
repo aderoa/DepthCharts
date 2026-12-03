@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:26:32.146Z",
+  "generated_at": "2026-12-03T04:26:39.930Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -780,16 +780,16 @@
     },
     "PHX": {
       "starters": {
-        "PG": "Jalen Green",
+        "PG": "Collin Gillespie",
         "SG": "Devin Booker",
         "SF": "Dillon Brooks",
         "PF": "Miles Bridges",
-        "C": "Oso Ighodaro"
+        "C": "Khaman Maluach"
       },
       "bench": {
         "PG": [
-          "Collin Gillespie",
-          "Pat Spencer"
+          "Pat Spencer",
+          "Jalen Green"
         ],
         "SG": [
           "Jordan Goodwin",
@@ -804,7 +804,7 @@
           "Rasheer Fleming"
         ],
         "C": [
-          "Khaman Maluach",
+          "Oso Ighodaro",
           "Duop Reath",
           "Drew Timme",
           "Mark Williams"
