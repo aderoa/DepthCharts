@@ -569,27 +569,27 @@
     ],
     "SG": [
       "Tyler Herro",
-      "Caris LeVert",
       "AJ Green",
+      "Caris LeVert",
       "Cormac Ryan"
     ],
     "SF": [
       "Jaime Jaquez",
       "Ousmane Dieng",
       "Gary Trent Jr",
-      "__SPACER__",
       "__SPACER__"
     ],
     "PF": [
       "Kyle Kuzma",
       "Nate Ament",
-      "Jericho Sims"
+      "Jericho Sims",
+      "__SPACER__"
     ],
     "C": [
       "Kel'el Ware",
       "Pete Nance",
-      "__SPACER__",
       "Bogoljub Markovic",
+      "__SPACER__",
       "__SEPARATOR__",
       "Myles Turner"
     ]
