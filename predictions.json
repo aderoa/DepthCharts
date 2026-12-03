@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:33:24.831Z",
+  "generated_at": "2026-12-03T00:33:42.367Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -920,7 +920,7 @@
         "PG": "Jamal Shead",
         "SG": "Ja'Kobe Walter",
         "SF": "Allen Graves",
-        "PF": "Scottie Barnes",
+        "PF": "Trayce Jackson-Davis",
         "C": "Jakob Poeltl"
       },
       "bench": {
@@ -940,10 +940,10 @@
         ],
         "PF": [
           "Kyle Anderson",
-          "Nate Bittle"
+          "Scottie Barnes"
         ],
         "C": [
-          "Trayce Jackson-Davis",
+          "Nate Bittle",
           "Collin Murray-Boyles"
         ]
       }
