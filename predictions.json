@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:06:51.052Z",
+  "generated_at": "2026-12-04T00:27:33.762Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -764,7 +764,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "Jaylen Brown"
+          "Jaylen Brown",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Dominick Barlow",
@@ -882,21 +883,20 @@
     "SAS": {
       "starters": {
         "PG": "De'Aaron Fox",
-        "SG": "Dylan Harper",
-        "SF": "Julian Champagnie",
+        "SG": "Stephon Castle",
+        "SF": "Dylan Harper",
         "PF": "Devin Vassell",
         "C": "Victor Wembanyama"
       },
       "bench": {
         "PG": [
+          "Keldon Johnson",
           "Jordan McLaughlin",
           "Ja'Kobi Gillespie"
         ],
-        "SG": [
-          "Keldon Johnson",
-          "Stephon Castle"
-        ],
+        "SG": [],
         "SF": [
+          "Julian Champagnie",
           "Harrison Barnes",
           "David Jones",
           "Tobias Harris"
