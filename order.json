@@ -385,9 +385,10 @@
   "IND": {
     "PG": [
       "Braden Smith",
-      "Quenton Jackson",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
+      "Quenton Jackson",
       "Tyrese Haliburton"
     ],
     "SG": [
@@ -401,20 +402,20 @@
       "Aaron Nesmith",
       "Obi Toppin",
       "Kobe Brown",
-      "__SEPARATOR__",
-      "Ben Sheppard"
+      "__SEPARATOR__"
     ],
     "PF": [
       "Pascal Siakam",
       "Jalen Slawson",
       "Jarace Walker",
       "__SEPARATOR__",
-      "Johnny Furphy"
+      "Ben Sheppard"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
-      "Larry Nance Jr"
+      "Larry Nance Jr",
+      "Johnny Furphy"
     ]
   },
   "LAC": {
