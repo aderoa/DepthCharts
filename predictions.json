@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:27:41.887Z",
+  "generated_at": "2026-12-04T00:28:26.600Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -173,18 +173,18 @@
     "CLE": {
       "starters": {
         "PG": "Donovan Mitchell",
-        "SG": "Sam Merrill",
+        "SG": "James Harden",
         "SF": "Jaylon Tyson",
         "PF": "Peyton Watson",
         "C": "Jarrett Allen"
       },
       "bench": {
         "PG": [
-          "Craig Porter",
-          "James Harden"
+          "Tyrese Proctor",
+          "Craig Porter"
         ],
         "SG": [
-          "Tyrese Proctor",
+          "Sam Merrill",
           "Zack Austin"
         ],
         "SF": [
