@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:13:46.521Z",
+  "generated_at": "2026-12-05T23:13:51.870Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -351,16 +351,16 @@
       },
       "bench": {
         "PG": [
-          "Marcus Smart",
           "Reed Sheppard",
           "Bruce Thornton"
         ],
         "SG": [
-          "Bogdan Bogdanovic",
+          "Marcus Smart",
           "Jae'Sean Tate",
           "Isaiah Crawford"
         ],
         "SF": [
+          "Bogdan Bogdanovic",
           "Tari Eason",
           "Julian Phillips"
         ],
