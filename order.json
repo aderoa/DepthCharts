@@ -358,13 +358,12 @@
   "HOU": {
     "PG": [
       "Fred VanVleet",
-      "Marcus Smart",
       "Reed Sheppard",
       "Bruce Thornton"
     ],
     "SG": [
       "Amen Thompson",
-      "Bogdan Bogdanovic",
+      "Marcus Smart",
       "Jae'Sean Tate",
       "__SPACER__",
       "__SEPARATOR__",
@@ -372,21 +371,22 @@
     ],
     "SF": [
       "Kevin Durant",
+      "Bogdan Bogdanovic",
       "Tari Eason",
       "Julian Phillips",
       "__SPACER__"
     ],
     "PF": [
       "Jabari Smith",
-      "Steven Adams",
       "Quadir Copeland",
+      "__SPACER__",
       "__SPACER__"
     ],
     "C": [
       "Alperen Sengun",
+      "Steven Adams",
       "Clint Capela",
-      "Oscar Tshiebwe",
-      "__SPACER__"
+      "Oscar Tshiebwe"
     ]
   },
   "IND": {
