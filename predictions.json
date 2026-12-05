@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:18:35.868Z",
+  "generated_at": "2026-12-05T23:18:43.710Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -790,19 +790,19 @@
       "bench": {
         "PG": [
           "Collin Gillespie",
-          "Jordan Goodwin",
           "Pat Spencer"
         ],
         "SG": [
-          "Jamaree Bouyea",
-          "Koa Peat"
+          "Jordan Goodwin",
+          "Jamaree Bouyea"
         ],
         "SF": [
           "Luke Kennard",
-          "Rasheer Fleming"
+          "Koa Peat"
         ],
         "PF": [
           "Ryan Dunn",
+          "Rasheer Fleming",
           "Drew Timme"
         ],
         "C": [
