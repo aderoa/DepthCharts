@@ -606,6 +606,7 @@
       "Ayo Dosunmu",
       "Zyon Pullin",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "LaMelo Ball"
     ],
@@ -613,29 +614,31 @@
       "Terrence Shannon",
       "Bones Hyland",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Donte DiVincenzo"
     ],
     "SF": [
       "Jaden McDaniels",
+      "Cody Williams",
       "Isaiah Evans",
-      "Johni Broome",
+      "__SPACER__",
       "__SEPARATOR__",
       "Anthony Edwards"
     ],
     "PF": [
       "Jonathan Kuminga",
-      "Cody Williams",
+      "Trey Lyles",
+      "Johni Broome",
       "__SPACER__",
       "__SEPARATOR__",
       "Jaylen Clark"
     ],
     "C": [
+      "Rudy Gobert",
+      "__SPACER__",
       "Joan Beringer",
-      "Trey Lyles",
-      "Rocco Zikarsky",
-      "__SEPARATOR__",
-      "Rudy Gobert"
+      "Rocco Zikarsky"
     ]
   },
   "NOP": {
