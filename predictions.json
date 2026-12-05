@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:13:51.870Z",
+  "generated_at": "2026-12-05T23:13:54.158Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -361,10 +361,10 @@
         ],
         "SF": [
           "Bogdan Bogdanovic",
-          "Tari Eason",
           "Julian Phillips"
         ],
         "PF": [
+          "Tari Eason",
           "Quadir Copeland"
         ],
         "C": [
