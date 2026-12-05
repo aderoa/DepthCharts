@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:14:35.959Z",
+  "generated_at": "2026-12-05T23:14:39.526Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -418,12 +418,12 @@
       "bench": {
         "PG": [
           "Keaton Wagler",
-          "Cam Christie",
-          "Bradley Beal"
+          "Cam Christie"
         ],
         "SG": [
           "Kris Dunn",
-          "Gradey Dick"
+          "Gradey Dick",
+          "Bradley Beal"
         ],
         "SF": [
           "Max Strus",
