@@ -212,30 +212,29 @@
     "PG": [
       "Kyrie Irving",
       "Walter Clayton",
-      "Marcus Sasser",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Sergio De Larrea"
+      "Marcus Sasser"
     ],
     "SG": [
       "Max Christie",
       "Naji Marshall",
       "Jett Howard",
       "__SEPARATOR__",
-      "Caleb Martin"
+      "Sergio De Larrea"
     ],
     "SF": [
       "Cooper Flagg",
       "Santiago Aldama",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Tarik Biberovic"
+      "Caleb Martin"
     ],
     "PF": [
       "Zaccharie Risacher",
       "PJ Washington",
-      "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Tobi Lawal"
+      "Tobi Lawal",
+      "Tarik Biberovic"
     ],
     "C": [
       "Daniel Gafford",
