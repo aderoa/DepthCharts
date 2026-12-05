@@ -842,7 +842,6 @@
       "Scoot Henderson",
       "__SPACER__",
       "__SEPARATOR__",
-      "Jrue Holiday",
       "Damian Lillard"
     ],
     "SG": [
@@ -850,19 +849,20 @@
       "Chris Youngblood",
       "John Tonje",
       "__SEPARATOR__",
-      "Shaedon Sharpe"
+      "Jrue Holiday"
     ],
     "SF": [
       "Toumani Camara",
-      "__SPACER__",
       "Jayson Kent",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Vit Krejci"
+      "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
+      "Robert Williams",
       "Micah Potter",
-      "Robert Williams"
+      "Vit Krejci"
     ],
     "C": [
       "Donovan Clingan",
