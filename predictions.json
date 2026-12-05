@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:44:54.578Z",
+  "generated_at": "2026-12-05T01:21:30.166Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -11,21 +11,21 @@
       },
       "bench": {
         "PG": [
-          "RayJ Dennis"
+          "RayJ Dennis",
+          "Corey Kispert"
         ],
         "SG": [
-          "Corey Kispert",
-          "Jalen Wilson",
+          "Luguentz Dort",
           "CJ McCollum"
         ],
         "SF": [
-          "Luguentz Dort",
-          "Dorian Finney-Smith",
+          "Aaron Wiggins",
+          "Jalen Wilson",
           "Asa Newell"
         ],
         "PF": [
-          "Aaron Wiggins",
           "Jock Landale",
+          "Dorian Finney-Smith",
           "Mouhamed Gueye"
         ],
         "C": [
