@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:07:28.698Z",
+  "generated_at": "2026-12-05T22:14:53.854Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -648,7 +648,7 @@
         "SG": "OG Anunoby",
         "SF": "Mikal Bridges",
         "PF": "Josh Hart",
-        "C": "James Wiseman"
+        "C": "Karl-Anthony Towns"
       },
       "bench": {
         "PG": [
@@ -666,12 +666,12 @@
         ],
         "PF": [
           "Pacome Dadiet",
-          "Dalton Knecht",
-          "Karl-Anthony Towns"
+          "Dalton Knecht"
         ],
         "C": [
-          "Mohamed Diawara",
-          "Andre Drummond"
+          "Andre Drummond",
+          "James Wiseman",
+          "Mohamed Diawara"
         ]
       }
     },
