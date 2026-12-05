@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:14:24.161Z",
+  "generated_at": "2026-12-05T23:14:35.959Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -418,25 +418,25 @@
       "bench": {
         "PG": [
           "Keaton Wagler",
+          "Cam Christie",
           "Bradley Beal"
         ],
         "SG": [
-          "Max Strus",
           "Kris Dunn",
-          "Cam Christie",
-          "Jordan Miller"
+          "Gradey Dick"
         ],
         "SF": [
-          "Kobe Sanders",
-          "Gradey Dick",
-          "Jalen Pickett"
+          "Max Strus",
+          "Jalen Pickett",
+          "Jordan Miller"
         ],
         "PF": [
           "Baba Miller",
-          "Nick Martinelli"
+          "Kobe Sanders"
         ],
         "C": [
           "Isaiah Jackson",
+          "Nick Martinelli",
           "Yanic Konan Niederhauser"
         ]
       }
