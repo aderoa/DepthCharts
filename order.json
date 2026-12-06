@@ -647,32 +647,34 @@
     "PG": [
       "Jeremiah Fears",
       "Jordan Poole",
-      "Jaron Pierre",
-      "Jalen Green"
+      "Jaron Pierre"
     ],
     "SG": [
+      "Jalen Green",
       "Bryce McGowens",
       "Trendon Watford",
       "AJ Johnson",
-      "__SEPARATOR__",
       "Herb Jones"
     ],
     "SF": [
       "Trey Murphy",
       "Saddiq Bey",
       "Julian Reese",
+      "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
     ],
     "PF": [
       "Zion Williamson",
       "Karlo Matkovic",
-      "Malik Dia"
+      "Malik Dia",
+      "__SPACER__"
     ],
     "C": [
       "Yves Missi",
       "Derik Queen",
-      "DeAndre Jordan"
+      "DeAndre Jordan",
+      "__SPACER__"
     ]
   },
   "NYK": {
