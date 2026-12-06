@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:28:27.090Z",
+  "generated_at": "2026-12-06T17:45:46.666Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -666,7 +666,8 @@
         ],
         "SF": [
           "Landry Shamet",
-          "Dalton Knecht"
+          "Dalton Knecht",
+          "Lajae Jones"
         ],
         "PF": [
           "Pacome Dadiet",
@@ -832,7 +833,8 @@
         ],
         "SF": [
           "Jayson Kent",
-          "Shaedon Sharpe"
+          "Shaedon Sharpe",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Micah Potter",
@@ -994,21 +996,20 @@
           "Reece Beekman"
         ],
         "SG": [
-          "Bilal Coulibaly",
           "Tre Mann",
-          "Jamir Watkins",
-          "Otega Oweh"
+          "Jamir Watkins"
         ],
         "SF": [
           "Khris Middleton",
           "Justin Champagnie"
         ],
         "PF": [
-          "Will Riley",
+          "Bilal Coulibaly",
           "Anthony Gill",
           "Tristan Vukcevic"
         ],
         "C": [
+          "Will Riley",
           "Deandre Ayton",
           "Felix Okpara"
         ]
