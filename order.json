@@ -319,11 +319,11 @@
   },
   "GSW": {
     "PG": [
+      "Stephen Curry",
       "De'Anthony Melton",
       "Brandon Williams",
       "LJ Cryer",
-      "__SEPARATOR__",
-      "Stephen Curry"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Brandin Podziemski",
@@ -335,8 +335,7 @@
       "Georges Niang",
       "__SPACER__",
       "__SEPARATOR__",
-      "Jimmy Butler",
-      "Lajae Jones"
+      "Jimmy Butler"
     ],
     "PF": [
       "Draymond Green",
