@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:40:21.287Z",
+  "generated_at": "2026-12-06T23:47:03.604Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -180,10 +180,10 @@
       },
       "bench": {
         "PG": [
+          "Tyrese Proctor",
           "Craig Porter"
         ],
         "SG": [
-          "Tyrese Proctor",
           "Zack Austin",
           "Meleek Thomas"
         ],
@@ -899,7 +899,8 @@
         "SF": [
           "Julian Champagnie",
           "David Jones",
-          "Tobias Harris"
+          "Tobias Harris",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Carter Bryant",
