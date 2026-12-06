@@ -389,32 +389,28 @@
   },
   "IND": {
     "PG": [
+      "Tyrese Haliburton",
+      "TJ McConnell",
       "Braden Smith",
       "Kelly Oubre",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Tyrese Haliburton"
+      "__SPACER__"
     ],
     "SG": [
       "Andrew Nembhard",
       "Obi Toppin",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "TJ McConnell"
+      "__SPACER__"
     ],
     "SF": [
       "Aaron Nesmith",
       "Jarace Walker",
-      "__SPACER__",
       "Kobe Brown",
-      "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "PF": [
       "Pascal Siakam",
       "Jalen Slawson",
-      "__SEPARATOR__",
-      "Ben Sheppard"
+      "Ben Sheppard",
+      "__SPACER__"
     ],
     "C": [
       "Ivica Zubac",
