@@ -176,13 +176,14 @@
   "CLE": {
     "PG": [
       "Donovan Mitchell",
+      "Tyrese Proctor",
       "Craig Porter",
       "__SPACER__"
     ],
     "SG": [
       "James Harden",
-      "Tyrese Proctor",
       "Zack Austin",
+      "__SEPARATOR__",
       "Meleek Thomas"
     ],
     "SF": [
@@ -937,7 +938,8 @@
       "Julian Champagnie",
       "David Jones",
       "__SEPARATOR__",
-      "Tobias Harris"
+      "Tobias Harris",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Devin Vassell",
