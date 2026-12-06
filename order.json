@@ -957,13 +957,13 @@
     "PG": [
       "Jamal Shead",
       "Jaden Bradley",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Immanuel Quickley"
+      "Immanuel Quickley",
+      "__SPACER__"
     ],
     "SG": [
       "Ja'Kobe Walter",
       "Alijah Martin",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "RJ Barrett"
@@ -972,22 +972,23 @@
       "Allen Graves",
       "Malachi Smith",
       "Kevin McCullar",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kawhi Leonard"
     ],
     "PF": [
+      "Scottie Barnes",
       "Jamison Battle",
       "Kyle Anderson",
-      "Nate Bittle",
-      "__SEPARATOR__",
-      "Scottie Barnes"
+      "Nate Bittle"
     ],
     "C": [
       "Jakob Poeltl",
-      "Trayce Jackson-Davis",
+      "Collin Murray-Boyles",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
-      "Collin Murray-Boyles"
+      "Trayce Jackson-Davis"
     ]
   },
   "UTA": {
