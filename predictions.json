@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:19:13.063Z",
+  "generated_at": "2026-12-06T21:32:38.816Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -648,9 +648,9 @@
     "NYK": {
       "starters": {
         "PG": "Jalen Brunson",
-        "SG": "OG Anunoby",
-        "SF": "Mikal Bridges",
-        "PF": "Josh Hart",
+        "SG": "Mikal Bridges",
+        "SF": "Josh Hart",
+        "PF": "Pacome Dadiet",
         "C": "Karl-Anthony Towns"
       },
       "bench": {
@@ -667,10 +667,9 @@
         "SF": [
           "Landry Shamet",
           "Dalton Knecht",
-          "Lajae Jones"
+          "OG Anunoby"
         ],
         "PF": [
-          "Pacome Dadiet",
           "Mohamed Diawara"
         ],
         "C": [
