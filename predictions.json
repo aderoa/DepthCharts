@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:19:01.296Z",
+  "generated_at": "2026-12-06T19:19:06.431Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -791,12 +791,12 @@
       "bench": {
         "PG": [
           "Pat Spencer",
-          "Jamaree Bouyea"
+          "Jamaree Bouyea",
+          "Dejounte Murray"
         ],
         "SG": [
           "Jordan Goodwin",
-          "Koa Peat",
-          "Dejounte Murray"
+          "Koa Peat"
         ],
         "SF": [
           "Luke Kennard",
