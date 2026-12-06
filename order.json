@@ -955,9 +955,9 @@
   },
   "TOR": {
     "PG": [
+      "Immanuel Quickley",
       "Jamal Shead",
       "Jaden Bradley",
-      "Immanuel Quickley",
       "__SPACER__"
     ],
     "SG": [
@@ -971,7 +971,7 @@
     "SF": [
       "Allen Graves",
       "Malachi Smith",
-      "__SPACER__",
+      "Kyle Anderson",
       "__SPACER__",
       "__SEPARATOR__",
       "Kawhi Leonard"
@@ -979,8 +979,8 @@
     "PF": [
       "Scottie Barnes",
       "Jamison Battle",
-      "Kyle Anderson",
-      "Nate Bittle"
+      "Nate Bittle",
+      "__SPACER__"
     ],
     "C": [
       "Jakob Poeltl",
