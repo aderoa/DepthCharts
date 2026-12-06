@@ -106,11 +106,9 @@
   "CHA": {
     "PG": [
       "Coby White",
+      "Dennis Schroeder",
       "Christian Anderson",
-      "Kylan Boswell",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Dennis Schroeder"
+      "Kylan Boswell"
     ],
     "SG": [
       "Grayson Allen",
@@ -118,8 +116,7 @@
       "Michael Ajayi",
       "__SPACER__",
       "__SEPARATOR__",
-      "Kon Knueppel",
-      "Vsevolod Ishchenko"
+      "Kon Knueppel"
     ],
     "SF": [
       "Brandon Miller",
@@ -131,13 +128,13 @@
       "Naz Reid",
       "Grant Williams",
       "Royce O'Neale",
-      "PJ Hall",
-      "__SPACER__"
+      "PJ Hall"
     ],
     "C": [
       "Moussa Diabate",
       "Ryan Kalkbrenner",
-      "Hannes Steinbach"
+      "Hannes Steinbach",
+      "__SPACER__"
     ]
   },
   "CHI": {
@@ -392,30 +389,36 @@
       "Tyrese Haliburton",
       "TJ McConnell",
       "Braden Smith",
-      "Kelly Oubre",
       "__SPACER__"
     ],
     "SG": [
       "Andrew Nembhard",
-      "Obi Toppin",
+      "Kelly Oubre",
+      "__SPACER__",
       "__SPACER__"
     ],
     "SF": [
       "Aaron Nesmith",
-      "Jarace Walker",
+      "Obi Toppin",
       "Kobe Brown",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "PF": [
       "Pascal Siakam",
+      "Jarace Walker",
       "Jalen Slawson",
-      "Ben Sheppard",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Ben Sheppard"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
       "Larry Nance Jr",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Johnny Furphy"
     ]
   },
