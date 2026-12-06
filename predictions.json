@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:39:57.285Z",
+  "generated_at": "2026-12-06T23:40:21.287Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -580,8 +580,8 @@
       "starters": {
         "PG": "Ayo Dosunmu",
         "SG": "Terrence Shannon",
-        "SF": "Cody Williams",
-        "PF": "Jonathan Kuminga",
+        "SF": "Jonathan Kuminga",
+        "PF": "Trey Lyles",
         "C": "Rudy Gobert"
       },
       "bench": {
@@ -598,7 +598,7 @@
           "Anthony Edwards"
         ],
         "PF": [
-          "Trey Lyles",
+          "Cody Williams",
           "Johni Broome",
           "Jaylen Clark"
         ],
