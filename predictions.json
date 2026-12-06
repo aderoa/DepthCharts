@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:32:38.816Z",
+  "generated_at": "2026-12-06T21:32:42.971Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -650,7 +650,7 @@
         "PG": "Jalen Brunson",
         "SG": "Mikal Bridges",
         "SF": "Josh Hart",
-        "PF": "Pacome Dadiet",
+        "PF": "Mohamed Diawara",
         "C": "Karl-Anthony Towns"
       },
       "bench": {
@@ -661,16 +661,16 @@
         ],
         "SG": [
           "Miles McBride",
-          "Tyler Nickel",
           "Jordan Clarkson"
         ],
         "SF": [
           "Landry Shamet",
-          "Dalton Knecht",
+          "Tyler Nickel",
           "OG Anunoby"
         ],
         "PF": [
-          "Mohamed Diawara"
+          "Pacome Dadiet",
+          "Dalton Knecht"
         ],
         "C": [
           "Andre Drummond",
