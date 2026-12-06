@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:32:47.413Z",
+  "generated_at": "2026-12-06T21:36:52.744Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -666,7 +666,8 @@
         "SF": [
           "Landry Shamet",
           "Tyler Nickel",
-          "OG Anunoby"
+          "OG Anunoby",
+          "Lajae Jones"
         ],
         "PF": [
           "Pacome Dadiet",
@@ -789,8 +790,8 @@
       },
       "bench": {
         "PG": [
-          "Pat Spencer",
           "Jamaree Bouyea",
+          "Pat Spencer",
           "Dejounte Murray"
         ],
         "SG": [
