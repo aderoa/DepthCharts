@@ -621,15 +621,15 @@
       "Donte DiVincenzo"
     ],
     "SF": [
-      "Cody Williams",
+      "Jonathan Kuminga",
       "Isaiah Evans",
       "__SPACER__",
       "__SEPARATOR__",
       "Anthony Edwards"
     ],
     "PF": [
-      "Jonathan Kuminga",
       "Trey Lyles",
+      "Cody Williams",
       "Johni Broome",
       "__SEPARATOR__",
       "Jaylen Clark"
@@ -638,6 +638,7 @@
       "Rudy Gobert",
       "Joan Beringer",
       "Rocco Zikarsky",
+      "__SEPARATOR__",
       "Jaden McDaniels"
     ]
   },
