@@ -697,7 +697,8 @@
       "Landry Shamet",
       "Tyler Nickel",
       "__SPACER__",
-      "OG Anunoby"
+      "OG Anunoby",
+      "Lajae Jones"
     ],
     "PF": [
       "Mohamed Diawara",
@@ -819,15 +820,15 @@
   "PHX": {
     "PG": [
       "Collin Gillespie",
-      "Pat Spencer",
       "Jamaree Bouyea",
+      "Pat Spencer",
+      "__SEPARATOR__",
       "Dejounte Murray"
     ],
     "SG": [
       "Devin Booker",
       "Jordan Goodwin",
-      "Koa Peat",
-      "__SEPARATOR__"
+      "Koa Peat"
     ],
     "SF": [
       "Dillon Brooks",
