@@ -696,7 +696,8 @@
       "Mikal Bridges",
       "Landry Shamet",
       "Dalton Knecht",
-      "__SPACER__"
+      "__SPACER__",
+      "Lajae Jones"
     ],
     "PF": [
       "Josh Hart",
@@ -870,7 +871,8 @@
       "Jayson Kent",
       "__SPACER__",
       "__SEPARATOR__",
-      "Shaedon Sharpe"
+      "Shaedon Sharpe",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
@@ -1039,27 +1041,28 @@
       "Bilal Coulibaly",
       "Tre Mann",
       "__SEPARATOR__",
-      "Jamir Watkins",
-      "Otega Oweh"
+      "Jamir Watkins"
     ],
     "SF": [
       "AJ Dybantsa",
-      "Khris Middleton",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
       "Anthony Davis",
-      "Will Riley",
+      "Khris Middleton",
       "Anthony Gill",
+      "__SEPARATOR__",
       "Tristan Vukcevic"
     ],
     "C": [
       "Alex Sarr",
-      "Deandre Ayton",
+      "Will Riley",
       "__SPACER__",
       "__SEPARATOR__",
+      "Deandre Ayton",
       "Felix Okpara"
     ]
   }
