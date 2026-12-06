@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:22:34.754Z",
+  "generated_at": "2026-12-06T22:22:42.837Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -581,7 +581,7 @@
       "starters": {
         "PG": "Ayo Dosunmu",
         "SG": "Terrence Shannon",
-        "SF": "Jaden McDaniels",
+        "SF": "Cody Williams",
         "PF": "Jonathan Kuminga",
         "C": "Rudy Gobert"
       },
@@ -595,7 +595,6 @@
           "Donte DiVincenzo"
         ],
         "SF": [
-          "Cody Williams",
           "Isaiah Evans",
           "Anthony Edwards"
         ],
@@ -606,7 +605,8 @@
         ],
         "C": [
           "Joan Beringer",
-          "Rocco Zikarsky"
+          "Rocco Zikarsky",
+          "Jaden McDaniels"
         ]
       }
     },
