@@ -682,12 +682,12 @@
       "Jalen Brunson",
       "Jose Alvarado",
       "Tyler Kolek",
-      "Jaden Akins"
+      "__SPACER__"
     ],
     "SG": [
       "Mikal Bridges",
       "Miles McBride",
-      "Tyler Nickel",
+      "Jaden Akins",
       "__SPACER__",
       "__SEPARATOR__",
       "Jordan Clarkson"
@@ -695,14 +695,14 @@
     "SF": [
       "Josh Hart",
       "Landry Shamet",
-      "Dalton Knecht",
+      "Tyler Nickel",
       "__SPACER__",
       "OG Anunoby"
     ],
     "PF": [
       "Mohamed Diawara",
       "Pacome Dadiet",
-      "__SPACER__"
+      "Dalton Knecht"
     ],
     "C": [
       "Karl-Anthony Towns",
