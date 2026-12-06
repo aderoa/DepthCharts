@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:50:40.573Z",
+  "generated_at": "2026-12-06T21:18:07.436Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -614,7 +614,7 @@
     "NOP": {
       "starters": {
         "PG": "Jeremiah Fears",
-        "SG": "Bryce McGowens",
+        "SG": "Jalen Green",
         "SF": "Trey Murphy",
         "PF": "Zion Williamson",
         "C": "Yves Missi"
@@ -622,10 +622,10 @@
       "bench": {
         "PG": [
           "Jordan Poole",
-          "Jaron Pierre",
-          "Jalen Green"
+          "Jaron Pierre"
         ],
         "SG": [
+          "Bryce McGowens",
           "Trendon Watford",
           "AJ Johnson",
           "Herb Jones"
