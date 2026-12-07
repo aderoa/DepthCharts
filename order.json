@@ -643,13 +643,14 @@
     "PG": [
       "Jeremiah Fears",
       "Jordan Poole",
-      "Jaron Pierre"
+      "Jaron Pierre",
+      "__SPACER__"
     ],
     "SG": [
       "Jalen Green",
       "Bryce McGowens",
-      "__SPACER__",
-      "AJ Johnson"
+      "AJ Johnson",
+      "__SPACER__"
     ],
     "SF": [
       "Trey Murphy",
@@ -662,15 +663,16 @@
     "PF": [
       "Zion Williamson",
       "Saddiq Bey",
-      "Karlo Matkovic",
       "Julian Reese",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
       "Yves Missi",
       "Derik Queen",
       "DeAndre Jordan",
-      "Malik Dia"
+      "Malik Dia",
+      "Karlo Matkovic"
     ]
   },
   "NYK": {
@@ -886,7 +888,7 @@
     "PG": [
       "Darius Acuff",
       "Gabe Vincent",
-      "Malik Monk",
+      "__SPACER__",
       "Sean Pedulla",
       "__SEPARATOR__",
       "Ben Simmons"
@@ -894,7 +896,7 @@
     "SG": [
       "De'Andre Hunter",
       "Emanuel Sharp",
-      "Daeqwon Plowden",
+      "Malik Monk",
       "__SPACER__",
       "__SEPARATOR__",
       "Zach LaVine"
@@ -902,20 +904,20 @@
     "SF": [
       "Keegan Murray",
       "Leaky Black",
-      "Alex Karaban",
+      "Daeqwon Plowden",
       "__SPACER__"
     ],
     "PF": [
       "Precious Achiuwa",
       "Dylan Cardwell",
-      "Jonathan Mogbo",
+      "Alex Karaban",
       "__SPACER__"
     ],
     "C": [
       "Domantas Sabonis",
       "Maxime Raynaud",
-      "Mason Plumlee",
-      "__SPACER__"
+      "Jonathan Mogbo",
+      "Mason Plumlee"
     ]
   },
   "SAS": {
