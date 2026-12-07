@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:09:37.519Z",
+  "generated_at": "2026-12-07T17:35:57.171Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -633,13 +633,13 @@
         ],
         "PF": [
           "Saddiq Bey",
-          "Karlo Matkovic",
           "Julian Reese"
         ],
         "C": [
           "Derik Queen",
           "DeAndre Jordan",
-          "Malik Dia"
+          "Malik Dia",
+          "Karlo Matkovic"
         ]
       }
     },
