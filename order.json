@@ -140,38 +140,33 @@
   },
   "CHI": {
     "PG": [
-      "Josh Giddey",
       "Tre Jones",
       "Jaylin Sellers",
-      "__SPACER__"
+      "Josh Giddey"
     ],
     "SG": [
       "Buddy Hield",
       "Jordan Hawkins",
       "Dailyn Swain",
-      "__SPACER__",
       "__SEPARATOR__",
       "Norman Powell"
     ],
     "SF": [
       "Isaac Okoro",
       "Noa Essengue",
-      "Leonard Miller",
-      "__SPACER__"
+      "Leonard Miller"
     ],
     "PF": [
       "Matas Buzelis",
       "Patrick Williams",
       "Zach Collins",
-      "__SPACER__",
       "__SEPARATOR__",
       "Caleb Wilson"
     ],
     "C": [
       "Jalen Smith",
       "Nicolas Claxton",
-      "Tobe Awaka",
-      "__SPACER__"
+      "Tobe Awaka"
     ]
   },
   "CLE": {
