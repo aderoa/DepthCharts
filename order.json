@@ -635,6 +635,7 @@
       "__SPACER__"
     ],
     "SG": [
+      "Herb Jones",
       "Jalen Green",
       "Bryce McGowens",
       "AJ Johnson",
@@ -642,7 +643,6 @@
     ],
     "SF": [
       "Trey Murphy",
-      "Herb Jones",
       "Trendon Watford",
       "__SPACER__",
       "__SEPARATOR__",
@@ -652,14 +652,14 @@
       "Zion Williamson",
       "Saddiq Bey",
       "Julian Reese",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "C": [
       "Yves Missi",
       "Derik Queen",
       "DeAndre Jordan",
       "Malik Dia",
+      "__SEPARATOR__",
       "Karlo Matkovic"
     ]
   },
