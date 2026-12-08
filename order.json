@@ -141,13 +141,15 @@
   "CHI": {
     "PG": [
       "Tre Jones",
+      "Dailyn Swain",
       "Jaylin Sellers",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Josh Giddey"
     ],
     "SG": [
       "Buddy Hield",
       "Jordan Hawkins",
-      "Dailyn Swain",
       "__SEPARATOR__",
       "Norman Powell"
     ],
@@ -1027,36 +1029,35 @@
       "Trae Young",
       "Tre Johnson",
       "Carlton Carrington",
-      "__SEPARATOR__",
-      "Reece Beekman"
+      "Jamir Watkins"
     ],
     "SG": [
       "Kyshawn George",
       "Tre Mann",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Jamir Watkins"
+      "Jamir Watkins",
+      "Justin Champagnie"
     ],
     "SF": [
       "AJ Dybantsa",
-      "__SPACER__",
       "Khris Middleton",
-      "__SPACER__",
+      "John Ukomadu",
       "__SEPARATOR__",
-      "Justin Champagnie"
+      "Tristan Vukcevic"
     ],
     "PF": [
       "Anthony Davis",
       "Bilal Coulibaly",
       "Anthony Gill",
       "__SEPARATOR__",
-      "Tristan Vukcevic"
+      "Deandre Ayton"
     ],
     "C": [
       "Alex Sarr",
       "Will Riley",
       "__SPACER__",
       "__SEPARATOR__",
-      "Deandre Ayton",
       "Felix Okpara"
     ]
   }
