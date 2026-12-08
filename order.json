@@ -86,7 +86,8 @@
       "Keon Ellis",
       "__SPACER__",
       "Josh Minott",
-      "Chaney Johnson"
+      "Chaney Johnson",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Julius Randle",
@@ -122,7 +123,8 @@
       "Brandon Miller",
       "Sion James",
       "Tidjane Salaun",
-      "__SPACER__"
+      "__SPACER__",
+      "Otega Oweh"
     ],
     "PF": [
       "Naz Reid",
@@ -906,33 +908,34 @@
   "SAS": {
     "PG": [
       "De'Aaron Fox",
-      "Keldon Johnson",
+      "Jordan McLaughlin",
       "Ja'Kobi Gillespie"
     ],
     "SG": [
       "Stephon Castle",
-      "Harrison Barnes",
-      "Jordan McLaughlin"
+      "Keldon Johnson"
     ],
     "SF": [
       "Dylan Harper",
-      "Julian Champagnie",
+      "Harrison Barnes",
       "David Jones",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Tobias Harris",
-      "Trey Kaufman-Renn"
+      "Tobias Harris"
     ],
     "PF": [
       "Devin Vassell",
-      "Carter Bryant",
+      "Julian Champagnie",
       "Maliq Brown",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ],
     "C": [
       "Victor Wembanyama",
-      "Luke Kornet",
-      "Tarris Reed"
+      "Carter Bryant",
+      "Tarris Reed",
+      "__SEPARATOR__",
+      "Luke Kornet"
     ]
   },
   "TOR": {
