@@ -78,20 +78,19 @@
     ],
     "SG": [
       "Michael Porter",
-      "Keon Ellis",
       "Terance Mann",
-      "__SPACER__"
+      "Drake Powell"
     ],
     "SF": [
       "Danny Wolf",
-      "Drake Powell",
+      "Keon Ellis",
+      "__SPACER__",
       "Josh Minott",
       "Chaney Johnson"
     ],
     "PF": [
       "Julius Randle",
       "Grant Nelson",
-      "__SPACER__",
       "Joshua Jefferson",
       "__SPACER__",
       "__SEPARATOR__",
@@ -100,7 +99,8 @@
     "C": [
       "Day'Ron Sharpe",
       "Noah Clowney",
-      "Tyler Bilodeau"
+      "Tyler Bilodeau",
+      "__SPACER__"
     ]
   },
   "CHA": {
