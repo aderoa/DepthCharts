@@ -491,6 +491,7 @@
       "Ty Jerome",
       "Cam Spencer",
       "Javon Small",
+      "__SPACER__",
       "__SEPARATOR__",
       "Scotty Pippen Jr"
     ],
@@ -498,6 +499,7 @@
       "Cedric Coward",
       "Jahmai Mashack",
       "Olivier-Maxence Prosper",
+      "__SPACER__",
       "__SEPARATOR__",
       "Richie Saunders"
     ],
@@ -505,20 +507,23 @@
       "Jaylen Wells",
       "Taylor Hendricks",
       "Karim Lopez",
+      "__SPACER__",
       "__SEPARATOR__",
       "GG Jackson"
     ],
     "PF": [
       "Kris Murray",
+      "Jerami Grant",
       "Lawson Lovering",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cameron Boozer"
     ],
     "C": [
       "Zach Edey",
       "Isaiah Stewart",
-      "Quinten Post",
-      "Jerami Grant"
+      "Quinten Post"
     ]
   },
   "MIA": {
