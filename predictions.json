@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:19:44.211Z",
+  "generated_at": "2026-12-09T01:45:59.140Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -489,7 +489,6 @@
         ],
         "SG": [
           "Jahmai Mashack",
-          "Olivier-Maxence Prosper",
           "Scotty Pippen Jr"
         ],
         "SF": [
@@ -498,8 +497,9 @@
           "Richie Saunders"
         ],
         "PF": [
-          "Jerami Grant",
+          "Olivier-Maxence Prosper",
           "Lawson Lovering",
+          "Jerami Grant",
           "GG Jackson"
         ],
         "C": [
@@ -833,7 +833,8 @@
         "SF": [
           "Jayson Kent",
           "Shaedon Sharpe",
-          "Vsevolod Ishchenko"
+          "Vsevolod Ishchenko",
+          "Lajae Jones"
         ],
         "PF": [
           "Micah Potter",
