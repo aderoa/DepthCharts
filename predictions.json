@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:04:48.613Z",
+  "generated_at": "2026-12-09T22:05:43.890Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -286,21 +286,20 @@
           "Cade Cunningham"
         ],
         "SG": [
-          "Kevin Huerter",
-          "Chaz Lanier"
+          "Chaz Lanier",
+          "Javonte Green"
         ],
         "SF": [
-          "Ron Holland",
-          "Isaac Jones",
-          "Taurean Prince",
-          "Lajae Jones"
+          "Kevin Huerter",
+          "Taurean Prince"
         ],
         "PF": [
-          "Javonte Green",
-          "Tolu Smith"
+          "Ron Holland",
+          "Isaac Jones",
+          "Paul Reed"
         ],
         "C": [
-          "Paul Reed",
+          "Tolu Smith",
           "Ugonna Onyenso",
           "Jalen Duren"
         ]
