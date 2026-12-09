@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:35:57.171Z",
+  "generated_at": "2026-12-09T00:47:55.664Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -58,11 +58,11 @@
           "Dillon Mitchell"
         ],
         "PF": [
-          "Mitchell Robinson",
           "Hugo Gonzalez",
           "Amari Williams"
         ],
         "C": [
+          "Mitchell Robinson",
           "Luka Garza",
           "Chris Cenac"
         ]
@@ -83,22 +83,22 @@
           "Nolan Traore"
         ],
         "SG": [
-          "Keon Ellis",
-          "Terance Mann"
+          "Terance Mann",
+          "Drake Powell"
         ],
         "SF": [
+          "Keon Ellis",
+          "Josh Minott",
           "Chaney Johnson",
-          "Drake Powell",
           "Trey Kaufman-Renn"
         ],
         "PF": [
           "Grant Nelson",
-          "Josh Minott",
+          "Joshua Jefferson",
           "Moritz Wagner"
         ],
         "C": [
           "Noah Clowney",
-          "Joshua Jefferson",
           "Tyler Bilodeau"
         ]
       }
@@ -113,18 +113,19 @@
       },
       "bench": {
         "PG": [
-          "Dennis Schroeder",
           "Christian Anderson",
           "Kylan Boswell"
         ],
         "SG": [
-          "Sion James",
+          "Dennis Schroeder",
+          "Liam McNeeley",
           "Michael Ajayi",
           "Kon Knueppel"
         ],
         "SF": [
+          "Sion James",
           "Tidjane Salaun",
-          "Liam McNeeley"
+          "Otega Oweh"
         ],
         "PF": [
           "Grant Williams",
@@ -139,7 +140,7 @@
     },
     "CHI": {
       "starters": {
-        "PG": "Josh Giddey",
+        "PG": "Tre Jones",
         "SG": "Buddy Hield",
         "SF": "Isaac Okoro",
         "PF": "Matas Buzelis",
@@ -147,12 +148,12 @@
       },
       "bench": {
         "PG": [
-          "Tre Jones",
-          "Jaylin Sellers"
+          "Dailyn Swain",
+          "Jaylin Sellers",
+          "Josh Giddey"
         ],
         "SG": [
           "Jordan Hawkins",
-          "Dailyn Swain",
           "Norman Powell"
         ],
         "SF": [
@@ -310,8 +311,8 @@
         "PG": "Stephen Curry",
         "SG": "Brandin Podziemski",
         "SF": "Yaxel Lendeborg",
-        "PF": "Draymond Green",
-        "C": "Charles Bassey"
+        "PF": "Gui Santos",
+        "C": "Draymond Green"
       },
       "bench": {
         "PG": [
@@ -328,12 +329,12 @@
           "Jimmy Butler"
         ],
         "PF": [
-          "Gui Santos",
+          "Al Horford",
           "Graham Ike",
           "Moses Moody"
         ],
         "C": [
-          "Al Horford",
+          "Charles Bassey",
           "Malevy Leons",
           "Kristaps Porzingis"
         ]
@@ -399,8 +400,8 @@
           "Ben Sheppard"
         ],
         "C": [
-          "Jay Huff",
           "Larry Nance Jr",
+          "Jay Huff",
           "Johnny Furphy"
         ]
       }
@@ -475,7 +476,7 @@
     },
     "MEM": {
       "starters": {
-        "PG": "Ty Jerome",
+        "PG": "Cam Spencer",
         "SG": "Cedric Coward",
         "SF": "Jaylen Wells",
         "PF": "Kris Murray",
@@ -484,27 +485,27 @@
       "bench": {
         "PG": [
           "Javon Small",
-          "Scotty Pippen Jr"
+          "Ty Jerome"
         ],
         "SG": [
-          "Cam Spencer",
+          "Jahmai Mashack",
           "Olivier-Maxence Prosper",
-          "Richie Saunders"
+          "Scotty Pippen Jr"
         ],
         "SF": [
-          "Jahmai Mashack",
+          "Taylor Hendricks",
           "Karim Lopez",
-          "GG Jackson"
+          "Richie Saunders"
         ],
         "PF": [
-          "Taylor Hendricks",
+          "Jerami Grant",
           "Lawson Lovering",
-          "Cameron Boozer"
+          "GG Jackson"
         ],
         "C": [
           "Isaiah Stewart",
           "Quinten Post",
-          "Jerami Grant"
+          "Cameron Boozer"
         ]
       }
     },
@@ -513,7 +514,7 @@
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
         "SF": "Pelle Larsson",
-        "PF": "Giannis Antetokounmpo",
+        "PF": "Bobby Portis",
         "C": "Bam Adebayo"
       },
       "bench": {
@@ -527,16 +528,16 @@
         ],
         "SF": [
           "Andrew Wiggins",
-          "Tim Hardaway Jr"
-        ],
-        "PF": [
-          "Nikola Jovic",
-          "Simone Fontecchio",
+          "Tim Hardaway Jr",
           "Keshad Johnson"
         ],
-        "C": [
-          "Bobby Portis",
+        "PF": [
+          "Simone Fontecchio",
           "Nick Richards",
+          "Giannis Antetokounmpo"
+        ],
+        "C": [
+          "Nikola Jovic",
           "Vladislav Goldin"
         ]
       }
@@ -612,7 +613,7 @@
     "NOP": {
       "starters": {
         "PG": "Jeremiah Fears",
-        "SG": "Jalen Green",
+        "SG": "Herb Jones",
         "SF": "Trey Murphy",
         "PF": "Zion Williamson",
         "C": "Yves Missi"
@@ -623,12 +624,12 @@
           "Jaron Pierre"
         ],
         "SG": [
-          "Bryce McGowens",
+          "Jalen Green",
           "AJ Johnson"
         ],
         "SF": [
-          "Herb Jones",
           "Trendon Watford",
+          "Bryce McGowens",
           "Bennedict Mathurin"
         ],
         "PF": [
@@ -856,25 +857,25 @@
       "bench": {
         "PG": [
           "Gabe Vincent",
-          "Malik Monk",
           "Sean Pedulla",
           "Ben Simmons"
         ],
         "SG": [
           "Emanuel Sharp",
-          "Daeqwon Plowden",
+          "Malik Monk",
           "Zach LaVine"
         ],
         "SF": [
           "Leaky Black",
-          "Alex Karaban"
+          "Daeqwon Plowden"
         ],
         "PF": [
           "Dylan Cardwell",
-          "Jonathan Mogbo"
+          "Alex Karaban"
         ],
         "C": [
           "Maxime Raynaud",
+          "Jonathan Mogbo",
           "Mason Plumlee"
         ]
       }
@@ -889,27 +890,26 @@
       },
       "bench": {
         "PG": [
-          "Keldon Johnson",
+          "Jordan McLaughlin",
           "Ja'Kobi Gillespie"
         ],
         "SG": [
-          "Harrison Barnes",
-          "Jordan McLaughlin"
+          "Keldon Johnson"
         ],
         "SF": [
-          "Julian Champagnie",
+          "Harrison Barnes",
           "David Jones",
-          "Tobias Harris",
-          "Trey Kaufman-Renn"
+          "Tobias Harris"
         ],
         "PF": [
-          "Carter Bryant",
+          "Julian Champagnie",
           "Maliq Brown",
           "Jayden Quaintance"
         ],
         "C": [
-          "Luke Kornet",
-          "Tarris Reed"
+          "Carter Bryant",
+          "Tarris Reed",
+          "Luke Kornet"
         ]
       }
     },
@@ -992,24 +992,25 @@
         "PG": [
           "Tre Johnson",
           "Carlton Carrington",
-          "Reece Beekman"
+          "Jamir Watkins"
         ],
         "SG": [
           "Tre Mann",
-          "Jamir Watkins"
+          "Jamir Watkins",
+          "Justin Champagnie"
         ],
         "SF": [
           "Khris Middleton",
-          "Justin Champagnie"
+          "John Ukomadu",
+          "Tristan Vukcevic"
         ],
         "PF": [
           "Bilal Coulibaly",
           "Anthony Gill",
-          "Tristan Vukcevic"
+          "Deandre Ayton"
         ],
         "C": [
           "Will Riley",
-          "Deandre Ayton",
           "Felix Okpara"
         ]
       }
