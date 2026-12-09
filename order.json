@@ -141,35 +141,36 @@
   },
   "CHI": {
     "PG": [
+      "Josh Giddey",
       "Tre Jones",
       "Dailyn Swain",
-      "Jaylin Sellers",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Josh Giddey"
+      "Jaylin Sellers"
     ],
     "SG": [
+      "Norman Powell",
       "Buddy Hield",
       "Jordan Hawkins",
-      "__SEPARATOR__",
-      "Norman Powell"
+      "__SPACER__"
     ],
     "SF": [
       "Isaac Okoro",
       "Noa Essengue",
-      "Leonard Miller"
+      "Leonard Miller",
+      "__SPACER__"
     ],
     "PF": [
       "Matas Buzelis",
       "Patrick Williams",
       "Zach Collins",
+      "__SPACER__",
       "__SEPARATOR__",
       "Caleb Wilson"
     ],
     "C": [
       "Jalen Smith",
       "Nicolas Claxton",
-      "Tobe Awaka"
+      "Tobe Awaka",
+      "__SPACER__"
     ]
   },
   "CLE": {
@@ -494,7 +495,8 @@
       "Cedric Coward",
       "Scotty Pippen Jr",
       "__SEPARATOR__",
-      "Olivier-Maxence Prosper"
+      "Olivier-Maxence Prosper",
+      "Richie Saunders"
     ],
     "SF": [
       "Jaylen Wells",
@@ -502,14 +504,13 @@
       "__SPACER__",
       "Karim Lopez",
       "__SEPARATOR__",
-      "Richie Saunders"
+      "Jerami Grant"
     ],
     "PF": [
       "Kris Murray",
       "Taylor Hendricks",
       "Lawson Lovering",
       "__SEPARATOR__",
-      "Jerami Grant",
       "GG Jackson"
     ],
     "C": [
