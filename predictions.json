@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:46:07.768Z",
+  "generated_at": "2026-12-09T01:47:33.254Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -488,18 +488,18 @@
           "Ty Jerome"
         ],
         "SG": [
-          "Jahmai Mashack",
-          "Scotty Pippen Jr"
-        ],
-        "SF": [
-          "Taylor Hendricks",
-          "Karim Lopez",
+          "Scotty Pippen Jr",
+          "Olivier-Maxence Prosper",
           "Richie Saunders"
         ],
+        "SF": [
+          "Jahmai Mashack",
+          "Karim Lopez",
+          "Jerami Grant"
+        ],
         "PF": [
-          "Olivier-Maxence Prosper",
+          "Taylor Hendricks",
           "Lawson Lovering",
-          "Jerami Grant",
           "GG Jackson"
         ],
         "C": [
