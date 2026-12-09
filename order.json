@@ -216,30 +216,35 @@
       "Kyrie Irving",
       "Walter Clayton",
       "Marcus Sasser",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Sergio De Larrea"
     ],
     "SG": [
       "Caleb Martin",
       "Zaccharie Risacher",
       "Max Christie",
-      "Jett Howard",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "SF": [
       "Cooper Flagg",
       "Naji Marshall",
+      "Jett Howard",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Tarik Biberovic"
     ],
     "PF": [
       "PJ Washington",
       "Santiago Aldama",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "Tobi Lawal",
+      "__SPACER__"
     ],
     "C": [
       "Daniel Gafford",
       "Morez Johnson",
       "Moussa Cisse",
+      "__SPACER__",
       "__SEPARATOR__",
       "Dereck Lively"
     ]
