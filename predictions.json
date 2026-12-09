@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:17:31.141Z",
+  "generated_at": "2026-12-09T22:17:35.788Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -220,15 +220,16 @@
         ],
         "SG": [
           "Zaccharie Risacher",
-          "Max Christie",
-          "Jett Howard"
+          "Max Christie"
         ],
         "SF": [
           "Naji Marshall",
+          "Jett Howard",
           "Tarik Biberovic"
         ],
         "PF": [
-          "Santiago Aldama"
+          "Santiago Aldama",
+          "Tobi Lawal"
         ],
         "C": [
           "Morez Johnson",
