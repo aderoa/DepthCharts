@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:22:39.176Z",
+  "generated_at": "2026-12-09T22:04:45.846Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -175,8 +175,8 @@
       "starters": {
         "PG": "Donovan Mitchell",
         "SG": "James Harden",
-        "SF": "Jaylon Tyson",
-        "PF": "Peyton Watson",
+        "SF": "Peyton Watson",
+        "PF": "Evan Mobley",
         "C": "Jarrett Allen"
       },
       "bench": {
@@ -185,11 +185,12 @@
           "Craig Porter"
         ],
         "SG": [
+          "Sam Merrill",
           "Zack Austin",
           "Meleek Thomas"
         ],
         "SF": [
-          "Sam Merrill",
+          "Jaylon Tyson",
           "Norchad Omier"
         ],
         "PF": [
@@ -199,8 +200,7 @@
         ],
         "C": [
           "Thomas Bryant",
-          "Khalifa Diop",
-          "Evan Mobley"
+          "Khalifa Diop"
         ]
       }
     },
