@@ -908,32 +908,37 @@
   "SAS": {
     "PG": [
       "De'Aaron Fox",
+      "Keldon Johnson",
       "Jordan McLaughlin",
       "Ja'Kobi Gillespie"
     ],
     "SG": [
       "Stephon Castle",
-      "Keldon Johnson"
+      "Harrison Barnes",
+      "__SPACER__",
+      "__SPACER__"
     ],
     "SF": [
       "Dylan Harper",
-      "Harrison Barnes",
+      "Julian Champagnie",
       "David Jones",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Tobias Harris"
     ],
     "PF": [
       "Devin Vassell",
-      "Julian Champagnie",
+      "Carter Bryant",
       "Maliq Brown",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ],
     "C": [
       "Victor Wembanyama",
-      "Carter Bryant",
       "Tarris Reed",
+      "__SPACER__",
       "__SEPARATOR__",
       "Luke Kornet"
     ]
