@@ -569,15 +569,16 @@
     "SG": [
       "Tyler Herro",
       "AJ Green",
-      "Caris LeVert",
-      "Cormac Ryan"
+      "Cormac Ryan",
+      "__SPACER__"
     ],
     "SF": [
       "Jaime Jaquez",
       "Ousmane Dieng",
-      "Gary Trent Jr",
+      "Caris LeVert",
       "__SPACER__",
-      "Otega Oweh"
+      "__SEPARATOR__",
+      "Gary Trent Jr"
     ],
     "PF": [
       "Kyle Kuzma",
