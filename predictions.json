@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:43:48.015Z",
+  "generated_at": "2026-12-10T23:43:54.397Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -925,21 +925,21 @@
           "Jaden Bradley"
         ],
         "SG": [
-          "Malachi Smith",
-          "Kevin McCullar"
+          "Alijah Martin",
+          "Malachi Smith"
         ],
         "SF": [
           "Allen Graves",
-          "Alijah Martin",
-          "Kyle Anderson",
+          "Kevin McCullar",
           "Kawhi Leonard"
         ],
         "PF": [
           "Jamison Battle",
-          "Nate Bittle"
+          "Kyle Anderson"
         ],
         "C": [
           "Collin Murray-Boyles",
+          "Nate Bittle",
           "Trayce Jackson-Davis"
         ]
       }
