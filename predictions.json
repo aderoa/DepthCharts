@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:20:35.537Z",
+  "generated_at": "2026-12-10T20:04:29.754Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -594,18 +594,18 @@
           "Donte DiVincenzo"
         ],
         "SF": [
-          "Cody Williams",
           "Isaiah Evans",
+          "Johni Broome",
           "Anthony Edwards"
         ],
         "PF": [
-          "Trey Lyles",
-          "Johni Broome",
+          "Cody Williams",
           "Jaylen Clark"
         ],
         "C": [
-          "Joan Beringer",
-          "Rocco Zikarsky"
+          "Trey Lyles",
+          "Rocco Zikarsky",
+          "Joan Beringer"
         ]
       }
     },
