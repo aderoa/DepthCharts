@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:04:33.401Z",
+  "generated_at": "2026-12-10T22:25:17.352Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -557,13 +557,12 @@
         ],
         "SG": [
           "AJ Green",
-          "Caris LeVert",
           "Cormac Ryan"
         ],
         "SF": [
           "Ousmane Dieng",
-          "Gary Trent Jr",
-          "Otega Oweh"
+          "Caris LeVert",
+          "Gary Trent Jr"
         ],
         "PF": [
           "Pete Nance",
