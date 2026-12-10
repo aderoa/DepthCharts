@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:37:05.582Z",
+  "generated_at": "2026-12-10T15:37:30.411Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -780,7 +780,7 @@
     },
     "PHX": {
       "starters": {
-        "PG": "Collin Gillespie",
+        "PG": "Dejounte Murray",
         "SG": "Devin Booker",
         "SF": "Dillon Brooks",
         "PF": "Miles Bridges",
@@ -788,9 +788,9 @@
       },
       "bench": {
         "PG": [
+          "Collin Gillespie",
           "Jamaree Bouyea",
-          "Pat Spencer",
-          "Dejounte Murray"
+          "Pat Spencer"
         ],
         "SG": [
           "Jordan Goodwin",
