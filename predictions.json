@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:36:34.357Z",
+  "generated_at": "2026-12-10T15:37:05.582Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -580,8 +580,8 @@
       "starters": {
         "PG": "Ayo Dosunmu",
         "SG": "Terrence Shannon",
-        "SF": "Jonathan Kuminga",
-        "PF": "Trey Lyles",
+        "SF": "Jaden McDaniels",
+        "PF": "Jonathan Kuminga",
         "C": "Rudy Gobert"
       },
       "bench": {
@@ -594,18 +594,18 @@
           "Donte DiVincenzo"
         ],
         "SF": [
+          "Cody Williams",
           "Isaiah Evans",
           "Anthony Edwards"
         ],
         "PF": [
-          "Cody Williams",
+          "Trey Lyles",
           "Johni Broome",
           "Jaylen Clark"
         ],
         "C": [
           "Joan Beringer",
-          "Rocco Zikarsky",
-          "Jaden McDaniels"
+          "Rocco Zikarsky"
         ]
       }
     },
