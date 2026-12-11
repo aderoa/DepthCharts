@@ -793,23 +793,21 @@
   },
   "PHX": {
     "PG": [
-      "Dejounte Murray",
       "Collin Gillespie",
-      "Pat Spencer",
-      "__SPACER__"
+      "Dejounte Murray",
+      "Pat Spencer"
     ],
     "SG": [
       "Devin Booker",
       "Jordan Goodwin",
-      "Jamaree Bouyea",
-      "__SPACER__"
+      "Jamaree Bouyea"
     ],
     "SF": [
       "Dillon Brooks",
       "Koa Peat",
       "Rasheer Fleming",
-      "Luke Kennard",
-      "__SPACER__"
+      "__SEPARATOR__",
+      "Luke Kennard"
     ],
     "PF": [
       "Miles Bridges",
@@ -820,7 +818,6 @@
       "Khaman Maluach",
       "Oso Ighodaro",
       "Duop Reath",
-      "__SPACER__",
       "__SEPARATOR__",
       "Mark Williams"
     ]
