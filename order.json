@@ -624,29 +624,31 @@
   "NOP": {
     "PG": [
       "Jeremiah Fears",
-      "Jordan Poole",
+      "Terance Mann",
       "Jaron Pierre",
+      "__SPACER__",
       "__SPACER__"
     ],
     "SG": [
       "Herb Jones",
       "Jalen Green",
-      "AJ Johnson",
-      "__SPACER__"
+      "AJ Johnson"
     ],
     "SF": [
-      "Trey Murphy",
       "Saddiq Bey",
       "Bryce McGowens",
+      "Michael Porter",
       "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
     ],
     "PF": [
       "Zion Williamson",
-      "Karlo Matkovic",
       "Trendon Watford",
-      "Julian Reese"
+      "Julian Reese",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Karlo Matkovic"
     ],
     "C": [
       "Yves Missi",
@@ -774,7 +776,8 @@
       "Kentavious Caldwell-Pope",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "Jaylen Brown"
+      "Jaylen Brown",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
