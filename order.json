@@ -975,14 +975,12 @@
     "PG": [
       "Keyonte George",
       "Isaiah Collier",
-      "Kobe Bufkin",
-      "__SPACER__"
+      "Kobe Bufkin"
     ],
     "SG": [
       "Darryn Peterson",
       "Cam Thomas",
       "Harrison Ingram",
-      "__SPACER__",
       "__SEPARATOR__",
       "Josh Green"
     ],
@@ -990,23 +988,20 @@
       "Ace Bailey",
       "Josh Okogie",
       "Kyle Filipowski",
-      "__SPACER__",
       "__SEPARATOR__",
       "Sviatoslav Mykhailiuk"
     ],
     "PF": [
       "Lauri Markkanen",
       "Brice Sensabaugh",
-      "__SPACER__",
-      "Jonas Aidoo"
+      "Jonas Aidoo",
+      "Jaren Jackson Jr"
     ],
     "C": [
       "Jusuf Nurkic",
       "Jaxson Hayes",
       "Mo Bamba",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Jaren Jackson Jr"
+      "__SEPARATOR__"
     ]
   },
   "WAS": {
