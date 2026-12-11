@@ -322,6 +322,7 @@
       "Brandin Podziemski",
       "Will Richard",
       "__SPACER__",
+      "__SEPARATOR__",
       "Jimmy Butler"
     ],
     "SF": [
@@ -334,14 +335,14 @@
     "PF": [
       "Gui Santos",
       "Al Horford",
-      "Graham Ike",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "C": [
-      "Draymond Green",
       "Charles Bassey",
+      "Graham Ike",
       "Malevy Leons",
       "__SEPARATOR__",
+      "Draymond Green",
       "Kristaps Porzingis"
     ]
   },
