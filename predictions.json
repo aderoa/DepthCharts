@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:20:17.828Z",
+  "generated_at": "2026-12-11T01:20:36.101Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -517,21 +517,21 @@
       },
       "bench": {
         "PG": [
-          "Ryan Conwell",
+          "Dru Smith",
           "Tre Donaldson"
         ],
         "SG": [
-          "Myron Gardner",
-          "Dru Smith"
+          "Ryan Conwell",
+          "Tim Hardaway Jr"
         ],
         "SF": [
-          "Andrew Wiggins",
-          "Tim Hardaway Jr",
+          "Myron Gardner",
+          "Simone Fontecchio",
           "Keshad Johnson"
         ],
         "PF": [
-          "Nikola Jovic",
-          "Simone Fontecchio"
+          "Andrew Wiggins",
+          "Nikola Jovic"
         ],
         "C": [
           "Bobby Portis",
