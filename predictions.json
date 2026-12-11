@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:45:45.142Z",
+  "generated_at": "2026-12-11T05:25:35.856Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -612,13 +612,13 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Herb Jones",
-        "SF": "Trey Murphy",
+        "SF": "Saddiq Bey",
         "PF": "Zion Williamson",
         "C": "Yves Missi"
       },
       "bench": {
         "PG": [
-          "Jordan Poole",
+          "Terance Mann",
           "Jaron Pierre"
         ],
         "SG": [
@@ -626,14 +626,14 @@
           "AJ Johnson"
         ],
         "SF": [
-          "Saddiq Bey",
           "Bryce McGowens",
+          "Michael Porter",
           "Bennedict Mathurin"
         ],
         "PF": [
-          "Karlo Matkovic",
           "Trendon Watford",
-          "Julian Reese"
+          "Julian Reese",
+          "Karlo Matkovic"
         ],
         "C": [
           "Derik Queen",
@@ -762,7 +762,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "Jaylen Brown"
+          "Jaylen Brown",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Jabari Walker",
