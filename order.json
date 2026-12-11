@@ -86,7 +86,8 @@
       "Trey Murphy",
       "Keon Ellis",
       "Josh Minott",
-      "Chaney Johnson"
+      "Chaney Johnson",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Julius Randle",
@@ -1003,15 +1004,12 @@
     "PG": [
       "Trae Young",
       "Tre Johnson",
-      "Carlton Carrington",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "Carlton Carrington"
     ],
     "SG": [
       "Kyshawn George",
       "Khris Middleton",
       "Tre Mann",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
@@ -1019,7 +1017,6 @@
       "AJ Dybantsa",
       "Bilal Coulibaly",
       "John Ukomadu",
-      "__SPACER__",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
@@ -1027,16 +1024,13 @@
       "Anthony Davis",
       "Will Riley",
       "Anthony Gill",
-      "Tristan Vukcevic"
+      "__SEPARATOR__"
     ],
     "C": [
       "Alex Sarr",
       "Deandre Ayton",
-      "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Felix Okpara"
+      "Felix Okpara",
+      "Tristan Vukcevic"
     ]
   }
 }
