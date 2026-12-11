@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:25:45.506Z",
+  "generated_at": "2026-12-11T05:25:50.256Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -611,8 +611,8 @@
     "NOP": {
       "starters": {
         "PG": "Jeremiah Fears",
-        "SG": "Herb Jones",
-        "SF": "Michael Porter",
+        "SG": "Michael Porter",
+        "SF": "Herb Jones",
         "PF": "Zion Williamson",
         "C": "Yves Missi"
       },
