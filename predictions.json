@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:26:34.243Z",
+  "generated_at": "2026-12-11T00:26:38.671Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -532,11 +532,11 @@
         ],
         "PF": [
           "Nikola Jovic",
-          "Simone Fontecchio",
-          "Nick Richards"
+          "Simone Fontecchio"
         ],
         "C": [
           "Bobby Portis",
+          "Nick Richards",
           "Vladislav Goldin"
         ]
       }
