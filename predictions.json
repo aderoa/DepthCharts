@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:19:47.335Z",
+  "generated_at": "2026-12-11T03:19:52.902Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -324,16 +324,17 @@
           "Jimmy Butler"
         ],
         "SF": [
-          "Georges Niang",
           "Gary Payton II",
           "Moses Moody"
         ],
-        "PF": [],
+        "PF": [
+          "Georges Niang",
+          "Malevy Leons",
+          "Draymond Green"
+        ],
         "C": [
           "Al Horford",
           "Graham Ike",
-          "Malevy Leons",
-          "Draymond Green",
           "Kristaps Porzingis"
         ]
       }
