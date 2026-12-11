@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:20:49.361Z",
+  "generated_at": "2026-12-11T01:55:58.334Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -89,7 +89,8 @@
         "SF": [
           "Tyler Bilodeau",
           "Drake Powell",
-          "Chaney Johnson"
+          "Chaney Johnson",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Grant Nelson",
@@ -948,7 +949,7 @@
         "PG": "Keyonte George",
         "SG": "Darryn Peterson",
         "SF": "Ace Bailey",
-        "PF": "Brice Sensabaugh",
+        "PF": "Lauri Markkanen",
         "C": "Jusuf Nurkic"
       },
       "bench": {
@@ -966,9 +967,9 @@
           "Sviatoslav Mykhailiuk"
         ],
         "PF": [
+          "Brice Sensabaugh",
           "Kyle Filipowski",
-          "Jonas Aidoo",
-          "Lauri Markkanen"
+          "Jonas Aidoo"
         ],
         "C": [
           "Jaxson Hayes",
