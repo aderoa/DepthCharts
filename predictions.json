@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:58:56.780Z",
+  "generated_at": "2026-12-11T02:42:26.155Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -315,11 +315,11 @@
       },
       "bench": {
         "PG": [
-          "De'Anthony Melton",
-          "LJ Cryer"
+          "Brandon Williams",
+          "LJ Cryer",
+          "De'Anthony Melton"
         ],
         "SG": [
-          "Brandon Williams",
           "Will Richard"
         ],
         "SF": [
