@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:32:37.861Z",
+  "generated_at": "2026-12-11T21:48:28.281Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -392,7 +392,8 @@
         "SF": [
           "Obi Toppin",
           "Kobe Brown",
-          "Quenton Jackson"
+          "Quenton Jackson",
+          "Otega Oweh"
         ],
         "PF": [
           "Jalen Slawson",
@@ -513,7 +514,7 @@
       "starters": {
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
-        "SF": "Pelle Larsson",
+        "SF": "Andrew Wiggins",
         "PF": "Giannis Antetokounmpo",
         "C": "Bam Adebayo"
       },
@@ -524,15 +525,15 @@
           "Tre Donaldson"
         ],
         "SG": [
-          "Ryan Conwell",
-          "Simone Fontecchio"
+          "Ryan Conwell"
         ],
         "SF": [
+          "Simone Fontecchio",
           "Myron Gardner",
-          "Keshad Johnson"
+          "Keshad Johnson",
+          "Pelle Larsson"
         ],
         "PF": [
-          "Andrew Wiggins",
           "Nikola Jovic"
         ],
         "C": [
@@ -899,7 +900,8 @@
         "SF": [
           "Julian Champagnie",
           "David Jones",
-          "Tobias Harris"
+          "Tobias Harris",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Carter Bryant",
