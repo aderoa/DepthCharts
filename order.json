@@ -866,30 +866,35 @@
       "Darius Acuff",
       "Gabe Vincent",
       "Sean Pedulla",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ben Simmons"
     ],
     "SG": [
       "Leaky Black",
       "Emanuel Sharp",
+      "Daeqwon Plowden",
+      "__SPACER__",
       "__SEPARATOR__",
       "Zach LaVine"
     ],
     "SF": [
       "De'Andre Hunter",
       "Malik Monk",
-      "Daeqwon Plowden"
+      "Alex Karaban",
+      "__SPACER__"
     ],
     "PF": [
       "Keegan Murray",
       "Precious Achiuwa",
       "Dylan Cardwell",
-      "Alex Karaban"
+      "__SPACER__"
     ],
     "C": [
       "Domantas Sabonis",
       "Maxime Raynaud",
-      "Jonathan Mogbo"
+      "Jonathan Mogbo",
+      "__SPACER__"
     ]
   },
   "SAS": {
