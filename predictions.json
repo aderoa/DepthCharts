@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:19:44.550Z",
+  "generated_at": "2026-12-11T01:19:50.876Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -84,21 +84,21 @@
         ],
         "SG": [
           "Keon Ellis",
-          "Terance Mann",
-          "Drake Powell"
+          "Terance Mann"
         ],
         "SF": [
           "Tyler Bilodeau",
-          "Josh Minott",
+          "Drake Powell",
           "Chaney Johnson"
         ],
         "PF": [
           "Grant Nelson",
-          "Joshua Jefferson",
+          "Josh Minott",
           "Moritz Wagner"
         ],
         "C": [
-          "Noah Clowney"
+          "Noah Clowney",
+          "Joshua Jefferson"
         ]
       }
     },
