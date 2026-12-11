@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:48:28.281Z",
+  "generated_at": "2026-12-11T21:48:35.042Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -525,20 +525,20 @@
           "Tre Donaldson"
         ],
         "SG": [
-          "Ryan Conwell"
+          "Ryan Conwell",
+          "Myron Gardner"
         ],
         "SF": [
           "Simone Fontecchio",
-          "Myron Gardner",
           "Keshad Johnson",
           "Pelle Larsson"
         ],
         "PF": [
-          "Nikola Jovic"
+          "Nikola Jovic",
+          "Nick Richards"
         ],
         "C": [
           "Bobby Portis",
-          "Nick Richards",
           "Vladislav Goldin"
         ]
       }
