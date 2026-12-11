@@ -209,37 +209,32 @@
   "DAL": {
     "PG": [
       "Kyrie Irving",
+      "Max Christie",
       "Walter Clayton",
-      "Marcus Sasser",
-      "__SPACER__",
       "__SEPARATOR__",
       "Sergio De Larrea"
     ],
     "SG": [
       "Caleb Martin",
       "Zaccharie Risacher",
-      "Max Christie",
-      "__SPACER__"
+      "Marcus Sasser"
     ],
     "SF": [
       "Cooper Flagg",
       "Naji Marshall",
       "Jett Howard",
-      "__SPACER__",
       "__SEPARATOR__",
       "Tarik Biberovic"
     ],
     "PF": [
       "PJ Washington",
       "Santiago Aldama",
-      "Tobi Lawal",
-      "__SPACER__"
+      "Tobi Lawal"
     ],
     "C": [
       "Daniel Gafford",
       "Morez Johnson",
       "Moussa Cisse",
-      "__SPACER__",
       "__SEPARATOR__",
       "Dereck Lively"
     ]
