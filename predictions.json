@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:26:15.652Z",
+  "generated_at": "2026-12-11T05:26:23.183Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -71,7 +71,7 @@
     "BKN": {
       "starters": {
         "PG": "Mikel Brown",
-        "SG": "Keon Ellis",
+        "SG": "Danny Wolf",
         "SF": "Trey Murphy",
         "PF": "Julius Randle",
         "C": "Day'Ron Sharpe"
@@ -83,10 +83,10 @@
           "Nolan Traore"
         ],
         "SG": [
+          "Keon Ellis",
           "Jordan Poole"
         ],
         "SF": [
-          "Danny Wolf",
           "Tyler Bilodeau",
           "Drake Powell",
           "Chaney Johnson"
