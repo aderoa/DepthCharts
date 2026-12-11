@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:19:56.343Z",
+  "generated_at": "2026-12-11T03:44:54.094Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -454,22 +454,22 @@
           "Luka Doncic"
         ],
         "SG": [
+          "Ziaire Williams",
           "Bronny James",
           "Cameron Carr"
         ],
         "SF": [
-          "Ziaire Williams",
+          "Jarred Vanderbilt",
           "Adou Thiero",
           "Chris Manon"
         ],
         "PF": [
-          "Jarred Vanderbilt",
-          "Kevon Looney",
+          "Sandro Mamukelashvili",
           "Arthur Kaluma"
         ],
         "C": [
-          "Sandro Mamukelashvili",
-          "Carson Cooper"
+          "Carson Cooper",
+          "Kevon Looney"
         ]
       }
     },
