@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:46:35.597Z",
+  "generated_at": "2026-12-11T00:46:52.193Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -281,12 +281,12 @@
       },
       "bench": {
         "PG": [
-          "Elijah Harkless",
           "Ebuka Okorie",
           "Cade Cunningham"
         ],
         "SG": [
           "Chaz Lanier",
+          "Elijah Harkless",
           "Javonte Green"
         ],
         "SF": [
