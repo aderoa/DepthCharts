@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:56:08.069Z",
+  "generated_at": "2026-12-11T01:58:29.655Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -214,13 +214,13 @@
       },
       "bench": {
         "PG": [
+          "Max Christie",
           "Walter Clayton",
-          "Marcus Sasser",
           "Sergio De Larrea"
         ],
         "SG": [
           "Zaccharie Risacher",
-          "Max Christie"
+          "Marcus Sasser"
         ],
         "SF": [
           "Naji Marshall",
