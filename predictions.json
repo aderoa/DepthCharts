@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:03:57.824Z",
+  "generated_at": "2026-12-12T22:46:06.664Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -88,18 +88,17 @@
         ],
         "SF": [
           "Keon Ellis",
-          "Josh Minott",
-          "Chaney Johnson",
-          "Trey Kaufman-Renn"
+          "Chaney Johnson"
         ],
         "PF": [
-          "Grant Nelson",
+          "Josh Minott",
           "Tyler Bilodeau",
           "Moritz Wagner"
         ],
         "C": [
           "Noah Clowney",
-          "Joshua Jefferson"
+          "Joshua Jefferson",
+          "Grant Nelson"
         ]
       }
     },
@@ -141,7 +140,7 @@
     "CHI": {
       "starters": {
         "PG": "Josh Giddey",
-        "SG": "Norman Powell",
+        "SG": "Buddy Hield",
         "SF": "Isaac Okoro",
         "PF": "Matas Buzelis",
         "C": "Jalen Smith"
@@ -149,12 +148,12 @@
       "bench": {
         "PG": [
           "Tre Jones",
-          "Dailyn Swain",
           "Jaylin Sellers"
         ],
         "SG": [
-          "Buddy Hield",
-          "Jordan Hawkins"
+          "Jordan Hawkins",
+          "Dailyn Swain",
+          "Norman Powell"
         ],
         "SF": [
           "Noa Essengue",
@@ -317,10 +316,10 @@
       "bench": {
         "PG": [
           "Brandon Williams",
-          "LJ Cryer",
-          "De'Anthony Melton"
+          "LJ Cryer"
         ],
         "SG": [
+          "De'Anthony Melton",
           "Will Richard",
           "Jimmy Butler"
         ],
@@ -494,18 +493,18 @@
           "Richie Saunders"
         ],
         "SF": [
-          "Taylor Hendricks",
           "Jahmai Mashack",
+          "Jerami Grant",
           "Karim Lopez"
         ],
         "PF": [
-          "Jerami Grant",
-          "Lawson Lovering",
+          "Taylor Hendricks",
+          "Quinten Post",
           "GG Jackson"
         ],
         "C": [
           "Isaiah Stewart",
-          "Quinten Post",
+          "Lawson Lovering",
           "Cameron Boozer"
         ]
       }
@@ -514,7 +513,7 @@
       "starters": {
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
-        "SF": "Andrew Wiggins",
+        "SF": "Myron Gardner",
         "PF": "Giannis Antetokounmpo",
         "C": "Bam Adebayo"
       },
@@ -526,10 +525,10 @@
         ],
         "SG": [
           "Ryan Conwell",
-          "Myron Gardner"
+          "Simone Fontecchio"
         ],
         "SF": [
-          "Simone Fontecchio",
+          "Andrew Wiggins",
           "Keshad Johnson",
           "Pelle Larsson"
         ],
@@ -548,7 +547,7 @@
         "PG": "Ryan Rollins",
         "SG": "Tyler Herro",
         "SF": "Jaime Jaquez",
-        "PF": "Nate Ament",
+        "PF": "Pete Nance",
         "C": "Kel'el Ware"
       },
       "bench": {
@@ -566,7 +565,7 @@
           "Gary Trent Jr"
         ],
         "PF": [
-          "Pete Nance",
+          "Nate Ament",
           "Caris LeVert",
           "Kyle Kuzma"
         ],
