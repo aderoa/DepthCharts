@@ -72,28 +72,23 @@
       "Mikel Brown",
       "Egor Demin",
       "Ben Saraf",
-      "__SPACER__",
       "__SEPARATOR__",
       "Nolan Traore"
     ],
     "SG": [
       "Danny Wolf",
       "Jordan Poole",
-      "Drake Powell",
-      "__SPACER__"
+      "Drake Powell"
     ],
     "SF": [
       "Trey Murphy",
       "Keon Ellis",
-      "Josh Minott",
-      "Chaney Johnson",
-      "Trey Kaufman-Renn"
+      "Chaney Johnson"
     ],
     "PF": [
       "Julius Randle",
-      "Grant Nelson",
+      "Josh Minott",
       "Tyler Bilodeau",
-      "__SPACER__",
       "__SEPARATOR__",
       "Moritz Wagner"
     ],
@@ -101,7 +96,8 @@
       "Day'Ron Sharpe",
       "Noah Clowney",
       "Joshua Jefferson",
-      "__SPACER__"
+      "__SEPARATOR__",
+      "Grant Nelson"
     ]
   },
   "CHA": {
@@ -143,14 +139,16 @@
     "PG": [
       "Josh Giddey",
       "Tre Jones",
-      "Dailyn Swain",
+      "__SPACER__",
       "Jaylin Sellers"
     ],
     "SG": [
-      "Norman Powell",
       "Buddy Hield",
       "Jordan Hawkins",
-      "__SPACER__"
+      "Dailyn Swain",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Norman Powell"
     ],
     "SF": [
       "Isaac Okoro",
@@ -315,13 +313,13 @@
     "PG": [
       "Stephen Curry",
       "Brandon Williams",
-      "LJ Cryer",
-      "__SEPARATOR__",
-      "De'Anthony Melton"
+      "LJ Cryer"
     ],
     "SG": [
       "Brandin Podziemski",
+      "De'Anthony Melton",
       "Will Richard",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Jimmy Butler"
@@ -330,6 +328,7 @@
       "Yaxel Lendeborg",
       "Gary Payton II",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Moses Moody"
     ],
@@ -337,12 +336,15 @@
       "Gui Santos",
       "Georges Niang",
       "Malevy Leons",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Draymond Green"
     ],
     "C": [
       "Charles Bassey",
       "Al Horford",
       "Graham Ike",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kristaps Porzingis"
     ]
@@ -485,6 +487,7 @@
       "Cam Spencer",
       "Javon Small",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ty Jerome"
     ],
@@ -492,27 +495,31 @@
       "Cedric Coward",
       "Scotty Pippen Jr",
       "Olivier-Maxence Prosper",
+      "__SPACER__",
       "__SEPARATOR__",
       "Richie Saunders"
     ],
     "SF": [
       "Jaylen Wells",
-      "Taylor Hendricks",
       "Jahmai Mashack",
+      "Jerami Grant",
+      "__SPACER__",
       "__SEPARATOR__",
       "Karim Lopez"
     ],
     "PF": [
       "Kris Murray",
-      "Jerami Grant",
-      "Lawson Lovering",
+      "Taylor Hendricks",
+      "Quinten Post",
+      "__SPACER__",
       "__SEPARATOR__",
       "GG Jackson"
     ],
     "C": [
       "Zach Edey",
       "Isaiah Stewart",
-      "Quinten Post",
+      "Lawson Lovering",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cameron Boozer"
     ]
@@ -527,14 +534,13 @@
     "SG": [
       "Klay Thompson",
       "Ryan Conwell",
-      "Myron Gardner"
+      "Simone Fontecchio"
     ],
     "SF": [
+      "Myron Gardner",
       "Andrew Wiggins",
-      "Simone Fontecchio",
+      "__SPACER__",
       "Keshad Johnson",
-      "__SPACER__",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Pelle Larsson"
@@ -542,41 +548,38 @@
     "PF": [
       "Giannis Antetokounmpo",
       "Nikola Jovic",
-      "Nick Richards"
+      "Nick Richards",
+      "__SPACER__"
     ],
     "C": [
       "Bam Adebayo",
       "Bobby Portis",
-      "__SPACER__",
-      "Vladislav Goldin"
+      "Vladislav Goldin",
+      "__SPACER__"
     ]
   },
   "MIL": {
     "PG": [
       "Ryan Rollins",
       "Brayden Burries",
-      "__SPACER__",
       "Kam Jones"
     ],
     "SG": [
       "Tyler Herro",
       "AJ Green",
-      "Kasparas Jakucionis",
-      "__SPACER__"
+      "Kasparas Jakucionis"
     ],
     "SF": [
       "Jaime Jaquez",
       "Ousmane Dieng",
       "Cormac Ryan",
-      "__SPACER__",
       "__SEPARATOR__",
       "Gary Trent Jr"
     ],
     "PF": [
-      "Nate Ament",
       "Pete Nance",
+      "Nate Ament",
       "Caris LeVert",
-      "__SPACER__",
       "__SEPARATOR__",
       "Kyle Kuzma"
     ],
@@ -584,7 +587,6 @@
       "Kel'el Ware",
       "Jericho Sims",
       "Bogoljub Markovic",
-      "__SPACER__",
       "__SEPARATOR__",
       "Myles Turner"
     ]
