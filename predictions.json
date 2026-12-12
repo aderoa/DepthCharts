@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:38:46.931Z",
+  "generated_at": "2026-12-12T23:38:54.270Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -899,15 +899,16 @@
         ],
         "SF": [
           "Carter Bryant",
-          "David Jones",
-          "Tobias Harris"
+          "David Jones"
         ],
         "PF": [
-          "Luke Kornet",
+          "Tobias Harris",
           "Maliq Brown",
           "Jayden Quaintance"
         ],
         "C": [
+          "Luke Kornet",
+          "Tarris Reed",
           "Tarris Reed"
         ]
       }
