@@ -635,12 +635,14 @@
       "Jeremiah Fears",
       "Jalen Green",
       "Jaron Pierre",
+      "__SPACER__",
       "__SPACER__"
     ],
     "SG": [
       "Michael Porter",
       "Terance Mann",
       "AJ Johnson",
+      "__SPACER__",
       "__SPACER__"
     ],
     "SF": [
@@ -648,15 +650,16 @@
       "Saddiq Bey",
       "Bryce McGowens",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
     ],
     "PF": [
       "Zion Williamson",
       "Trendon Watford",
-      "Julian Reese",
       "__SPACER__",
-      "__SEPARATOR__"
+      "Julian Reese",
+      "__SPACER__"
     ],
     "C": [
       "Yves Missi",
