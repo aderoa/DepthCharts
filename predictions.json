@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:17:33.871Z",
+  "generated_at": "2026-12-13T00:36:19.765Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -174,7 +174,7 @@
       "starters": {
         "PG": "Donovan Mitchell",
         "SG": "James Harden",
-        "SF": "Peyton Watson",
+        "SF": "Meleek Thomas",
         "PF": "Evan Mobley",
         "C": "Jarrett Allen"
       },
@@ -184,11 +184,11 @@
           "Craig Porter"
         ],
         "SG": [
-          "Meleek Thomas",
+          "Sam Merrill",
           "Zack Austin"
         ],
         "SF": [
-          "Sam Merrill",
+          "Peyton Watson",
           "Mario Hezonja"
         ],
         "PF": [
