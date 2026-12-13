@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:52:24.210Z",
+  "generated_at": "2026-12-13T21:14:13.868Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -687,21 +687,22 @@
       },
       "bench": {
         "PG": [
-          "Bennett Stirtz",
           "Nikola Topic",
+          "Brooks Barnhizer",
           "Cason Wallace"
         ],
         "SG": [
-          "Nique Clifford",
-          "Brooks Barnhizer",
+          "Bennett Stirtz",
           "Jalen Williams"
         ],
         "SF": [
+          "Nique Clifford",
           "Kenrich Williams",
+          "Micah Peavy",
           "Chet Holmgren"
         ],
         "PF": [
-          "Micah Peavy",
+          "Kenrich Williams",
           "Josh Dix",
           "Isaiah Hartenstein"
         ],
