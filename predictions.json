@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:03:50.362Z",
+  "generated_at": "2026-12-13T23:58:43.199Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -894,13 +894,12 @@
           "De'Aaron Fox"
         ],
         "SG": [
-          "Harrison Barnes",
-          "Keldon Johnson"
+          "Harrison Barnes"
         ],
         "SF": [
           "Carter Bryant",
           "David Jones",
-          "Trey Kaufman-Renn"
+          "Keldon Johnson"
         ],
         "PF": [
           "Tobias Harris",
@@ -909,7 +908,6 @@
         ],
         "C": [
           "Luke Kornet",
-          "Tarris Reed",
           "Tarris Reed"
         ]
       }
