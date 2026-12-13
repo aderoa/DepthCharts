@@ -838,40 +838,34 @@
       "Ja Morant",
       "Scoot Henderson",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Damian Lillard"
     ],
     "SG": [
-      "Sidy Cissoko",
+      "Toumani Camara",
+      "__SPACER__",
       "Chris Youngblood",
       "John Tonje",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jrue Holiday"
     ],
     "SF": [
-      "Toumani Camara",
       "Jayson Kent",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Shaedon Sharpe",
-      "Vsevolod Ishchenko"
+      "Sidy Cissoko"
     ],
     "PF": [
       "Deni Avdija",
       "Micah Potter",
       "Yang Hansen",
-      "__SPACER__",
       "__SEPARATOR__",
       "Vit Krejci"
     ],
     "C": [
       "Donovan Clingan",
       "Robert Williams",
-      "Branden Carlson",
-      "__SPACER__"
+      "Branden Carlson"
     ]
   },
   "SAC": {
