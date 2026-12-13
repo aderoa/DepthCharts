@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:36:37.163Z",
+  "generated_at": "2026-12-13T18:36:43.990Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -158,8 +158,7 @@
         ],
         "SF": [
           "Noa Essengue",
-          "Drew Peterson",
-          "Leonard Miller"
+          "Drew Peterson"
         ],
         "PF": [
           "Patrick Williams",
@@ -168,7 +167,8 @@
         ],
         "C": [
           "Nicolas Claxton",
-          "Tobe Awaka"
+          "Tobe Awaka",
+          "Leonard Miller"
         ]
       }
     },
