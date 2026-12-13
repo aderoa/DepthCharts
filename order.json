@@ -176,19 +176,19 @@
       "Donovan Mitchell",
       "Tyrese Proctor",
       "Craig Porter",
-      "__SEPARATOR__",
       "__SPACER__"
     ],
     "SG": [
       "James Harden",
-      "Meleek Thomas",
+      "Sam Merrill",
       "Zack Austin",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "SF": [
+      "Meleek Thomas",
       "Peyton Watson",
-      "Sam Merrill",
-      "Mario Hezonja"
+      "Mario Hezonja",
+      "__SPACER__"
     ],
     "PF": [
       "Evan Mobley",
@@ -201,7 +201,8 @@
     "C": [
       "Jarrett Allen",
       "Thomas Bryant",
-      "Khalifa Diop"
+      "Khalifa Diop",
+      "__SPACER__"
     ]
   },
   "DAL": {
