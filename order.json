@@ -926,15 +926,17 @@
       "De'Aaron Fox"
     ],
     "SG": [
-      "Dylan Harper",
       "Harrison Barnes",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Dylan Harper"
     ],
     "SF": [
       "Julian Champagnie",
       "Carter Bryant",
       "David Jones",
+      "__SEPARATOR__",
       "Keldon Johnson"
     ],
     "PF": [
