@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:14:21.605Z",
+  "generated_at": "2026-12-13T21:14:27.921Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -697,11 +697,11 @@
         ],
         "SF": [
           "Nique Clifford",
-          "Kenrich Williams",
           "Micah Peavy",
           "Chet Holmgren"
         ],
         "PF": [
+          "Kenrich Williams",
           "Josh Dix",
           "Isaiah Hartenstein"
         ],
