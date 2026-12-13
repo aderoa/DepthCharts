@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:52:10.403Z",
+  "generated_at": "2026-12-13T20:52:14.213Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -384,12 +384,11 @@
       },
       "bench": {
         "PG": [
-          "Tyrese Haliburton",
-          "Braden Smith"
+          "TJ McConnell",
+          "Braden Smith",
+          "Tyrese Haliburton"
         ],
-        "SG": [
-          "TJ McConnell"
-        ],
+        "SG": [],
         "SF": [
           "Obi Toppin",
           "Kobe Brown",
