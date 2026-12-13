@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:38:44.242Z",
+  "generated_at": "2026-12-13T21:38:51.274Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -376,8 +376,8 @@
     },
     "IND": {
       "starters": {
-        "PG": "Andrew Nembhard",
-        "SG": "Braden Smith",
+        "PG": "Braden Smith",
+        "SG": "Andrew Nembhard",
         "SF": "Aaron Nesmith",
         "PF": "Pascal Siakam",
         "C": "Ivica Zubac"
