@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:54:51.264Z",
+  "generated_at": "2026-12-13T03:13:40.776Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -815,8 +815,8 @@
     "POR": {
       "starters": {
         "PG": "Ja Morant",
-        "SG": "Sidy Cissoko",
-        "SF": "Toumani Camara",
+        "SG": "Toumani Camara",
+        "SF": "Jayson Kent",
         "PF": "Deni Avdija",
         "C": "Donovan Clingan"
       },
@@ -831,9 +831,8 @@
           "Jrue Holiday"
         ],
         "SF": [
-          "Jayson Kent",
           "Shaedon Sharpe",
-          "Vsevolod Ishchenko"
+          "Sidy Cissoko"
         ],
         "PF": [
           "Micah Potter",
