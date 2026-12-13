@@ -143,8 +143,8 @@
     "PG": [
       "Josh Giddey",
       "Tre Jones",
-      "__SPACER__",
-      "Jaylin Sellers"
+      "Jaylin Sellers",
+      "__SPACER__"
     ],
     "SG": [
       "Buddy Hield",
@@ -157,8 +157,10 @@
     "SF": [
       "Isaac Okoro",
       "Noa Essengue",
-      "Leonard Miller",
-      "__SPACER__"
+      "Drew Peterson",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Leonard Miller"
     ],
     "PF": [
       "Matas Buzelis",
