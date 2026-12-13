@@ -385,13 +385,15 @@
   "IND": {
     "PG": [
       "Andrew Nembhard",
-      "Tyrese Haliburton",
-      "__SPACER__",
-      "Braden Smith"
+      "TJ McConnell",
+      "Braden Smith",
+      "__SEPARATOR__",
+      "Tyrese Haliburton"
     ],
     "SG": [
       "Kelly Oubre",
-      "TJ McConnell"
+      "__SPACER__",
+      "__SPACER__"
     ],
     "SF": [
       "Aaron Nesmith",
