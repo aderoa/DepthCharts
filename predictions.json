@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:36:19.765Z",
+  "generated_at": "2026-12-13T01:12:03.067Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -849,7 +849,7 @@
     "SAC": {
       "starters": {
         "PG": "Darius Acuff",
-        "SG": "Leaky Black",
+        "SG": "Zach LaVine",
         "SF": "De'Andre Hunter",
         "PF": "Keegan Murray",
         "C": "Domantas Sabonis"
@@ -862,10 +862,10 @@
         ],
         "SG": [
           "Emanuel Sharp",
-          "Daeqwon Plowden",
-          "Zach LaVine"
+          "Daeqwon Plowden"
         ],
         "SF": [
+          "Leaky Black",
           "Malik Monk",
           "Alex Karaban"
         ],
