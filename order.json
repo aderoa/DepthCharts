@@ -704,31 +704,28 @@
   "OKC": {
     "PG": [
       "Shai Gilgeous-Alexander",
-      "Bennett Stirtz",
       "Nikola Topic",
-      "__SPACER__",
       "__SEPARATOR__",
       "Cason Wallace"
     ],
     "SG": [
       "Ajay Mitchell",
-      "Nique Clifford",
+      "Bennett Stirtz",
       "Brooks Barnhizer",
       "__SEPARATOR__",
       "Jalen Williams"
     ],
     "SF": [
       "Alex Caruso",
+      "Nique Clifford",
       "Kenrich Williams",
-      "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
+      "Micah Peavy",
       "__SEPARATOR__",
       "Chet Holmgren"
     ],
     "PF": [
       "Jared McCain",
-      "Micah Peavy",
+      "Kenrich Williams",
       "Josh Dix",
       "__SPACER__",
       "__SEPARATOR__",
@@ -737,7 +734,6 @@
     "C": [
       "Aday Mara",
       "Jaylin Williams",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Thomas Sorber"
