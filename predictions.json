@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:21:24.736Z",
+  "generated_at": "2026-12-13T19:21:33.508Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -939,12 +939,12 @@
         ],
         "PF": [
           "Jamison Battle",
-          "Kyle Anderson"
+          "Kyle Anderson",
+          "Trayce Jackson-Davis"
         ],
         "C": [
-          "Collin Murray-Boyles",
           "Nate Bittle",
-          "Trayce Jackson-Davis"
+          "Collin Murray-Boyles"
         ]
       }
     },
