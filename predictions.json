@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:01:58.645Z",
+  "generated_at": "2026-12-13T02:02:38.636Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -832,7 +832,8 @@
         ],
         "SF": [
           "Jayson Kent",
-          "Shaedon Sharpe"
+          "Shaedon Sharpe",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Micah Potter",
@@ -966,11 +967,11 @@
         ],
         "SF": [
           "Josh Okogie",
-          "Kyle Filipowski",
-          "Sviatoslav Mykhailiuk"
+          "Kyle Filipowski"
         ],
         "PF": [
           "Brice Sensabaugh",
+          "Sviatoslav Mykhailiuk",
           "Jonas Aidoo",
           "Jaren Jackson Jr"
         ],
