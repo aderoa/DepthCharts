@@ -705,13 +705,16 @@
     "PG": [
       "Shai Gilgeous-Alexander",
       "Nikola Topic",
-      "Brooks Barnhizer",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cason Wallace"
     ],
     "SG": [
       "Ajay Mitchell",
       "Bennett Stirtz",
+      "Brooks Barnhizer",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jalen Williams"
     ],
@@ -725,8 +728,8 @@
     ],
     "PF": [
       "Jared McCain",
-      "Kenrich Williams",
       "Josh Dix",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Isaiah Hartenstein"
@@ -734,6 +737,7 @@
     "C": [
       "Aday Mara",
       "Jaylin Williams",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Thomas Sorber"
