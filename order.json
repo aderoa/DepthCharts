@@ -45,15 +45,15 @@
       "Payton Pritchard"
     ],
     "SG": [
-      "Baylor Scheierman",
       "Ron Harper Jr",
-      "Dillon Mitchell",
-      "__SEPARATOR__"
+      "Baylor Scheierman",
+      "Dillon Mitchell"
     ],
     "SF": [
       "Jayson Tatum",
       "Sam Hauser",
       "__SPACER__",
+      "__SEPARATOR__",
       "Paul George"
     ],
     "PF": [
@@ -818,7 +818,8 @@
       "Koa Peat",
       "Rasheer Fleming",
       "__SEPARATOR__",
-      "Luke Kennard"
+      "Luke Kennard",
+      "Lajae Jones"
     ],
     "PF": [
       "Miles Bridges",
