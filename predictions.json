@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:21:19.750Z",
+  "generated_at": "2026-12-13T19:21:22.655Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -703,11 +703,11 @@
         ],
         "PF": [
           "Micah Peavy",
-          "Josh Dix"
+          "Josh Dix",
+          "Isaiah Hartenstein"
         ],
         "C": [
           "Jaylin Williams",
-          "Isaiah Hartenstein",
           "Thomas Sorber"
         ]
       }
