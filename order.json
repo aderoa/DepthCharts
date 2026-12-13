@@ -841,6 +841,7 @@
       "Ja Morant",
       "Scoot Henderson",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Damian Lillard"
     ],
@@ -848,6 +849,7 @@
       "Sidy Cissoko",
       "Chris Youngblood",
       "John Tonje",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jrue Holiday"
     ],
@@ -855,14 +857,15 @@
       "Toumani Camara",
       "Jayson Kent",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Shaedon Sharpe",
-      "Vsevolod Ishchenko",
-      "Lajae Jones"
+      "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
       "Micah Potter",
+      "Yang Hansen",
+      "__SPACER__",
       "__SEPARATOR__",
       "Vit Krejci"
     ],
@@ -870,9 +873,7 @@
       "Donovan Clingan",
       "Robert Williams",
       "Branden Carlson",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Yang Hansen"
+      "__SPACER__"
     ]
   },
   "SAC": {
