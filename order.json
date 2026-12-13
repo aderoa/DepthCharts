@@ -207,21 +207,22 @@
   },
   "DAL": {
     "PG": [
-      "Kyrie Irving",
       "Max Christie",
       "Walter Clayton",
+      "Marcus Sasser",
       "__SEPARATOR__",
-      "Sergio De Larrea"
+      "Kyrie Irving"
     ],
     "SG": [
       "Caleb Martin",
       "Zaccharie Risacher",
-      "Marcus Sasser"
+      "Jett Howard",
+      "Sergio De Larrea"
     ],
     "SF": [
       "Cooper Flagg",
       "Naji Marshall",
-      "Jett Howard",
+      "__SPACER__",
       "__SEPARATOR__",
       "Tarik Biberovic"
     ],
