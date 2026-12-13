@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:18:07.319Z",
+  "generated_at": "2026-12-13T21:29:27.702Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -715,7 +715,7 @@
       "starters": {
         "PG": "Jalen Suggs",
         "SG": "Desmond Bane",
-        "SF": "Franz Wagner",
+        "SF": "Kevin Porter",
         "PF": "Wendell Carter Jr",
         "C": "Goga Bitadze"
       },
@@ -730,12 +730,12 @@
           "Noah Penda"
         ],
         "SF": [
-          "Kevin Porter",
           "Jamal Cain",
-          "Jonathan Isaac"
+          "Franz Wagner",
+          "Jonathan Isaac",
+          "Tristan Da Silva"
         ],
         "PF": [
-          "Tristan Da Silva",
           "Paolo Banchero"
         ],
         "C": [
