@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:13:40.776Z",
+  "generated_at": "2026-12-13T03:42:15.389Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -24,12 +24,12 @@
           "Asa Newell"
         ],
         "PF": [
-          "Jock Landale",
+          "Zuby Ejiofor",
           "Dorian Finney-Smith",
           "Mouhamed Gueye"
         ],
         "C": [
-          "Zuby Ejiofor",
+          "Jock Landale",
           "Rafael Castro",
           "Henri Veesaar"
         ]
@@ -832,7 +832,8 @@
         ],
         "SF": [
           "Shaedon Sharpe",
-          "Sidy Cissoko"
+          "Sidy Cissoko",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Micah Potter",
