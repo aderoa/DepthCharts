@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:16:40.945Z",
+  "generated_at": "2026-12-13T02:16:53.030Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -659,21 +659,21 @@
           "Miles McBride"
         ],
         "SG": [
-          "Landry Shamet",
           "Tyler Kolek",
+          "Tyler Nickel",
           "Jordan Clarkson"
         ],
         "SF": [
-          "Mohamed Diawara",
-          "Tyler Nickel"
+          "Landry Shamet",
+          "Dalton Knecht"
         ],
         "PF": [
-          "James Wiseman",
-          "Dalton Knecht"
+          "Mohamed Diawara",
+          "Pacome Dadiet"
         ],
         "C": [
           "Andre Drummond",
-          "Pacome Dadiet"
+          "James Wiseman"
         ]
       }
     },
