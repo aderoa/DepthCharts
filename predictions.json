@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:52:14.213Z",
+  "generated_at": "2026-12-13T20:52:17.762Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -388,10 +388,11 @@
           "Braden Smith",
           "Tyrese Haliburton"
         ],
-        "SG": [],
+        "SG": [
+          "Kobe Brown"
+        ],
         "SF": [
           "Obi Toppin",
-          "Kobe Brown",
           "Quenton Jackson"
         ],
         "PF": [
