@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:21:33.508Z",
+  "generated_at": "2026-12-13T19:46:44.395Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -38,7 +38,7 @@
     "BOS": {
       "starters": {
         "PG": "Derrick White",
-        "SG": "Baylor Scheierman",
+        "SG": "Ron Harper Jr",
         "SF": "Jayson Tatum",
         "PF": "Jordan Walsh",
         "C": "Mitchell Robinson"
@@ -50,7 +50,7 @@
           "Payton Pritchard"
         ],
         "SG": [
-          "Ron Harper Jr",
+          "Baylor Scheierman",
           "Dillon Mitchell"
         ],
         "SF": [
@@ -800,7 +800,8 @@
         "SF": [
           "Koa Peat",
           "Rasheer Fleming",
-          "Luke Kennard"
+          "Luke Kennard",
+          "Lajae Jones"
         ],
         "PF": [
           "Ryan Dunn",
