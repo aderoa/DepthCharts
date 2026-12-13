@@ -714,21 +714,22 @@
     ],
     "SF": [
       "Ajay Mitchell",
-      "Kenrich Williams",
-      "Micah Peavy"
+      "Kenrich Williams"
     ],
     "PF": [
       "Jared McCain",
-      "Jaylin Williams",
+      "Micah Peavy",
       "Josh Dix",
       "__SEPARATOR__",
       "Chet Holmgren"
     ],
     "C": [
-      "Isaiah Hartenstein",
       "Aday Mara",
+      "Jaylin Williams",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
+      "Isaiah Hartenstein",
       "Thomas Sorber"
     ]
   },
