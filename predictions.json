@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:02:44.061Z",
+  "generated_at": "2026-12-14T18:02:51.714Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -141,7 +141,7 @@
     "CHI": {
       "starters": {
         "PG": "Josh Giddey",
-        "SG": "Buddy Hield",
+        "SG": "Norman Powell",
         "SF": "Isaac Okoro",
         "PF": "Matas Buzelis",
         "C": "Jalen Smith"
@@ -152,9 +152,9 @@
           "Jaylin Sellers"
         ],
         "SG": [
+          "Buddy Hield",
           "Jordan Hawkins",
-          "Dailyn Swain",
-          "Norman Powell"
+          "Dailyn Swain"
         ],
         "SF": [
           "Noa Essengue",
