@@ -46,16 +46,16 @@
       "Payton Pritchard"
     ],
     "SG": [
+      "Paul George",
       "Ron Harper Jr",
-      "Baylor Scheierman",
+      "__SPACER__",
       "Dillon Mitchell"
     ],
     "SF": [
-      "Jayson Tatum",
       "Sam Hauser",
-      "__SPACER__",
+      "Baylor Scheierman",
       "__SEPARATOR__",
-      "Paul George"
+      "Jayson Tatum"
     ],
     "PF": [
       "Jordan Walsh",
@@ -63,11 +63,11 @@
       "Chris Cenac"
     ],
     "C": [
-      "Mitchell Robinson",
+      "Neemias Queta",
       "Luka Garza",
       "Amari Williams",
       "__SEPARATOR__",
-      "Neemias Queta"
+      "Mitchell Robinson"
     ]
   },
   "BKN": {
