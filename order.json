@@ -640,7 +640,8 @@
     "PG": [
       "Jeremiah Fears",
       "Jaron Pierre",
-      "Terance Mann"
+      "Terance Mann",
+      "__SPACER__"
     ],
     "SG": [
       "Jalen Green",
@@ -658,16 +659,15 @@
     ],
     "PF": [
       "Zion Williamson",
-      "__SPACER__",
       "Trendon Watford",
-      "Karlo Matkovic",
       "Julian Reese"
     ],
     "C": [
       "Yves Missi",
       "Derik Queen",
       "DeAndre Jordan",
-      "Malik Dia"
+      "Malik Dia",
+      "Karlo Matkovic"
     ]
   },
   "NYK": {
