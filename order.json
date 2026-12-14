@@ -42,30 +42,35 @@
       "Derrick White",
       "Mike Conley",
       "Devin Carter",
+      "__SPACER__",
       "__SEPARATOR__",
       "Payton Pritchard"
     ],
     "SG": [
-      "Paul George",
+      "Sam Hauser",
       "Ron Harper Jr",
-      "__SPACER__",
       "Dillon Mitchell"
     ],
     "SF": [
-      "Sam Hauser",
+      "Paul George",
       "Baylor Scheierman",
+      "__SPACER__",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jayson Tatum"
     ],
     "PF": [
       "Jordan Walsh",
       "Hugo Gonzalez",
-      "Chris Cenac"
+      "Chris Cenac",
+      "__SPACER__"
     ],
     "C": [
       "Neemias Queta",
       "Luka Garza",
       "Amari Williams",
+      "__SPACER__",
       "__SEPARATOR__",
       "Mitchell Robinson"
     ]
