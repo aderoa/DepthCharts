@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:03:26.371Z",
+  "generated_at": "2026-12-14T19:03:33.267Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -554,14 +554,14 @@
       "bench": {
         "PG": [
           "Brayden Burries",
-          "Kam Jones"
+          "Kasparas Jakucionis"
         ],
         "SG": [
-          "AJ Green"
+          "AJ Green",
+          "Kam Jones"
         ],
         "SF": [
           "Gary Trent Jr",
-          "Kasparas Jakucionis",
           "Cormac Ryan",
           "Jaime Jaquez"
         ],
