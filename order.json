@@ -10,22 +10,23 @@
     "SG": [
       "Nickeil Alexander-Walker",
       "Corey Kispert",
-      "Jalen Wilson",
+      "__SPACER__",
       "__SEPARATOR__",
       "Luguentz Dort"
     ],
     "SF": [
       "Dyson Daniels",
-      "Aaron Wiggins",
-      "__SPACER__",
+      "Jalen Wilson",
       "__SEPARATOR__",
       "Asa Newell"
     ],
     "PF": [
-      "Jalen Johnson",
+      "Aaron Wiggins",
       "Zuby Ejiofor",
       "Dorian Finney-Smith",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Jalen Johnson",
       "Mouhamed Gueye"
     ],
     "C": [
@@ -940,7 +941,8 @@
       "Carter Bryant",
       "David Jones",
       "__SEPARATOR__",
-      "Keldon Johnson"
+      "Keldon Johnson",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Julian Champagnie",
