@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:39:17.968Z",
+  "generated_at": "2026-12-14T01:39:28.904Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -851,8 +851,8 @@
       "starters": {
         "PG": "Darius Acuff",
         "SG": "Zach LaVine",
-        "SF": "De'Andre Hunter",
-        "PF": "Precious Achiuwa",
+        "SF": "Leaky Black",
+        "PF": "De'Andre Hunter",
         "C": "Domantas Sabonis"
       },
       "bench": {
@@ -866,10 +866,10 @@
           "Malik Monk"
         ],
         "SF": [
-          "Leaky Black",
           "Daeqwon Plowden"
         ],
         "PF": [
+          "Precious Achiuwa",
           "Dylan Cardwell",
           "Alex Karaban",
           "Keegan Murray"
