@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:02:55.507Z",
+  "generated_at": "2026-12-14T19:03:22.049Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -547,8 +547,8 @@
       "starters": {
         "PG": "Ryan Rollins",
         "SG": "Tyler Herro",
-        "SF": "Jaime Jaquez",
-        "PF": "Pete Nance",
+        "SF": "Pete Nance",
+        "PF": "Nate Ament",
         "C": "Kel'el Ware"
       },
       "bench": {
@@ -562,11 +562,12 @@
           "Cormac Ryan"
         ],
         "SF": [
+          "Gary Trent Jr",
           "Ousmane Dieng",
-          "Gary Trent Jr"
+          "Jaime Jaquez"
         ],
         "PF": [
-          "Nate Ament",
+          "Ousmane Dieng",
           "Caris LeVert",
           "Kyle Kuzma"
         ],
