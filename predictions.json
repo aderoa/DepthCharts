@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:52:56.282Z",
+  "generated_at": "2026-12-14T17:26:45.282Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -514,7 +514,7 @@
       "starters": {
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
-        "SF": "Myron Gardner",
+        "SF": "Pelle Larsson",
         "PF": "Giannis Antetokounmpo",
         "C": "Bam Adebayo"
       },
@@ -526,12 +526,12 @@
         ],
         "SG": [
           "Ryan Conwell",
-          "Simone Fontecchio"
+          "Myron Gardner"
         ],
         "SF": [
           "Andrew Wiggins",
-          "Keshad Johnson",
-          "Pelle Larsson"
+          "Simone Fontecchio",
+          "Keshad Johnson"
         ],
         "PF": [
           "Nikola Jovic",
