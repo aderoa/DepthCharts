@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:41:59.875Z",
+  "generated_at": "2026-12-14T23:45:12.010Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -764,7 +764,8 @@
         "SF": [
           "Jabari Walker",
           "Rayan Rupert",
-          "Jaylen Brown"
+          "Jaylen Brown",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dominick Barlow",
@@ -917,7 +918,7 @@
       "starters": {
         "PG": "Immanuel Quickley",
         "SG": "Ja'Kobe Walter",
-        "SF": "Allen Graves",
+        "SF": "Jamison Battle",
         "PF": "Scottie Barnes",
         "C": "Jakob Poeltl"
       },
@@ -932,7 +933,7 @@
           "RJ Barrett"
         ],
         "SF": [
-          "Jamison Battle",
+          "Allen Graves",
           "Kevin McCullar",
           "Kawhi Leonard"
         ],
