@@ -936,14 +936,12 @@
       "Stephon Castle",
       "Ja'Kobi Gillespie",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
     "SG": [
       "Harrison Barnes",
       "Jordan McLaughlin",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Dylan Harper"
@@ -953,23 +951,19 @@
       "Carter Bryant",
       "David Jones",
       "__SEPARATOR__",
-      "Keldon Johnson",
-      "Trey Kaufman-Renn"
+      "Keldon Johnson"
     ],
     "PF": [
       "Julian Champagnie",
       "Tobias Harris",
       "Maliq Brown",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ],
     "C": [
       "Victor Wembanyama",
-      "Luke Kornet",
       "Tarris Reed",
-      "__SPACER__"
+      "Luke Kornet"
     ]
   },
   "TOR": {
