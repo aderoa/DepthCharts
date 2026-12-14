@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T00:33:52.904Z",
+  "generated_at": "2026-12-14T00:34:59.100Z",
   "teams": {
     "ATL": {
       "starters": {
         "PG": "Kingston Flemings",
         "SG": "Nickeil Alexander-Walker",
         "SF": "Dyson Daniels",
-        "PF": "Jalen Johnson",
+        "PF": "Aaron Wiggins",
         "C": "Onyeka Okongwu"
       },
       "bench": {
@@ -20,12 +20,12 @@
           "Luguentz Dort"
         ],
         "SF": [
-          "Aaron Wiggins",
           "Asa Newell"
         ],
         "PF": [
           "Zuby Ejiofor",
           "Dorian Finney-Smith",
+          "Jalen Johnson",
           "Mouhamed Gueye"
         ],
         "C": [
@@ -900,7 +900,8 @@
         "SF": [
           "Carter Bryant",
           "David Jones",
-          "Keldon Johnson"
+          "Keldon Johnson",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Tobias Harris",
