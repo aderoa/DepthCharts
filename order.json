@@ -580,24 +580,27 @@
       "Ryan Rollins",
       "Brayden Burries",
       "Kasparas Jakucionis",
-      "Kam Jones",
-      "__SPACER__"
+      "Kam Jones"
     ],
     "SG": [
       "Tyler Herro",
       "AJ Green",
-      "Cormac Ryan"
+      "Cormac Ryan",
+      "__SPACER__"
     ],
     "SF": [
-      "Jaime Jaquez",
+      "Pete Nance",
+      "Gary Trent Jr",
       "Ousmane Dieng",
       "__SPACER__",
-      "Gary Trent Jr"
+      "__SEPARATOR__",
+      "Jaime Jaquez"
     ],
     "PF": [
-      "Pete Nance",
       "Nate Ament",
+      "Ousmane Dieng",
       "Caris LeVert",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Kyle Kuzma"
