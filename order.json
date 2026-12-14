@@ -80,32 +80,37 @@
       "Mikel Brown",
       "Egor Demin",
       "Ben Saraf",
+      "__SPACER__",
       "__SEPARATOR__",
       "Nolan Traore"
     ],
     "SG": [
       "Danny Wolf",
       "Jordan Poole",
-      "Drake Powell"
+      "Drake Powell",
+      "__SPACER__"
     ],
     "SF": [
-      "Trey Murphy",
       "Keon Ellis",
-      "Chaney Johnson"
+      "Chaney Johnson",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Trey Murphy"
     ],
     "PF": [
       "Julius Randle",
+      "Grant Nelson",
       "Tyler Bilodeau",
       "Josh Minott",
+      "__SPACER__",
       "__SEPARATOR__",
       "Moritz Wagner"
     ],
     "C": [
       "Day'Ron Sharpe",
       "Noah Clowney",
-      "Joshua Jefferson",
-      "__SEPARATOR__",
-      "Grant Nelson"
+      "Joshua Jefferson"
     ]
   },
   "CHA": {
