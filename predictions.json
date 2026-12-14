@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:35:03.574Z",
+  "generated_at": "2026-12-14T00:35:13.593Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -21,17 +21,17 @@
         ],
         "SF": [
           "Dorian Finney-Smith",
-          "Asa Newell"
+          "Jalen Johnson"
         ],
         "PF": [
           "Zuby Ejiofor",
-          "Jalen Johnson",
-          "Mouhamed Gueye"
+          "Asa Newell"
         ],
         "C": [
           "Jock Landale",
           "Rafael Castro",
-          "Henri Veesaar"
+          "Henri Veesaar",
+          "Mouhamed Gueye"
         ]
       }
     },
