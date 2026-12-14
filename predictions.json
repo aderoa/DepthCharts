@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:35:13.593Z",
+  "generated_at": "2026-12-14T01:38:41.061Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -613,14 +613,13 @@
     "NOP": {
       "starters": {
         "PG": "Jeremiah Fears",
-        "SG": "Michael Porter",
-        "SF": "Herb Jones",
+        "SG": "Jalen Green",
+        "SF": "Michael Porter",
         "PF": "Zion Williamson",
         "C": "Yves Missi"
       },
       "bench": {
         "PG": [
-          "Jalen Green",
           "Jaron Pierre"
         ],
         "SG": [
@@ -628,6 +627,7 @@
           "AJ Johnson"
         ],
         "SF": [
+          "Herb Jones",
           "Saddiq Bey",
           "Bryce McGowens",
           "Bennedict Mathurin"
