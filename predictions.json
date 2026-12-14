@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:33:47.643Z",
+  "generated_at": "2026-12-14T00:33:52.904Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -885,7 +885,7 @@
         "PG": "Stephon Castle",
         "SG": "Harrison Barnes",
         "SF": "Devin Vassell",
-        "PF": "Tobias Harris",
+        "PF": "Julian Champagnie",
         "C": "Victor Wembanyama"
       },
       "bench": {
@@ -898,12 +898,12 @@
           "Dylan Harper"
         ],
         "SF": [
-          "Julian Champagnie",
           "Carter Bryant",
           "David Jones",
           "Keldon Johnson"
         ],
         "PF": [
+          "Tobias Harris",
           "Maliq Brown",
           "Jayden Quaintance"
         ],
