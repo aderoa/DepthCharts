@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:52:00.987Z",
+  "generated_at": "2026-12-14T18:02:41.113Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -72,7 +72,7 @@
       "starters": {
         "PG": "Mikel Brown",
         "SG": "Danny Wolf",
-        "SF": "Trey Murphy",
+        "SF": "Keon Ellis",
         "PF": "Julius Randle",
         "C": "Day'Ron Sharpe"
       },
@@ -87,18 +87,18 @@
           "Drake Powell"
         ],
         "SF": [
-          "Keon Ellis",
-          "Chaney Johnson"
+          "Chaney Johnson",
+          "Josh Minott",
+          "Trey Murphy"
         ],
         "PF": [
+          "Grant Nelson",
           "Tyler Bilodeau",
-          "Josh Minott",
           "Moritz Wagner"
         ],
         "C": [
           "Noah Clowney",
-          "Joshua Jefferson",
-          "Grant Nelson"
+          "Joshua Jefferson"
         ]
       }
     },
