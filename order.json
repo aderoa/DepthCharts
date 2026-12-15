@@ -4,6 +4,7 @@
       "Kingston Flemings",
       "RayJ Dennis",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "CJ McCollum"
     ],
@@ -11,19 +12,20 @@
       "Nickeil Alexander-Walker",
       "Corey Kispert",
       "Jalen Wilson",
-      "__SEPARATOR__",
-      "Luguentz Dort"
+      "__SPACER__"
     ],
     "SF": [
       "Dyson Daniels",
+      "Luguentz Dort",
       "Dorian Finney-Smith",
-      "__SPACER__",
       "__SEPARATOR__",
+      "__SPACER__",
       "Jalen Johnson"
     ],
     "PF": [
       "Aaron Wiggins",
       "Zuby Ejiofor",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Asa Newell"
@@ -32,6 +34,7 @@
       "Onyeka Okongwu",
       "Jock Landale",
       "Rafael Castro",
+      "__SPACER__",
       "__SEPARATOR__",
       "Henri Veesaar",
       "Mouhamed Gueye"
