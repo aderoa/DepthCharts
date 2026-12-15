@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:38:21.984Z",
+  "generated_at": "2026-12-15T20:38:29.489Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -45,26 +45,26 @@
       },
       "bench": {
         "PG": [
+          "Ron Harper Jr",
           "Mike Conley",
-          "Devin Carter",
           "Derrick White"
         ],
         "SG": [
-          "Ron Harper Jr",
-          "Dillon Mitchell"
+          "Sam Hauser",
+          "Devin Carter"
         ],
         "SF": [
-          "Sam Hauser",
-          "Baylor Scheierman"
+          "Baylor Scheierman",
+          "Dillon Mitchell"
         ],
         "PF": [
           "Hugo Gonzalez",
           "Chris Cenac"
         ],
         "C": [
+          "Mitchell Robinson",
           "Luka Garza",
-          "Amari Williams",
-          "Mitchell Robinson"
+          "Amari Williams"
         ]
       }
     },
