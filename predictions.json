@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:36:49.869Z",
+  "generated_at": "2026-12-15T23:03:44.148Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -342,7 +342,7 @@
     },
     "HOU": {
       "starters": {
-        "PG": "Marcus Smart",
+        "PG": "Fred VanVleet",
         "SG": "Amen Thompson",
         "SF": "Kevin Durant",
         "PF": "Tari Eason",
@@ -350,20 +350,20 @@
       },
       "bench": {
         "PG": [
-          "Reed Sheppard",
-          "Bruce Thornton",
-          "Fred VanVleet"
+          "Marcus Smart",
+          "Bruce Thornton"
         ],
         "SG": [
-          "Bogdan Bogdanovic",
+          "Reed Sheppard",
           "Jae'Sean Tate"
         ],
         "SF": [
-          "Isaiah Crawford",
-          "Julian Phillips"
+          "Bogdan Bogdanovic",
+          "Isaiah Crawford"
         ],
         "PF": [
           "Steven Adams",
+          "Julian Phillips",
           "Quadir Copeland"
         ],
         "C": [
@@ -800,7 +800,8 @@
         ],
         "SF": [
           "Rasheer Fleming",
-          "Koa Peat"
+          "Koa Peat",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Ryan Dunn",
