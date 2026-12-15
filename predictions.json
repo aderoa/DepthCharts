@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:42:17.977Z",
+  "generated_at": "2026-12-15T00:42:24.384Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -723,16 +723,17 @@
       "bench": {
         "PG": [
           "Anthony Black",
-          "Alex Morales"
+          "Alex Morales",
+          "Noah Penda"
         ],
         "SG": [
           "Jevon Carter",
           "Jase Richardson",
-          "Noah Penda"
+          "Franz Wagner"
         ],
         "SF": [
           "Kevin Porter",
-          "Franz Wagner"
+          "Jonathan Isaac"
         ],
         "PF": [
           "Jamal Cain",
