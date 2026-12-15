@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:53:15.992Z",
+  "generated_at": "2026-12-15T01:03:39.399Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -831,18 +831,17 @@
           "Jrue Holiday"
         ],
         "SF": [
-          "Shaedon Sharpe",
           "Sidy Cissoko",
-          "Vsevolod Ishchenko"
+          "Shaedon Sharpe"
         ],
         "PF": [
           "Micah Potter",
-          "Yang Hansen",
           "Vit Krejci"
         ],
         "C": [
           "Robert Williams",
-          "Branden Carlson"
+          "Branden Carlson",
+          "Yang Hansen"
         ]
       }
     },
