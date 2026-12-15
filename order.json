@@ -608,19 +608,19 @@
   },
   "MIN": {
     "PG": [
+      "LaMelo Ball",
       "Bones Hyland",
       "Zyon Pullin",
       "__SPACER__",
       "__SEPARATOR__",
-      "LaMelo Ball"
+      "Donte DiVincenzo"
     ],
     "SG": [
       "Ayo Dosunmu",
       "Isaiah Evans",
       "__SPACER__",
       "__SEPARATOR__",
-      "Anthony Edwards",
-      "Donte DiVincenzo"
+      "Anthony Edwards"
     ],
     "SF": [
       "Jaden McDaniels",
@@ -806,7 +806,8 @@
       "Justin Edwards",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "Jaylen Brown"
+      "Jaylen Brown",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "LeBron James",
