@@ -1031,33 +1031,33 @@
   "WAS": {
     "PG": [
       "Trae Young",
-      "Tre Johnson",
       "Carlton Carrington"
     ],
     "SG": [
       "Kyshawn George",
-      "Khris Middleton",
+      "Tre Johnson",
       "Tre Mann",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
     "SF": [
       "AJ Dybantsa",
-      "Bilal Coulibaly",
+      "Khris Middleton",
       "John Ukomadu",
       "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
       "Anthony Davis",
-      "Will Riley",
-      "Anthony Gill",
-      "__SEPARATOR__"
+      "Bilal Coulibaly",
+      "Anthony Gill"
     ],
     "C": [
       "Alex Sarr",
+      "Will Riley",
       "Deandre Ayton",
       "Felix Okpara",
+      "__SEPARATOR__",
       "Tristan Vukcevic"
     ]
   }
