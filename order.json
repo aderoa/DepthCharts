@@ -473,22 +473,24 @@
       "Quentin Grimes",
       "Ziaire Williams",
       "Chris Manon",
-      "Bronny James",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Bronny James"
     ],
     "SF": [
       "Matisse Thybulle",
       "Jarred Vanderbilt",
-      "Cameron Carr"
+      "Cameron Carr",
+      "__SPACER__"
     ],
     "PF": [
       "Jake LaRavia",
-      "Sandro Mamukelashvili",
       "Adou Thiero",
       "Arthur Kaluma"
     ],
     "C": [
       "Walker Kessler",
+      "Sandro Mamukelashvili",
       "Carson Cooper",
       "Kevon Looney",
       "__SPACER__"
