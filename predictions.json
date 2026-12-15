@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:07:51.502Z",
+  "generated_at": "2026-12-15T17:29:10.235Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -764,7 +764,8 @@
           "Justin Edwards",
           "Rayan Rupert",
           "Jaylen Brown",
-          "Vsevolod Ishchenko"
+          "Vsevolod Ishchenko",
+          "Lajae Jones"
         ],
         "PF": [
           "Dominick Barlow",
@@ -798,7 +799,8 @@
         ],
         "SF": [
           "Rasheer Fleming",
-          "Koa Peat"
+          "Koa Peat",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Ryan Dunn",
@@ -947,9 +949,9 @@
     "UTA": {
       "starters": {
         "PG": "Keyonte George",
-        "SG": "Darryn Peterson",
-        "SF": "Ace Bailey",
-        "PF": "Lauri Markkanen",
+        "SG": "Ace Bailey",
+        "SF": "Lauri Markkanen",
+        "PF": "Jaren Jackson Jr",
         "C": "Jusuf Nurkic"
       },
       "bench": {
@@ -958,6 +960,7 @@
           "Isaiah Collier"
         ],
         "SG": [
+          "Darryn Peterson",
           "Brice Sensabaugh",
           "Cam Thomas",
           "Josh Green"
@@ -968,7 +971,6 @@
           "Harrison Ingram"
         ],
         "PF": [
-          "Jaren Jackson Jr",
           "Kyle Filipowski"
         ],
         "C": [
