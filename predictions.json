@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:06:22.209Z",
+  "generated_at": "2026-12-15T04:06:43.508Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -954,22 +954,22 @@
       },
       "bench": {
         "PG": [
+          "Josh Okogie",
           "Cam Thomas",
           "Isaiah Collier"
         ],
         "SG": [
-          "Josh Okogie",
+          "Brice Sensabaugh",
           "Kobe Bufkin",
           "Josh Green"
         ],
         "SF": [
-          "Brice Sensabaugh",
+          "Sviatoslav Mykhailiuk",
           "Harrison Ingram"
         ],
         "PF": [
-          "Sviatoslav Mykhailiuk",
-          "Kyle Filipowski",
-          "Jaren Jackson Jr"
+          "Jaren Jackson Jr",
+          "Kyle Filipowski"
         ],
         "C": [
           "Jaxson Hayes",
