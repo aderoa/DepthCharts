@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:33:18.370Z",
+  "generated_at": "2026-12-15T22:35:10.866Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -72,8 +72,8 @@
       "starters": {
         "PG": "Mikel Brown",
         "SG": "Danny Wolf",
-        "SF": "Julius Randle",
-        "PF": "Noah Clowney",
+        "SF": "Trey Murphy",
+        "PF": "Julius Randle",
         "C": "Day'Ron Sharpe"
       },
       "bench": {
@@ -88,10 +88,10 @@
         ],
         "SF": [
           "Keon Ellis",
-          "Josh Minott",
-          "Trey Murphy"
+          "Josh Minott"
         ],
         "PF": [
+          "Noah Clowney",
           "Chaney Johnson",
           "Tyler Bilodeau",
           "Moritz Wagner"
