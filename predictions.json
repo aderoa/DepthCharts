@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:38:10.902Z",
+  "generated_at": "2026-12-15T20:38:21.984Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -38,8 +38,8 @@
     "BOS": {
       "starters": {
         "PG": "Payton Pritchard",
-        "SG": "Sam Hauser",
-        "SF": "Paul George",
+        "SG": "Paul George",
+        "SF": "Jayson Tatum",
         "PF": "Jordan Walsh",
         "C": "Neemias Queta"
       },
@@ -54,8 +54,8 @@
           "Dillon Mitchell"
         ],
         "SF": [
-          "Baylor Scheierman",
-          "Jayson Tatum"
+          "Sam Hauser",
+          "Baylor Scheierman"
         ],
         "PF": [
           "Hugo Gonzalez",
