@@ -211,14 +211,14 @@
   "DAL": {
     "PG": [
       "Cooper Flagg",
-      "Walter Clayton",
+      "__SPACER__",
       "Marcus Sasser",
       "__SEPARATOR__",
       "Kyrie Irving"
     ],
     "SG": [
       "Caleb Martin",
-      "__SPACER__",
+      "Walter Clayton",
       "Jett Howard",
       "__SEPARATOR__",
       "Sergio De Larrea"
