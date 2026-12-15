@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:44:36.146Z",
+  "generated_at": "2026-12-15T00:44:40.174Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -221,15 +221,15 @@
           "Kyrie Irving"
         ],
         "SG": [
-          "Zaccharie Risacher",
           "Jett Howard",
           "Sergio De Larrea"
         ],
         "SF": [
-          "Naji Marshall",
+          "Zaccharie Risacher",
           "Tarik Biberovic"
         ],
         "PF": [
+          "Naji Marshall",
           "Tobi Lawal"
         ],
         "C": [
