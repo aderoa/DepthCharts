@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:29:23.011Z",
+  "generated_at": "2026-12-15T17:54:36.478Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -967,11 +967,11 @@
         "SF": [
           "Sviatoslav Mykhailiuk",
           "Kobe Bufkin",
-          "Harrison Ingram",
           "Josh Green"
         ],
         "PF": [
-          "Kyle Filipowski"
+          "Kyle Filipowski",
+          "Harrison Ingram"
         ],
         "C": [
           "Jaxson Hayes",
