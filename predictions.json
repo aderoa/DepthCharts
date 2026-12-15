@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:44:14.056Z",
+  "generated_at": "2026-12-15T00:44:28.288Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -207,14 +207,15 @@
     },
     "DAL": {
       "starters": {
-        "PG": "Max Christie",
+        "PG": "Cooper Flagg",
         "SG": "Caleb Martin",
-        "SF": "Cooper Flagg",
+        "SF": "Naji Marshall",
         "PF": "PJ Washington",
         "C": "Daniel Gafford"
       },
       "bench": {
         "PG": [
+          "Max Christie",
           "Walter Clayton",
           "Marcus Sasser",
           "Kyrie Irving"
@@ -225,7 +226,6 @@
           "Sergio De Larrea"
         ],
         "SF": [
-          "Naji Marshall",
           "Tarik Biberovic"
         ],
         "PF": [
