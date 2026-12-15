@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:44:28.288Z",
+  "generated_at": "2026-12-15T00:44:36.146Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -209,8 +209,8 @@
       "starters": {
         "PG": "Cooper Flagg",
         "SG": "Caleb Martin",
-        "SF": "Naji Marshall",
-        "PF": "PJ Washington",
+        "SF": "PJ Washington",
+        "PF": "Santiago Aldama",
         "C": "Daniel Gafford"
       },
       "bench": {
@@ -226,10 +226,10 @@
           "Sergio De Larrea"
         ],
         "SF": [
+          "Naji Marshall",
           "Tarik Biberovic"
         ],
         "PF": [
-          "Santiago Aldama",
           "Tobi Lawal"
         ],
         "C": [
