@@ -868,7 +868,6 @@
     ],
     "SG": [
       "Toumani Camara",
-      "__SPACER__",
       "Chris Youngblood",
       "John Tonje",
       "__SEPARATOR__",
@@ -876,22 +875,22 @@
     ],
     "SF": [
       "Jayson Kent",
-      "__SEPARATOR__",
-      "Shaedon Sharpe",
       "Sidy Cissoko",
-      "Vsevolod Ishchenko"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
       "Micah Potter",
-      "Yang Hansen",
       "__SEPARATOR__",
       "Vit Krejci"
     ],
     "C": [
       "Donovan Clingan",
       "Robert Williams",
-      "Branden Carlson"
+      "Branden Carlson",
+      "Yang Hansen"
     ]
   },
   "SAC": {
