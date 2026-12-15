@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:33:03.897Z",
+  "generated_at": "2026-12-15T00:33:12.067Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -313,7 +313,7 @@
         "SG": "Brandin Podziemski",
         "SF": "Yaxel Lendeborg",
         "PF": "Gui Santos",
-        "C": "Charles Bassey"
+        "C": "Draymond Green"
       },
       "bench": {
         "PG": [
@@ -331,10 +331,10 @@
         ],
         "PF": [
           "Georges Niang",
-          "Malevy Leons",
-          "Draymond Green"
+          "Malevy Leons"
         ],
         "C": [
+          "Charles Bassey",
           "Al Horford",
           "Graham Ike",
           "Kristaps Porzingis"
