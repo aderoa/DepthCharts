@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:54:36.478Z",
+  "generated_at": "2026-12-15T20:38:10.902Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -37,7 +37,7 @@
     },
     "BOS": {
       "starters": {
-        "PG": "Derrick White",
+        "PG": "Payton Pritchard",
         "SG": "Sam Hauser",
         "SF": "Paul George",
         "PF": "Jordan Walsh",
@@ -47,7 +47,7 @@
         "PG": [
           "Mike Conley",
           "Devin Carter",
-          "Payton Pritchard"
+          "Derrick White"
         ],
         "SG": [
           "Ron Harper Jr",
@@ -629,7 +629,8 @@
         "SF": [
           "Saddiq Bey",
           "Terance Mann",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
