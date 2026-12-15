@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:36:21.244Z",
+  "generated_at": "2026-12-15T22:36:49.869Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -782,7 +782,7 @@
     },
     "PHX": {
       "starters": {
-        "PG": "Collin Gillespie",
+        "PG": "Dejounte Murray",
         "SG": "Devin Booker",
         "SF": "Dillon Brooks",
         "PF": "Miles Bridges",
@@ -790,18 +790,17 @@
       },
       "bench": {
         "PG": [
-          "Dejounte Murray",
-          "Pat Spencer"
+          "Jamaree Bouyea",
+          "Pat Spencer",
+          "Collin Gillespie"
         ],
         "SG": [
           "Jordan Goodwin",
-          "Jamaree Bouyea",
           "Luke Kennard"
         ],
         "SF": [
           "Rasheer Fleming",
-          "Koa Peat",
-          "Vsevolod Ishchenko"
+          "Koa Peat"
         ],
         "PF": [
           "Ryan Dunn",
