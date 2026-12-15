@@ -366,33 +366,28 @@
       "Marcus Smart",
       "Reed Sheppard",
       "Bruce Thornton",
-      "__SPACER__",
       "__SEPARATOR__",
       "Fred VanVleet"
     ],
     "SG": [
       "Amen Thompson",
       "Bogdan Bogdanovic",
-      "Isaiah Crawford",
-      "__SPACER__"
+      "Isaiah Crawford"
     ],
     "SF": [
       "Kevin Durant",
-      "Tari Eason",
-      "Jae'Sean Tate",
-      "__SPACER__"
+      "Jae'Sean Tate"
     ],
     "PF": [
-      "Jabari Smith",
+      "Tari Eason",
       "Julian Phillips",
       "Quadir Copeland"
     ],
     "C": [
+      "Jabari Smith",
       "Steven Adams",
       "Clint Capela",
       "Oscar Tshiebwe",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Alperen Sengun"
     ]
