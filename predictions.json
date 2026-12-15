@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:53:04.875Z",
+  "generated_at": "2026-12-15T00:53:15.992Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -794,13 +794,12 @@
         ],
         "SG": [
           "Jordan Goodwin",
-          "Jamaree Bouyea"
+          "Jamaree Bouyea",
+          "Luke Kennard"
         ],
         "SF": [
-          "Koa Peat",
           "Rasheer Fleming",
-          "Luke Kennard",
-          "Lajae Jones"
+          "Koa Peat"
         ],
         "PF": [
           "Ryan Dunn",
