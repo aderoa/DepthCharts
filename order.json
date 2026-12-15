@@ -824,14 +824,17 @@
   },
   "PHX": {
     "PG": [
-      "Collin Gillespie",
       "Dejounte Murray",
-      "Pat Spencer"
+      "Jamaree Bouyea",
+      "Pat Spencer",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Collin Gillespie"
     ],
     "SG": [
       "Devin Booker",
       "Jordan Goodwin",
-      "Jamaree Bouyea",
+      "__SEPARATOR__",
       "Luke Kennard"
     ],
     "SF": [
@@ -839,8 +842,7 @@
       "Rasheer Fleming",
       "__SPACER__",
       "__SEPARATOR__",
-      "Koa Peat",
-      "Vsevolod Ishchenko"
+      "Koa Peat"
     ],
     "PF": [
       "Miles Bridges",
