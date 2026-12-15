@@ -220,7 +220,7 @@
   "DAL": {
     "PG": [
       "Cooper Flagg",
-      "Max Christie",
+      "__SPACER__",
       "Walter Clayton",
       "Marcus Sasser",
       "__SEPARATOR__",
@@ -228,14 +228,14 @@
     ],
     "SG": [
       "Caleb Martin",
-      "Zaccharie Risacher",
+      "Max Christie",
       "Jett Howard",
       "__SEPARATOR__",
       "Sergio De Larrea"
     ],
     "SF": [
       "PJ Washington",
-      "__SPACER__",
+      "Zaccharie Risacher",
       "__SEPARATOR__",
       "Tarik Biberovic"
     ],
