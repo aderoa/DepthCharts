@@ -988,23 +988,23 @@
     "PG": [
       "Keyonte George",
       "Josh Okogie",
-      "Cam Thomas",
+      "__SPACER__",
       "Isaiah Collier",
       "__SPACER__"
     ],
     "SG": [
       "Darryn Peterson",
       "Brice Sensabaugh",
-      "Kobe Bufkin",
-      "__SPACER__",
+      "Cam Thomas",
       "__SEPARATOR__",
       "Josh Green"
     ],
     "SF": [
       "Ace Bailey",
       "Sviatoslav Mykhailiuk",
-      "Harrison Ingram",
-      "__SPACER__"
+      "Kobe Bufkin",
+      "__SPACER__",
+      "Harrison Ingram"
     ],
     "PF": [
       "Lauri Markkanen",
