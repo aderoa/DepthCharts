@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:52:52.778Z",
+  "generated_at": "2026-12-15T00:52:56.307Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -586,11 +586,11 @@
       },
       "bench": {
         "PG": [
-          "Bones Hyland",
           "Zyon Pullin",
           "Donte DiVincenzo"
         ],
         "SG": [
+          "Bones Hyland",
           "Anthony Edwards"
         ],
         "SF": [
