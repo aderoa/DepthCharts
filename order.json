@@ -609,7 +609,7 @@
   "MIN": {
     "PG": [
       "LaMelo Ball",
-      "Bones Hyland",
+      "__SPACER__",
       "Zyon Pullin",
       "__SPACER__",
       "__SEPARATOR__",
@@ -617,14 +617,14 @@
     ],
     "SG": [
       "Ayo Dosunmu",
-      "Isaiah Evans",
-      "__SPACER__",
+      "Bones Hyland",
       "__SEPARATOR__",
       "Anthony Edwards"
     ],
     "SF": [
       "Jaden McDaniels",
       "Cody Williams",
+      "Isaiah Evans",
       "__SPACER__",
       "__SEPARATOR__",
       "Terrence Shannon"
