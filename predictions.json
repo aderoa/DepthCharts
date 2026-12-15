@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:11:30.553Z",
+  "generated_at": "2026-12-15T01:12:02.896Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -345,8 +345,8 @@
         "PG": "Marcus Smart",
         "SG": "Amen Thompson",
         "SF": "Kevin Durant",
-        "PF": "Jabari Smith",
-        "C": "Steven Adams"
+        "PF": "Tari Eason",
+        "C": "Jabari Smith"
       },
       "bench": {
         "PG": [
@@ -359,11 +359,11 @@
           "Isaiah Crawford"
         ],
         "SF": [
-          "Tari Eason",
+          "Julian Phillips",
           "Jae'Sean Tate"
         ],
         "PF": [
-          "Julian Phillips",
+          "Steven Adams",
           "Quadir Copeland"
         ],
         "C": [
