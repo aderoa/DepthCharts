@@ -609,8 +609,8 @@
   "MIN": {
     "PG": [
       "LaMelo Ball",
-      "__SPACER__",
       "Zyon Pullin",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Donte DiVincenzo"
@@ -618,6 +618,8 @@
     "SG": [
       "Ayo Dosunmu",
       "Bones Hyland",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Anthony Edwards"
     ],
@@ -632,6 +634,7 @@
     "PF": [
       "Jonathan Kuminga",
       "Trey Lyles",
+      "Johni Broome",
       "__SPACER__",
       "__SEPARATOR__",
       "Jaylen Clark"
@@ -639,9 +642,8 @@
     "C": [
       "Rudy Gobert",
       "Joan Beringer",
-      "Johni Broome",
-      "Rocco Zikarsky",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "Rocco Zikarsky"
     ]
   },
   "NOP": {
