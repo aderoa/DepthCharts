@@ -37,26 +37,24 @@
   },
   "BOS": {
     "PG": [
-      "Derrick White",
+      "Payton Pritchard",
       "Mike Conley",
       "Devin Carter",
       "__SPACER__",
       "__SEPARATOR__",
-      "Payton Pritchard"
+      "Derrick White"
     ],
     "SG": [
       "Sam Hauser",
       "Ron Harper Jr",
-      "Dillon Mitchell"
+      "Dillon Mitchell",
+      "__SPACER__"
     ],
     "SF": [
       "Paul George",
       "Baylor Scheierman",
-      "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Jayson Tatum"
+      "Jayson Tatum",
+      "__SPACER__"
     ],
     "PF": [
       "Jordan Walsh",
@@ -68,8 +66,6 @@
       "Neemias Queta",
       "Luka Garza",
       "Amari Williams",
-      "__SPACER__",
-      "__SEPARATOR__",
       "Mitchell Robinson"
     ]
   },
@@ -657,7 +653,8 @@
       "Terance Mann",
       "__SPACER__",
       "__SEPARATOR__",
-      "Bennedict Mathurin"
+      "Bennedict Mathurin",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
