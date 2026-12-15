@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:06:46.942Z",
+  "generated_at": "2026-12-15T04:06:50.794Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -955,11 +955,11 @@
       "bench": {
         "PG": [
           "Josh Okogie",
-          "Cam Thomas",
           "Isaiah Collier"
         ],
         "SG": [
           "Brice Sensabaugh",
+          "Cam Thomas",
           "Josh Green"
         ],
         "SF": [
