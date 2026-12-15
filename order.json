@@ -954,30 +954,35 @@
     "PG": [
       "Immanuel Quickley",
       "Jamal Shead",
-      "Jaden Bradley"
+      "Jaden Bradley",
+      "__SPACER__"
     ],
     "SG": [
       "RJ Barrett",
       "Alijah Martin",
-      "Malachi Smith"
+      "Malachi Smith",
+      "__SPACER__"
     ],
     "SF": [
       "Ja'Kobe Walter",
-      "Jamison Battle",
+      "Allen Graves",
       "Kevin McCullar",
       "__SEPARATOR__",
       "Kawhi Leonard"
     ],
     "PF": [
       "Scottie Barnes",
-      "Allen Graves",
+      "Jamison Battle",
       "Kyle Anderson",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Trayce Jackson-Davis"
     ],
     "C": [
       "Jakob Poeltl",
       "Nate Bittle",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Collin Murray-Boyles"
