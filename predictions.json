@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:17:55.783Z",
+  "generated_at": "2026-12-16T23:17:59.881Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -929,15 +929,17 @@
         ],
         "SG": [
           "Alijah Martin",
+          "Kevin McCullar",
           "Kawhi Leonard"
         ],
         "SF": [
           "Malachi Smith",
+          "Kyle Anderson",
+          "Kevin McCullar",
           "Jamison Battle"
         ],
         "PF": [
           "Allen Graves",
-          "Kyle Anderson",
           "Trayce Jackson-Davis"
         ],
         "C": [
