@@ -940,23 +940,25 @@
       "Dylan Harper"
     ],
     "SF": [
-      "Devin Vassell",
+      "Julian Champagnie",
       "Carter Bryant",
       "David Jones",
       "__SEPARATOR__",
-      "Keldon Johnson",
-      "Trey Kaufman-Renn"
+      "Keldon Johnson"
     ],
     "PF": [
-      "Julian Champagnie",
-      "Tobias Harris",
+      "Devin Vassell",
       "Maliq Brown",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Tobias Harris",
       "Jayden Quaintance"
     ],
     "C": [
       "Victor Wembanyama",
       "Tarris Reed",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Luke Kornet"
     ]
   },
