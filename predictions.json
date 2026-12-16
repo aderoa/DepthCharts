@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:37:10.229Z",
+  "generated_at": "2026-12-16T23:37:24.824Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -375,7 +375,7 @@
     },
     "IND": {
       "starters": {
-        "PG": "Braden Smith",
+        "PG": "Tyrese Haliburton",
         "SG": "Andrew Nembhard",
         "SF": "Aaron Nesmith",
         "PF": "Pascal Siakam",
@@ -384,7 +384,7 @@
       "bench": {
         "PG": [
           "TJ McConnell",
-          "Tyrese Haliburton"
+          "Braden Smith"
         ],
         "SG": [
           "Kelly Oubre",
