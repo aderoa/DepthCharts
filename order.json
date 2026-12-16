@@ -212,17 +212,16 @@
   "DAL": {
     "PG": [
       "Cooper Flagg",
-      "__SPACER__",
       "Marcus Sasser",
-      "__SEPARATOR__",
-      "Kyrie Irving"
+      "Kyrie Irving",
+      "Sergio De Larrea"
     ],
     "SG": [
       "Caleb Martin",
       "Walter Clayton",
-      "Jett Howard",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Sergio De Larrea"
+      "Jett Howard"
     ],
     "SF": [
       "Zaccharie Risacher",
@@ -234,8 +233,10 @@
     "PF": [
       "Santiago Aldama",
       "Naji Marshall",
-      "Tobi Lawal",
-      "PJ Washington"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "PJ Washington",
+      "Tobi Lawal"
     ],
     "C": [
       "Daniel Gafford",
