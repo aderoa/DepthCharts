@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:08:08.613Z",
+  "generated_at": "2026-12-16T20:08:15.068Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -194,14 +194,14 @@
           "Mario Hezonja"
         ],
         "PF": [
-          "Norchad Omier",
           "Jaylon Tyson",
+          "Khalifa Diop",
           "Ernest Udeh",
           "Nae'Qwan Tomlin"
         ],
         "C": [
-          "Thomas Bryant",
-          "Khalifa Diop"
+          "Norchad Omier",
+          "Thomas Bryant"
         ]
       }
     },
