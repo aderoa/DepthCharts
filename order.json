@@ -40,7 +40,6 @@
       "Payton Pritchard",
       "Ron Harper Jr",
       "Mike Conley",
-      "__SPACER__",
       "__SEPARATOR__",
       "Derrick White"
     ],
@@ -48,14 +47,13 @@
       "Sam Hauser",
       "Baylor Scheierman",
       "Devin Carter",
-      "__SPACER__",
-      "Paul George"
+      "__SEPARATOR__"
     ],
     "SF": [
       "Jayson Tatum",
       "Hugo Gonzalez",
       "Dillon Mitchell",
-      "__SPACER__"
+      "Paul George"
     ],
     "PF": [
       "Jordan Walsh",
@@ -65,7 +63,6 @@
     "C": [
       "Neemias Queta",
       "Luka Garza",
-      "__SPACER__",
       "Amari Williams"
     ]
   },
