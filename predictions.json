@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:42:02.248Z",
+  "generated_at": "2026-12-16T23:42:06.731Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -51,12 +51,12 @@
         ],
         "SG": [
           "Baylor Scheierman",
-          "Devin Carter",
-          "Paul George"
+          "Devin Carter"
         ],
         "SF": [
           "Hugo Gonzalez",
-          "Dillon Mitchell"
+          "Dillon Mitchell",
+          "Paul George"
         ],
         "PF": [
           "Mitchell Robinson",
