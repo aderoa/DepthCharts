@@ -322,28 +322,32 @@
     "PG": [
       "Brandin Podziemski",
       "Brandon Williams",
-      "Will Richard",
+      "__SPACER__",
       "LJ Cryer",
       "__SEPARATOR__",
       "Stephen Curry"
     ],
     "SG": [
       "Yaxel Lendeborg",
-      "Gary Payton II",
+      "Will Richard",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "De'Anthony Melton"
     ],
     "SF": [
       "Gui Santos",
-      "Georges Niang",
+      "Gary Payton II",
       "__SPACER__",
       "__SEPARATOR__",
       "Jimmy Butler"
     ],
     "PF": [
       "Draymond Green",
+      "Georges Niang",
       "Malevy Leons",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Moses Moody"
     ],
@@ -351,6 +355,7 @@
       "Charles Bassey",
       "Al Horford",
       "Graham Ike",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kristaps Porzingis"
     ]
