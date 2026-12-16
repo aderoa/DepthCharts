@@ -46,26 +46,26 @@
     ],
     "SG": [
       "Sam Hauser",
+      "Baylor Scheierman",
       "Devin Carter",
-      "Dillon Mitchell",
+      "__SPACER__",
       "Paul George"
     ],
     "SF": [
       "Jayson Tatum",
-      "Baylor Scheierman",
-      "Chris Cenac",
+      "Hugo Gonzalez",
+      "Dillon Mitchell",
       "__SPACER__"
     ],
     "PF": [
       "Jordan Walsh",
-      "Hugo Gonzalez",
-      "__SPACER__",
-      "__SPACER__"
+      "Mitchell Robinson",
+      "Chris Cenac"
     ],
     "C": [
       "Neemias Queta",
-      "Mitchell Robinson",
       "Luka Garza",
+      "__SPACER__",
       "Amari Williams"
     ]
   },
