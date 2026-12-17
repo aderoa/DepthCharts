@@ -577,18 +577,20 @@
       "Tyler Herro",
       "AJ Green",
       "Kam Jones",
+      "__SEPARATOR__",
       "Jaime Jaquez"
     ],
     "SF": [
       "Caris LeVert",
       "Gary Trent Jr",
       "Cormac Ryan",
-      "__SEPARATOR__",
-      "Kyle Kuzma"
+      "__SEPARATOR__"
     ],
     "PF": [
+      "Kyle Kuzma",
       "Pete Nance",
       "Ousmane Dieng",
+      "__SPACER__",
       "__SEPARATOR__",
       "Nate Ament"
     ],
