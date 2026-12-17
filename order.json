@@ -683,20 +683,22 @@
     ],
     "SG": [
       "OG Anunoby",
-      "Landry Shamet",
       "Jose Alvarado",
       "__SEPARATOR__",
       "Jordan Clarkson"
     ],
     "SF": [
       "Mikal Bridges",
-      "Dalton Knecht",
+      "Landry Shamet",
       "Tyler Nickel"
     ],
     "PF": [
       "Josh Hart",
-      "Mohamed Diawara",
-      "Pacome Dadiet"
+      "Dalton Knecht",
+      "Pacome Dadiet",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Mohamed Diawara"
     ],
     "C": [
       "Karl-Anthony Towns",
