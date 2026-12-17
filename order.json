@@ -367,7 +367,8 @@
     "PG": [
       "Fred VanVleet",
       "Marcus Smart",
-      "Bruce Thornton"
+      "Bruce Thornton",
+      "__SPACER__"
     ],
     "SG": [
       "Amen Thompson",
@@ -385,16 +386,14 @@
       "Tari Eason",
       "Steven Adams",
       "Julian Phillips",
-      "__SPACER__",
       "Quadir Copeland"
     ],
     "C": [
-      "Jabari Smith",
+      "Alperen Sengun",
       "Clint Capela",
       "Oscar Tshiebwe",
       "__SPACER__",
-      "__SEPARATOR__",
-      "Alperen Sengun"
+      "__SEPARATOR__"
     ]
   },
   "IND": {
