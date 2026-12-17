@@ -400,18 +400,21 @@
     "PG": [
       "Tyrese Haliburton",
       "TJ McConnell",
-      "Braden Smith"
+      "Braden Smith",
+      "__SPACER__"
     ],
     "SG": [
       "Andrew Nembhard",
       "Kelly Oubre",
       "Kobe Brown",
+      "__SPACER__",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "SF": [
       "Aaron Nesmith",
       "Obi Toppin",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Ben Sheppard"
@@ -425,7 +428,10 @@
     ],
     "C": [
       "Ivica Zubac",
-      "Jay Huff"
+      "Larry Nance Jr",
+      "Jay Huff",
+      "__SPACER__",
+      "__SPACER__"
     ]
   },
   "LAC": {
