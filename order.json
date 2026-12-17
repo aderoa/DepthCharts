@@ -795,19 +795,18 @@
       "Caleb Love"
     ],
     "SF": [
+      "Jaylen Brown",
       "Kentavious Caldwell-Pope",
       "Justin Edwards",
       "Rayan Rupert",
-      "__SEPARATOR__",
-      "Jaylen Brown",
-      "Vsevolod Ishchenko",
-      "Lajae Jones"
+      "__SEPARATOR__"
     ],
     "PF": [
       "LeBron James",
       "Dominick Barlow",
-      "Jabari Walker",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Jabari Walker",
       "Dean Wade"
     ],
     "C": [
