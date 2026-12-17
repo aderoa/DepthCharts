@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:29:41.248Z",
+  "generated_at": "2026-12-17T23:30:14.039Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -764,7 +764,8 @@
         ],
         "SF": [
           "Dean Wade",
-          "Rayan Rupert"
+          "Rayan Rupert",
+          "Lajae Jones"
         ],
         "PF": [
           "Dominick Barlow",
@@ -851,7 +852,7 @@
         "PG": "Darius Acuff",
         "SG": "Zach LaVine",
         "SF": "De'Andre Hunter",
-        "PF": "Keegan Murray",
+        "PF": "Precious Achiuwa",
         "C": "Domantas Sabonis"
       },
       "bench": {
@@ -866,16 +867,15 @@
         ],
         "SF": [
           "Malik Monk",
-          "Daeqwon Plowden",
-          "Otega Oweh"
+          "Daeqwon Plowden"
         ],
         "PF": [
-          "Precious Achiuwa",
-          "Alex Karaban"
+          "Dylan Cardwell",
+          "Alex Karaban",
+          "Keegan Murray"
         ],
         "C": [
           "Maxime Raynaud",
-          "Dylan Cardwell",
           "Jonathan Mogbo"
         ]
       }
