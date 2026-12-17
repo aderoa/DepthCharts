@@ -211,19 +211,20 @@
       "Kyrie Irving",
       "Walter Clayton",
       "Marcus Sasser",
+      "__SEPARATOR__",
       "Sergio De Larrea"
     ],
     "SG": [
-      "Zaccharie Risacher",
+      "Cooper Flagg",
+      "__SPACER__",
       "Max Christie",
       "__SPACER__",
       "__SEPARATOR__",
       "Jett Howard"
     ],
     "SF": [
-      "Cooper Flagg",
       "Caleb Martin",
-      "__SPACER__",
+      "Zaccharie Risacher",
       "__SEPARATOR__",
       "Tarik Biberovic"
     ],
