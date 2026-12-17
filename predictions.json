@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:39:00.208Z",
+  "generated_at": "2026-12-17T00:43:51.843Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -954,7 +954,7 @@
         "PG": "Keyonte George",
         "SG": "Ace Bailey",
         "SF": "Lauri Markkanen",
-        "PF": "Jaren Jackson Jr",
+        "PF": "Sviatoslav Mykhailiuk",
         "C": "Jusuf Nurkic"
       },
       "bench": {
@@ -968,11 +968,11 @@
           "Darryn Peterson"
         ],
         "SF": [
-          "Sviatoslav Mykhailiuk",
           "Kobe Bufkin",
           "Josh Green"
         ],
         "PF": [
+          "Jaren Jackson Jr",
           "Kyle Filipowski",
           "Harrison Ingram"
         ],
