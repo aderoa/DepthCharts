@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:32:38.448Z",
+  "generated_at": "2026-12-17T23:32:44.348Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -214,23 +214,23 @@
       "bench": {
         "PG": [
           "Walter Clayton",
+          "Marcus Sasser",
           "Kyrie Irving",
           "Sergio De Larrea"
         ],
         "SG": [
-          "Marcus Sasser",
+          "Max Christie",
           "Jett Howard"
         ],
         "SF": [
-          "Max Christie",
+          "Naji Marshall",
           "Tarik Biberovic"
         ],
         "PF": [
-          "Naji Marshall",
+          "Santiago Aldama",
           "PJ Washington"
         ],
         "C": [
-          "Santiago Aldama",
           "Moussa Cisse",
           "Tobi Lawal",
           "Dereck Lively"
