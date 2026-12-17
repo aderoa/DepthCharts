@@ -444,25 +444,26 @@
     ],
     "SF": [
       "Brandon Ingram",
-      "Kobe Sanders",
-      "Jalen Pickett",
+      "Baba Miller",
       "__SPACER__",
+      "Jalen Pickett",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
     "PF": [
-      "Aaron Gordon",
-      "Baba Miller",
+      "Kobe Sanders",
+      "Isaiah Jackson",
       "__SPACER__",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Aaron Gordon",
       "Zeke Nnaji"
     ],
     "C": [
       "Brook Lopez",
-      "Isaiah Jackson",
-      "Nick Martinelli",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Yanic Konan Niederhauser"
+      "Yanic Konan Niederhauser",
+      "Nick Martinelli"
     ]
   },
   "LAL": {
