@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:38:11.609Z",
+  "generated_at": "2026-12-17T01:38:26.899Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -594,18 +594,17 @@
           "Anthony Edwards"
         ],
         "SF": [
-          "Trey Lyles",
           "Isaiah Evans",
           "Terrence Shannon"
         ],
         "PF": [
-          "Johni Broome",
-          "Cody Williams",
-          "Jaylen Clark"
+          "Trey Lyles",
+          "Cody Williams"
         ],
         "C": [
-          "Joan Beringer",
-          "Rocco Zikarsky"
+          "Johni Broome",
+          "Rocco Zikarsky",
+          "Joan Beringer"
         ]
       }
     },
