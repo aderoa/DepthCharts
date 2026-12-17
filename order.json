@@ -107,16 +107,15 @@
   },
   "CHA": {
     "PG": [
-      "Coby White",
+      "Dennis Schroeder",
       "Christian Anderson",
+      "__SPACER__",
       "Kylan Boswell",
-      "__SPACER__"
+      "Coby White"
     ],
     "SG": [
       "Grayson Allen",
-      "Dennis Schroeder",
       "Sion James",
-      "__SPACER__",
       "Michael Ajayi",
       "__SEPARATOR__",
       "Kon Knueppel"
@@ -124,7 +123,8 @@
     "SF": [
       "Brandon Miller",
       "Tidjane Salaun",
-      "Liam McNeeley"
+      "Liam McNeeley",
+      "__SPACER__"
     ],
     "PF": [
       "Naz Reid",
