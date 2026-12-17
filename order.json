@@ -470,9 +470,9 @@
   "LAL": {
     "PG": [
       "Luka Doncic",
-      "__SPACER__",
       "Collin Sexton",
-      "Jaden Hardy"
+      "Jaden Hardy",
+      "__SPACER__"
     ],
     "SG": [
       "Austin Reaves",
@@ -485,14 +485,14 @@
     "SF": [
       "Matisse Thybulle",
       "Ziaire Williams",
-      "Adou Thiero",
-      "__SPACER__",
+      "Jarred Vanderbilt",
       "__SEPARATOR__",
       "Cameron Carr"
     ],
     "PF": [
       "Jake LaRavia",
-      "Jarred Vanderbilt",
+      "Adou Thiero",
+      "__SPACER__",
       "Kevon Looney",
       "__SPACER__"
     ],
