@@ -799,7 +799,8 @@
       "Dean Wade",
       "__SPACER__",
       "Rayan Rupert",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Lajae Jones"
     ],
     "PF": [
       "LeBron James",
@@ -903,26 +904,27 @@
     "SG": [
       "Zach LaVine",
       "Emanuel Sharp",
-      "Leaky Black"
+      "Leaky Black",
+      "__SPACER__"
     ],
     "SF": [
       "De'Andre Hunter",
       "Malik Monk",
-      "__SPACER__",
-      "Daeqwon Plowden",
-      "__SPACER__",
-      "Otega Oweh"
+      "Daeqwon Plowden"
     ],
     "PF": [
-      "Keegan Murray",
       "Precious Achiuwa",
+      "Dylan Cardwell",
       "Alex Karaban",
-      "__SPACER__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Keegan Murray"
     ],
     "C": [
       "Domantas Sabonis",
       "Maxime Raynaud",
-      "Dylan Cardwell",
+      "__SPACER__",
       "Jonathan Mogbo"
     ]
   },
