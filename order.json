@@ -933,12 +933,15 @@
       "Stephon Castle",
       "Ja'Kobi Gillespie",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
     "SG": [
       "Dylan Harper",
       "Jordan McLaughlin",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Keldon Johnson"
     ],
@@ -946,7 +949,6 @@
       "Devin Vassell",
       "Harrison Barnes",
       "David Jones",
-      "__SEPARATOR__",
       "Tobias Harris"
     ],
     "PF": [
@@ -959,10 +961,9 @@
     ],
     "C": [
       "Victor Wembanyama",
+      "Luke Kornet",
       "Tarris Reed",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Luke Kornet"
+      "__SPACER__"
     ]
   },
   "TOR": {
