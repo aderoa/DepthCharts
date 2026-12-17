@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:07:30.910Z",
+  "generated_at": "2026-12-17T00:07:35.447Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -210,7 +210,7 @@
         "PG": "Kyrie Irving",
         "SG": "Cooper Flagg",
         "SF": "Caleb Martin",
-        "PF": "Santiago Aldama",
+        "PF": "Morez Johnson",
         "C": "Daniel Gafford"
       },
       "bench": {
@@ -232,6 +232,7 @@
           "PJ Washington"
         ],
         "C": [
+          "Santiago Aldama",
           "Morez Johnson",
           "Moussa Cisse",
           "Tobi Lawal",
