@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:51:03.665Z",
+  "generated_at": "2026-12-17T20:51:07.860Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -253,7 +253,8 @@
         ],
         "SG": [
           "DeMar DeRozan",
-          "Ryan Nembhard"
+          "Ryan Nembhard",
+          "Spencer Jones"
         ],
         "SF": [
           "Julian Strawther",
@@ -263,8 +264,7 @@
         "PF": [
           "Alpha Diallo",
           "Cam Whitmore",
-          "Rui Hachimura",
-          "Spencer Jones"
+          "Rui Hachimura"
         ],
         "C": [
           "Marvin Bagley",
