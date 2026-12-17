@@ -935,19 +935,20 @@
       "De'Aaron Fox"
     ],
     "SG": [
-      "Devin Vassell",
-      "Jordan McLaughlin",
       "Dylan Harper",
+      "Jordan McLaughlin",
+      "__SEPARATOR__",
       "Keldon Johnson"
     ],
     "SF": [
-      "Julian Champagnie",
+      "Devin Vassell",
       "Harrison Barnes",
       "David Jones",
       "__SEPARATOR__",
       "Tobias Harris"
     ],
     "PF": [
+      "Julian Champagnie",
       "Carter Bryant",
       "Maliq Brown",
       "__SPACER__",
