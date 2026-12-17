@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:08:50.415Z",
+  "generated_at": "2026-12-17T22:08:58.204Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -421,22 +421,22 @@
         ],
         "SG": [
           "Max Strus",
-          "Cam Christie",
+          "Jalen Pickett",
           "Bradley Beal"
         ],
         "SF": [
           "Baba Miller",
-          "Jalen Pickett",
+          "Cam Christie",
           "Jordan Miller"
         ],
         "PF": [
           "Isaiah Jackson",
-          "Aaron Gordon",
-          "Zeke Nnaji"
+          "Aaron Gordon"
         ],
         "C": [
           "Yanic Konan Niederhauser",
-          "Nick Martinelli"
+          "Nick Martinelli",
+          "Zeke Nnaji"
         ]
       }
     },
