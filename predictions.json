@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:08:58.204Z",
+  "generated_at": "2026-12-17T23:27:43.285Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -104,7 +104,7 @@
     },
     "CHA": {
       "starters": {
-        "PG": "Coby White",
+        "PG": "Dennis Schroeder",
         "SG": "Grayson Allen",
         "SF": "Brandon Miller",
         "PF": "Naz Reid",
@@ -113,10 +113,10 @@
       "bench": {
         "PG": [
           "Christian Anderson",
-          "Kylan Boswell"
+          "Kylan Boswell",
+          "Coby White"
         ],
         "SG": [
-          "Dennis Schroeder",
           "Sion James",
           "Michael Ajayi",
           "Kon Knueppel"
