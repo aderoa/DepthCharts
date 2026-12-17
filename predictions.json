@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:47:44.266Z",
+  "generated_at": "2026-12-17T01:47:47.757Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -591,12 +591,12 @@
         ],
         "SG": [
           "Jaylen Clark",
-          "Bones Hyland",
-          "Anthony Edwards"
+          "Bones Hyland"
         ],
         "SF": [
           "Trey Lyles",
-          "Isaiah Evans"
+          "Isaiah Evans",
+          "Anthony Edwards"
         ],
         "PF": [
           "Johni Broome",
