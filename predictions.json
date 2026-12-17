@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:38:33.083Z",
+  "generated_at": "2026-12-17T00:38:57.172Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -548,7 +548,7 @@
       "starters": {
         "PG": "Ryan Rollins",
         "SG": "Tyler Herro",
-        "SF": "Kyle Kuzma",
+        "SF": "Caris LeVert",
         "PF": "Pete Nance",
         "C": "Kel'el Ware"
       },
@@ -559,16 +559,16 @@
         ],
         "SG": [
           "AJ Green",
-          "Kam Jones"
+          "Kam Jones",
+          "Jaime Jaquez"
         ],
         "SF": [
-          "Caris LeVert",
+          "Gary Trent Jr",
           "Cormac Ryan",
-          "Jaime Jaquez"
+          "Kyle Kuzma"
         ],
         "PF": [
           "Ousmane Dieng",
-          "Gary Trent Jr",
           "Nate Ament"
         ],
         "C": [
