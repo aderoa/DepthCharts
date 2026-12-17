@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:12:26.192Z",
+  "generated_at": "2026-12-17T00:38:26.759Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -347,7 +347,7 @@
         "SG": "Amen Thompson",
         "SF": "Kevin Durant",
         "PF": "Tari Eason",
-        "C": "Jabari Smith"
+        "C": "Alperen Sengun"
       },
       "bench": {
         "PG": [
@@ -369,8 +369,7 @@
         ],
         "C": [
           "Clint Capela",
-          "Oscar Tshiebwe",
-          "Alperen Sengun"
+          "Oscar Tshiebwe"
         ]
       }
     },
