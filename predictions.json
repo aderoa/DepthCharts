@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:03:57.275Z",
+  "generated_at": "2026-12-17T21:04:03.784Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -89,6 +89,7 @@
         ],
         "SF": [
           "Keon Ellis",
+          "Joshua Jefferson",
           "Chaney Johnson"
         ],
         "PF": [
@@ -97,8 +98,7 @@
         ],
         "C": [
           "Noah Clowney",
-          "Grant Nelson",
-          "Joshua Jefferson"
+          "Grant Nelson"
         ]
       }
     },
