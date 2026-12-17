@@ -572,34 +572,31 @@
     "PG": [
       "Ryan Rollins",
       "Brayden Burries",
-      "Kasparas Jakucionis",
-      "__SPACER__"
+      "Kasparas Jakucionis"
     ],
     "SG": [
       "Tyler Herro",
       "AJ Green",
       "Kam Jones",
-      "__SPACER__"
+      "Jaime Jaquez"
     ],
     "SF": [
-      "Kyle Kuzma",
       "Caris LeVert",
       "Cormac Ryan",
       "__SEPARATOR__",
-      "Jaime Jaquez"
+      "Kyle Kuzma"
     ],
     "PF": [
       "Pete Nance",
       "Ousmane Dieng",
       "Gary Trent Jr",
-      "__SPACER__",
+      "__SEPARATOR__",
       "Nate Ament"
     ],
     "C": [
       "Kel'el Ware",
       "Jericho Sims",
       "Bogoljub Markovic",
-      "__SPACER__",
       "__SEPARATOR__",
       "Myles Turner"
     ]
