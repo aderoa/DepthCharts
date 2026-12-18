@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:19:03.042Z",
+  "generated_at": "2026-12-18T22:32:36.876Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -123,7 +123,8 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley"
+          "Liam McNeeley",
+          "Lajae Jones"
         ],
         "PF": [
           "Grant Williams",
@@ -942,8 +943,8 @@
           "Trayce Jackson-Davis"
         ],
         "C": [
-          "Nate Bittle",
-          "Collin Murray-Boyles"
+          "Collin Murray-Boyles",
+          "Nate Bittle"
         ]
       }
     },
