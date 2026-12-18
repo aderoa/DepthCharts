@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:48:12.150Z",
+  "generated_at": "2026-12-18T23:18:24.969Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -715,9 +715,9 @@
     "ORL": {
       "starters": {
         "PG": "Jalen Suggs",
-        "SG": "Desmond Bane",
-        "SF": "Tristan Da Silva",
-        "PF": "Wendell Carter Jr",
+        "SG": "Jevon Carter",
+        "SF": "Desmond Bane",
+        "PF": "Tristan Da Silva",
         "C": "Goga Bitadze"
       },
       "bench": {
@@ -727,7 +727,6 @@
           "Noah Penda"
         ],
         "SG": [
-          "Jevon Carter",
           "Jase Richardson",
           "Franz Wagner"
         ],
@@ -737,6 +736,7 @@
         ],
         "PF": [
           "Jamal Cain",
+          "Wendell Carter Jr",
           "Paolo Banchero"
         ],
         "C": [
