@@ -746,6 +746,7 @@
       "Jalen Suggs",
       "Anthony Black",
       "Alex Morales",
+      "__SEPARATOR__",
       "Noah Penda"
     ],
     "SG": [
@@ -756,17 +757,18 @@
       "Franz Wagner"
     ],
     "SF": [
-      "Tristan Da Silva",
       "Kevin Porter",
       "__SPACER__",
       "__SEPARATOR__",
       "Jonathan Isaac"
     ],
     "PF": [
-      "Wendell Carter Jr",
+      "Tristan Da Silva",
       "Jamal Cain",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Wendell Carter Jr",
       "Paolo Banchero"
     ],
     "C": [
