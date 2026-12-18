@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:47:48.927Z",
+  "generated_at": "2026-12-18T23:48:24.432Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -682,7 +682,7 @@
         "PG": "Shai Gilgeous-Alexander",
         "SG": "Ajay Mitchell",
         "SF": "Jared McCain",
-        "PF": "Aday Mara",
+        "PF": "Kenrich Williams",
         "C": "Isaiah Hartenstein"
       },
       "bench": {
@@ -701,12 +701,12 @@
           "Alex Caruso"
         ],
         "PF": [
-          "Kenrich Williams",
+          "Jaylin Williams",
           "Josh Dix",
           "Chet Holmgren"
         ],
         "C": [
-          "Jaylin Williams",
+          "Aday Mara",
           "Thomas Sorber"
         ]
       }
