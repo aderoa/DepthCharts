@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:18:34.792Z",
+  "generated_at": "2026-12-18T23:18:55.062Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -736,12 +736,13 @@
         ],
         "PF": [
           "Jamal Cain",
-          "Paolo Banchero"
+          "Paolo Banchero",
+          "Izaiyah Nelson"
         ],
         "C": [
           "Nikola Vucevic",
           "Colin Castleton",
-          "Izaiyah Nelson"
+          "Wendell Carter Jr"
         ]
       }
     },
