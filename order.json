@@ -1050,18 +1050,20 @@
     "SF": [
       "AJ Dybantsa",
       "Khris Middleton",
-      "__SEPARATOR__",
       "Anthony Gill",
+      "__SEPARATOR__",
       "Justin Champagnie"
     ],
     "PF": [
-      "Anthony Davis",
       "Bilal Coulibaly",
-      "Deandre Ayton"
+      "Will Riley",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Anthony Davis"
     ],
     "C": [
       "Alex Sarr",
-      "Will Riley",
+      "Deandre Ayton",
       "Felix Okpara",
       "__SEPARATOR__",
       "Tristan Vukcevic"
