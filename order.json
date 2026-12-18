@@ -40,25 +40,23 @@
   "BOS": {
     "PG": [
       "Derrick White",
+      "Payton Pritchard",
       "Devin Carter",
       "Mike Conley",
       "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Payton Pritchard"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Sam Hauser",
       "Ron Harper Jr",
-      "Dillon Mitchell"
+      "Dillon Mitchell",
+      "__SPACER__"
     ],
     "SF": [
       "Jayson Tatum",
-      "Baylor Scheierman",
       "Chris Cenac",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Paul George"
+      "Paul George",
+      "Baylor Scheierman"
     ],
     "PF": [
       "Jordan Walsh",
