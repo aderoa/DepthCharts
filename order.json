@@ -216,7 +216,6 @@
       "Cooper Flagg",
       "Walter Clayton",
       "Marcus Sasser",
-      "__SPACER__",
       "__SEPARATOR__",
       "Kyrie Irving",
       "Sergio De Larrea"
@@ -231,6 +230,7 @@
     "SF": [
       "Zaccharie Risacher",
       "Naji Marshall",
+      "__SPACER__",
       "__SEPARATOR__",
       "Tarik Biberovic"
     ],
@@ -243,10 +243,10 @@
     ],
     "C": [
       "Daniel Gafford",
-      "__SPACER__",
       "Moussa Cisse",
-      "__SEPARATOR__",
       "Tobi Lawal",
+      "__SEPARATOR__",
+      "__SPACER__",
       "Dereck Lively"
     ]
   },
