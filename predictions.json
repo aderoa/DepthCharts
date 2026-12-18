@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:18:24.969Z",
+  "generated_at": "2026-12-18T23:18:30.765Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -714,15 +714,15 @@
     },
     "ORL": {
       "starters": {
-        "PG": "Jalen Suggs",
-        "SG": "Jevon Carter",
+        "PG": "Anthony Black",
+        "SG": "Jalen Suggs",
         "SF": "Desmond Bane",
         "PF": "Tristan Da Silva",
         "C": "Goga Bitadze"
       },
       "bench": {
         "PG": [
-          "Anthony Black",
+          "Jevon Carter",
           "Alex Morales",
           "Noah Penda"
         ],
