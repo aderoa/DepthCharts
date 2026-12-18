@@ -963,20 +963,22 @@
   },
   "TOR": {
     "PG": [
-      "Immanuel Quickley",
       "Jamal Shead",
+      "Alijah Martin",
       "Jaden Bradley",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SPACER__"
     ],
     "SG": [
-      "RJ Barrett",
-      "Alijah Martin",
+      "Immanuel Quickley",
+      "Ja'Kobe Walter",
       "__SPACER__",
       "__SEPARATOR__",
       "Scottie Barnes"
     ],
     "SF": [
-      "Ja'Kobe Walter",
+      "RJ Barrett",
+      "__SPACER__",
       "Malachi Smith",
       "Kevin McCullar",
       "__SEPARATOR__",
@@ -986,6 +988,7 @@
       "Allen Graves",
       "Collin Murray-Boyles",
       "Kyle Anderson",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jamison Battle"
     ],
@@ -993,6 +996,8 @@
       "Jakob Poeltl",
       "Nate Bittle",
       "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Trayce Jackson-Davis"
     ]
   },
