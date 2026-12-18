@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:35:35.359Z",
+  "generated_at": "2026-12-18T23:39:18.480Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -367,9 +367,8 @@
           "Quadir Copeland"
         ],
         "C": [
-          "Steven Adams",
-          "Jabari Smith",
           "Clint Capela",
+          "Steven Adams",
           "Oscar Tshiebwe"
         ]
       }
