@@ -743,20 +743,21 @@
   },
   "ORL": {
     "PG": [
-      "Jalen Suggs",
       "Anthony Black",
+      "Jevon Carter",
       "Alex Morales",
+      "__SPACER__",
       "__SEPARATOR__",
       "Noah Penda"
     ],
     "SG": [
-      "Desmond Bane",
-      "Jevon Carter",
+      "Jalen Suggs",
       "Jase Richardson",
       "__SEPARATOR__",
       "Franz Wagner"
     ],
     "SF": [
+      "Desmond Bane",
       "Kevin Porter",
       "__SPACER__",
       "__SEPARATOR__",
@@ -765,7 +766,6 @@
     "PF": [
       "Tristan Da Silva",
       "Jamal Cain",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Wendell Carter Jr",
