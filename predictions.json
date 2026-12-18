@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:04:33.754Z",
+  "generated_at": "2026-12-18T19:05:20.110Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -619,27 +619,26 @@
       },
       "bench": {
         "PG": [
-          "Bryce McGowens",
-          "Jaron Pierre"
+          "Jaron Pierre",
+          "AJ Johnson",
+          "Bryce McGowens"
         ],
         "SG": [
           "Herb Jones",
-          "AJ Johnson"
+          "Terance Mann"
         ],
         "SF": [
           "Saddiq Bey",
-          "Terance Mann",
-          "Bennedict Mathurin",
-          "Trey Kaufman-Renn"
+          "Julian Reese",
+          "Bennedict Mathurin"
         ],
         "PF": [
           "Trendon Watford",
-          "Julian Reese"
+          "Malik Dia"
         ],
         "C": [
           "Derik Queen",
           "DeAndre Jordan",
-          "Malik Dia",
           "Karlo Matkovic"
         ]
       }
