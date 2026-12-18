@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:31:31.512Z",
+  "generated_at": "2026-12-18T23:31:37.857Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -46,20 +46,20 @@
       "bench": {
         "PG": [
           "Payton Pritchard",
-          "Mike Conley",
-          "Devin Carter"
+          "Mike Conley"
         ],
         "SG": [
           "Ron Harper Jr",
-          "Dillon Mitchell"
+          "Devin Carter"
         ],
         "SF": [
           "Sam Hauser",
-          "Chris Cenac",
+          "Dillon Mitchell",
           "Baylor Scheierman"
         ],
         "PF": [
           "Hugo Gonzalez",
+          "Chris Cenac",
           "Amari Williams"
         ],
         "C": [
