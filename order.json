@@ -437,7 +437,6 @@
     ],
     "SG": [
       "Kobe Sanders",
-      "__SPACER__",
       "Max Strus",
       "Jalen Pickett",
       "__SEPARATOR__",
@@ -453,13 +452,14 @@
     "PF": [
       "Isaiah Jackson",
       "Baba Miller",
+      "Nick Martinelli",
       "__SEPARATOR__",
       "Aaron Gordon"
     ],
     "C": [
       "Brook Lopez",
       "Yanic Konan Niederhauser",
-      "Nick Martinelli",
+      "__SPACER__",
       "__SEPARATOR__",
       "Zeke Nnaji"
     ]
@@ -838,7 +838,8 @@
       "Ryan Dunn",
       "__SPACER__",
       "__SEPARATOR__",
-      "Koa Peat"
+      "Koa Peat",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Miles Bridges",
