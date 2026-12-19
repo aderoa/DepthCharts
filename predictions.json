@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:18:58.828Z",
+  "generated_at": "2026-12-19T00:19:14.203Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -713,21 +713,22 @@
     },
     "ORL": {
       "starters": {
-        "PG": "Anthony Black",
-        "SG": "Jalen Suggs",
-        "SF": "Desmond Bane",
-        "PF": "Tristan Da Silva",
+        "PG": "Jalen Suggs",
+        "SG": "Jase Richardson",
+        "SF": "Tristan Da Silva",
+        "PF": "Nikola Vucevic",
         "C": "Goga Bitadze"
       },
       "bench": {
         "PG": [
-          "Jevon Carter",
+          "Anthony Black",
           "Alex Morales",
           "Noah Penda"
         ],
         "SG": [
-          "Jase Richardson",
-          "Franz Wagner"
+          "Jevon Carter",
+          "Franz Wagner",
+          "Desmond Bane"
         ],
         "SF": [
           "Kevin Porter",
@@ -739,7 +740,6 @@
           "Izaiyah Nelson"
         ],
         "C": [
-          "Nikola Vucevic",
           "Colin Castleton",
           "Wendell Carter Jr"
         ]
