@@ -564,16 +564,14 @@
   },
   "MIL": {
     "PG": [
+      "Ryan Rollins",
       "Brayden Burries",
-      "Kasparas Jakucionis",
-      "__SEPARATOR__",
-      "Tyler Herro"
+      "Kasparas Jakucionis"
     ],
     "SG": [
-      "Ryan Rollins",
+      "Tyler Herro",
       "AJ Green",
       "Kam Jones",
-      "__SPACER__",
       "__SEPARATOR__",
       "Caris LeVert"
     ],
@@ -867,7 +865,8 @@
       "Sidy Cissoko",
       "Chris Youngblood",
       "__SEPARATOR__",
-      "Vit Krejci"
+      "Vit Krejci",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
