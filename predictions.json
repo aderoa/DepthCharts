@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:19:17.198Z",
+  "generated_at": "2026-12-19T00:19:24.492Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -714,7 +714,7 @@
     "ORL": {
       "starters": {
         "PG": "Jalen Suggs",
-        "SG": "Jase Richardson",
+        "SG": "Desmond Bane",
         "SF": "Tristan Da Silva",
         "PF": "Nikola Vucevic",
         "C": "Goga Bitadze"
@@ -727,8 +727,8 @@
         ],
         "SG": [
           "Jevon Carter",
-          "Franz Wagner",
-          "Desmond Bane"
+          "Jase Richardson",
+          "Franz Wagner"
         ],
         "SF": [
           "Kevin Porter",
