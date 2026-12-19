@@ -749,17 +749,16 @@
     "PG": [
       "Jalen Suggs",
       "Anthony Black",
-      "__SPACER__",
       "Alex Morales",
       "__SEPARATOR__",
       "Noah Penda"
     ],
     "SG": [
+      "Desmond Bane",
       "Jase Richardson",
       "Jevon Carter",
       "__SEPARATOR__",
-      "Franz Wagner",
-      "Desmond Bane"
+      "Franz Wagner"
     ],
     "SF": [
       "Tristan Da Silva",
@@ -779,6 +778,7 @@
     "C": [
       "Goga Bitadze",
       "Colin Castleton",
+      "__SPACER__",
       "__SEPARATOR__",
       "Wendell Carter Jr"
     ]
