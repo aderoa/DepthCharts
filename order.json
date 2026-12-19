@@ -634,20 +634,20 @@
   "NOP": {
     "PG": [
       "Jeremiah Fears",
-      "Terance Mann",
+      "Bryce McGowens",
       "Jaron Pierre",
       "__SPACER__"
     ],
     "SG": [
       "Jalen Green",
       "Herb Jones",
-      "AJ Johnson",
-      "Bryce McGowens"
+      "Terance Mann",
+      "__SPACER__"
     ],
     "SF": [
       "Michael Porter",
       "Saddiq Bey",
-      "Julian Reese",
+      "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
@@ -655,7 +655,7 @@
     "PF": [
       "Zion Williamson",
       "Trendon Watford",
-      "__SPACER__"
+      "Julian Reese"
     ],
     "C": [
       "Yves Missi",
