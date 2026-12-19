@@ -970,9 +970,7 @@
     "PG": [
       "Jamal Shead",
       "Alijah Martin",
-      "Jaden Bradley",
-      "__SPACER__",
-      "__SPACER__"
+      "Jaden Bradley"
     ],
     "SG": [
       "Immanuel Quickley",
@@ -984,14 +982,12 @@
     "SF": [
       "RJ Barrett",
       "Malachi Smith",
-      "__SPACER__",
       "Kevin McCullar",
       "__SEPARATOR__",
       "Kawhi Leonard"
     ],
     "PF": [
       "Allen Graves",
-      "Collin Murray-Boyles",
       "Kyle Anderson",
       "__SPACER__",
       "__SEPARATOR__",
@@ -999,9 +995,8 @@
     ],
     "C": [
       "Jakob Poeltl",
+      "Collin Murray-Boyles",
       "Nate Bittle",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Trayce Jackson-Davis"
     ]
