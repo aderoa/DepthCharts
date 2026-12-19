@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:36:22.637Z",
+  "generated_at": "2026-12-19T01:38:37.455Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -430,11 +430,11 @@
         ],
         "PF": [
           "Baba Miller",
+          "Nick Martinelli",
           "Aaron Gordon"
         ],
         "C": [
           "Yanic Konan Niederhauser",
-          "Nick Martinelli",
           "Zeke Nnaji"
         ]
       }
@@ -799,7 +799,8 @@
         ],
         "SF": [
           "Ryan Dunn",
-          "Koa Peat"
+          "Koa Peat",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Rasheer Fleming",
