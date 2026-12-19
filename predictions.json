@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:10:40.153Z",
+  "generated_at": "2026-12-19T01:10:45.812Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -90,15 +90,15 @@
         ],
         "SF": [
           "Moritz Wagner",
-          "Chaney Johnson",
-          "Joshua Jefferson"
+          "Chaney Johnson"
         ],
         "PF": [
-          "Tyler Bilodeau"
+          "Grant Nelson",
+          "Joshua Jefferson"
         ],
         "C": [
           "Noah Clowney",
-          "Grant Nelson"
+          "Tyler Bilodeau"
         ]
       }
     },
