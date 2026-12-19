@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:42:46.480Z",
+  "generated_at": "2026-12-19T18:42:49.923Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -113,10 +113,10 @@
       "bench": {
         "PG": [
           "Dennis Schroeder",
-          "Christian Anderson",
           "Kylan Boswell"
         ],
         "SG": [
+          "Christian Anderson",
           "Sion James",
           "Michael Ajayi",
           "Kon Knueppel"
