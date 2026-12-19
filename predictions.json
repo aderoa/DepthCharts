@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:19:27.630Z",
+  "generated_at": "2026-12-19T00:33:29.382Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -544,19 +544,19 @@
     },
     "MIL": {
       "starters": {
-        "PG": "Ryan Rollins",
-        "SG": "AJ Green",
+        "PG": "Brayden Burries",
+        "SG": "Ryan Rollins",
         "SF": "Ousmane Dieng",
         "PF": "Kyle Kuzma",
         "C": "Kel'el Ware"
       },
       "bench": {
         "PG": [
-          "Brayden Burries",
           "Kasparas Jakucionis",
           "Tyler Herro"
         ],
         "SG": [
+          "AJ Green",
           "Kam Jones",
           "Caris LeVert"
         ],
