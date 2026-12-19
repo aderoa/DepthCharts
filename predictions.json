@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:41:13.432Z",
+  "generated_at": "2026-12-19T01:44:46.097Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -629,7 +629,8 @@
         "SF": [
           "Saddiq Bey",
           "Julian Reese",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -865,7 +866,8 @@
         ],
         "SF": [
           "Malik Monk",
-          "Alex Karaban"
+          "Alex Karaban",
+          "Otega Oweh"
         ],
         "PF": [
           "Leaky Black",
@@ -888,12 +890,12 @@
       },
       "bench": {
         "PG": [
+          "Jordan McLaughlin",
           "Ja'Kobi Gillespie",
           "De'Aaron Fox"
         ],
         "SG": [
-          "Harrison Barnes",
-          "Jordan McLaughlin"
+          "Harrison Barnes"
         ],
         "SF": [
           "Tobias Harris",
