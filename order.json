@@ -109,16 +109,16 @@
   },
   "CHA": {
     "PG": [
+      "Coby White",
       "Dennis Schroeder",
       "Christian Anderson",
-      "__SPACER__",
-      "Kylan Boswell",
-      "Coby White"
+      "Kylan Boswell"
     ],
     "SG": [
       "Grayson Allen",
       "Sion James",
       "Michael Ajayi",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kon Knueppel"
     ],
@@ -126,8 +126,7 @@
       "Brandon Miller",
       "Tidjane Salaun",
       "Liam McNeeley",
-      "__SPACER__",
-      "Lajae Jones"
+      "__SPACER__"
     ],
     "PF": [
       "Naz Reid",
@@ -693,7 +692,8 @@
       "Mikal Bridges",
       "Dalton Knecht",
       "Landry Shamet",
-      "Tyler Nickel"
+      "Tyler Nickel",
+      "Lajae Jones"
     ],
     "PF": [
       "Josh Hart",
@@ -874,7 +874,8 @@
       "__SPACER__",
       "__SEPARATOR__",
       "Shaedon Sharpe",
-      "Otega Oweh"
+      "Otega Oweh",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
@@ -1050,7 +1051,8 @@
       "Khris Middleton",
       "Anthony Gill",
       "__SEPARATOR__",
-      "Justin Champagnie"
+      "Justin Champagnie",
+      "Otega Oweh"
     ],
     "PF": [
       "Will Riley",
