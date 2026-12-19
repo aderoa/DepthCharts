@@ -530,32 +530,35 @@
   },
   "MIA": {
     "PG": [
+      "Davion Mitchell",
       "Tre Donaldson",
       "Dru Smith",
-      "__SEPARATOR__",
-      "Davion Mitchell"
+      "__SPACER__"
     ],
     "SG": [
       "Klay Thompson",
       "Ryan Conwell",
-      "Simone Fontecchio"
+      "Simone Fontecchio",
+      "__SPACER__"
     ],
     "SF": [
       "Pelle Larsson",
       "Tim Hardaway Jr",
+      "__SPACER__",
       "Myron Gardner",
-      "Keshad Johnson",
       "__SEPARATOR__",
       "Andrew Wiggins"
     ],
     "PF": [
       "Giannis Antetokounmpo",
       "Nikola Jovic",
-      "Nick Richards"
+      "Keshad Johnson",
+      "__SPACER__"
     ],
     "C": [
       "Bam Adebayo",
       "Bobby Portis",
+      "Nick Richards",
       "Vladislav Goldin"
     ]
   },
