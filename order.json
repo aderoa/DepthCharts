@@ -658,7 +658,8 @@
       "Saddiq Bey",
       "Julian Reese",
       "__SEPARATOR__",
-      "Bennedict Mathurin"
+      "Bennedict Mathurin",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
@@ -906,7 +907,8 @@
     "SF": [
       "De'Andre Hunter",
       "Malik Monk",
-      "Alex Karaban"
+      "Alex Karaban",
+      "Otega Oweh"
     ],
     "PF": [
       "Precious Achiuwa",
@@ -924,39 +926,34 @@
   "SAS": {
     "PG": [
       "Stephon Castle",
+      "Jordan McLaughlin",
       "Ja'Kobi Gillespie",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
     "SG": [
       "Dylan Harper",
-      "Harrison Barnes",
-      "Jordan McLaughlin",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "Harrison Barnes"
     ],
     "SF": [
       "Devin Vassell",
       "Tobias Harris",
-      "__SPACER__",
       "David Jones",
+      "__SEPARATOR__",
       "Keldon Johnson"
     ],
     "PF": [
       "Julian Champagnie",
       "Carter Bryant",
       "Maliq Brown",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ],
     "C": [
       "Victor Wembanyama",
       "Luke Kornet",
-      "Tarris Reed",
-      "__SPACER__"
+      "Tarris Reed"
     ]
   },
   "TOR": {
