@@ -299,28 +299,28 @@
     "SG": [
       "Isaiah Joe",
       "Kevin Huerter",
-      "Elijah Harkless"
+      "Elijah Harkless",
+      "Javonte Green"
     ],
     "SF": [
       "Duncan Robinson",
       "Ron Holland",
-      "__SEPARATOR__",
       "Chaz Lanier",
-      "Javonte Green"
+      "__SEPARATOR__",
+      "Taurean Prince"
     ],
     "PF": [
       "Ausar Thompson",
-      "Jalen Duren",
       "Isaac Jones",
       "__SEPARATOR__",
-      "Taurean Prince"
+      "Paul Reed"
     ],
     "C": [
       "John Collins",
       "Tolu Smith",
       "Ugonna Onyenso",
-      "__SEPARATOR__",
-      "Paul Reed"
+      "Jalen Duren",
+      "__SEPARATOR__"
     ]
   },
   "GSW": {
