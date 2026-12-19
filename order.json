@@ -635,32 +635,34 @@
     "PG": [
       "Jeremiah Fears",
       "Terance Mann",
-      "Jaron Pierre"
+      "Jaron Pierre",
+      "__SPACER__"
     ],
     "SG": [
       "Jalen Green",
       "Herb Jones",
       "AJ Johnson",
-      "__SEPARATOR__",
       "Bryce McGowens"
     ],
     "SF": [
       "Michael Porter",
       "Saddiq Bey",
       "Julian Reese",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Bennedict Mathurin",
-      "Trey Kaufman-Renn"
+      "Bennedict Mathurin"
     ],
     "PF": [
       "Zion Williamson",
       "Trendon Watford",
-      "Malik Dia"
+      "__SPACER__"
     ],
     "C": [
       "Yves Missi",
       "Derik Queen",
       "DeAndre Jordan",
+      "Malik Dia",
+      "__SPACER__",
       "__SEPARATOR__",
       "Karlo Matkovic"
     ]
