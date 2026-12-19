@@ -180,8 +180,8 @@
   "CLE": {
     "PG": [
       "Donovan Mitchell",
-      "Tyrese Proctor",
       "Craig Porter",
+      "Tyrese Proctor",
       "__SPACER__"
     ],
     "SG": [
@@ -200,7 +200,6 @@
       "Evan Mobley",
       "Jaylon Tyson",
       "Norchad Omier",
-      "__SPACER__",
       "Ernest Udeh",
       "__SEPARATOR__",
       "Nae'Qwan Tomlin"
@@ -208,7 +207,8 @@
     "C": [
       "Jarrett Allen",
       "Thomas Bryant",
-      "Khalifa Diop"
+      "Khalifa Diop",
+      "__SPACER__"
     ]
   },
   "DAL": {
