@@ -460,16 +460,17 @@
   },
   "LAL": {
     "PG": [
-      "Luka Doncic",
+      "Austin Reaves",
       "Collin Sexton",
       "Jaden Hardy",
-      "__SPACER__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Luka Doncic"
     ],
     "SG": [
-      "Austin Reaves",
       "Quentin Grimes",
       "Cameron Carr",
-      "__SPACER__",
       "Chris Manon",
       "__SEPARATOR__",
       "Bronny James"
@@ -478,8 +479,7 @@
       "Matisse Thybulle",
       "Ziaire Williams",
       "Jarred Vanderbilt",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "PF": [
       "Jake LaRavia",
