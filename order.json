@@ -254,34 +254,33 @@
       "Jamal Murray",
       "Kris Dunn",
       "Tyus Jones",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "SG": [
       "Christian Braun",
       "DeMar DeRozan",
-      "Ryan Nembhard"
+      "Ryan Nembhard",
+      "__SPACER__"
     ],
     "SF": [
       "Cameron Johnson",
       "Julian Strawther",
       "Alpha Diallo",
-      "Bryce Hopkins",
-      "__SEPARATOR__"
+      "Bryce Hopkins"
     ],
     "PF": [
       "Rui Hachimura",
       "Derrick Jones",
       "Spencer Jones",
       "Cam Whitmore",
-      "__SEPARATOR__"
+      "Trevon Brazile"
     ],
     "C": [
       "Nikola Jokic",
       "Marvin Bagley",
       "DaRon Holmes",
-      "__SEPARATOR__",
-      "Trevon Brazile"
+      "__SPACER__",
+      "__SEPARATOR__"
     ]
   },
   "DET": {
