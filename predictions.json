@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:35:53.110Z",
+  "generated_at": "2026-12-19T22:49:32.851Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -627,7 +627,8 @@
         "SF": [
           "Saddiq Bey",
           "AJ Johnson",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -715,7 +716,7 @@
         "SG": "Desmond Bane",
         "SF": "Tristan Da Silva",
         "PF": "Nikola Vucevic",
-        "C": "Goga Bitadze"
+        "C": "Wendell Carter Jr"
       },
       "bench": {
         "PG": [
@@ -738,8 +739,7 @@
           "Izaiyah Nelson"
         ],
         "C": [
-          "Colin Castleton",
-          "Wendell Carter Jr"
+          "Colin Castleton"
         ]
       }
     },
