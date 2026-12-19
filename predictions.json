@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:18:24.665Z",
+  "generated_at": "2026-12-19T21:18:28.068Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -822,16 +822,16 @@
       },
       "bench": {
         "PG": [
-          "Scoot Henderson",
+          "Jrue Holiday",
           "Damian Lillard"
         ],
         "SG": [
-          "Chris Youngblood",
-          "John Tonje",
-          "Jrue Holiday"
+          "Scoot Henderson",
+          "John Tonje"
         ],
         "SF": [
           "Sidy Cissoko",
+          "Chris Youngblood",
           "Shaedon Sharpe"
         ],
         "PF": [
