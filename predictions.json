@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:18:06.704Z",
+  "generated_at": "2026-12-19T21:18:13.744Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -509,7 +509,7 @@
     },
     "MIA": {
       "starters": {
-        "PG": "Tre Donaldson",
+        "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
         "SF": "Pelle Larsson",
         "PF": "Giannis Antetokounmpo",
@@ -517,8 +517,8 @@
       },
       "bench": {
         "PG": [
-          "Dru Smith",
-          "Davion Mitchell"
+          "Tre Donaldson",
+          "Dru Smith"
         ],
         "SG": [
           "Ryan Conwell",
@@ -527,15 +527,15 @@
         "SF": [
           "Tim Hardaway Jr",
           "Myron Gardner",
-          "Keshad Johnson",
           "Andrew Wiggins"
         ],
         "PF": [
           "Nikola Jovic",
-          "Nick Richards"
+          "Keshad Johnson"
         ],
         "C": [
           "Bobby Portis",
+          "Nick Richards",
           "Vladislav Goldin"
         ]
       }
