@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:49:42.372Z",
+  "generated_at": "2026-12-19T23:39:28.122Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -782,7 +782,7 @@
       "starters": {
         "PG": "Dejounte Murray",
         "SG": "Devin Booker",
-        "SF": "Dillon Brooks",
+        "SF": "Ryan Dunn",
         "PF": "Miles Bridges",
         "C": "Khaman Maluach"
       },
@@ -797,13 +797,12 @@
           "Luke Kennard"
         ],
         "SF": [
-          "Ryan Dunn",
-          "Koa Peat",
-          "Vsevolod Ishchenko"
+          "Rasheer Fleming",
+          "Dillon Brooks"
         ],
         "PF": [
-          "Rasheer Fleming",
-          "Drew Timme"
+          "Drew Timme",
+          "Koa Peat"
         ],
         "C": [
           "Oso Ighodaro",
