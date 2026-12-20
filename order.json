@@ -460,34 +460,38 @@
       "Collin Sexton",
       "Jaden Hardy",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Luka Doncic"
     ],
     "SG": [
       "Quentin Grimes",
       "Ziaire Williams",
-      "__SPACER__",
       "Chris Manon",
+      "__SPACER__",
       "__SEPARATOR__",
       "Bronny James"
     ],
     "SF": [
-      "Matisse Thybulle",
       "Jarred Vanderbilt",
-      "Cameron Carr"
+      "Cameron Carr",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Matisse Thybulle"
     ],
     "PF": [
       "Jake LaRavia",
-      "Adou Thiero",
       "Kevon Looney",
-      "__SPACER__"
+      "Arthur Kaluma",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Adou Thiero"
     ],
     "C": [
       "Walker Kessler",
       "Sandro Mamukelashvili",
       "Carson Cooper",
-      "Arthur Kaluma"
+      "__SPACER__"
     ]
   },
   "MEM": {
