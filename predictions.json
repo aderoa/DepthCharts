@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:26:23.862Z",
+  "generated_at": "2026-12-20T02:26:26.582Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -296,12 +296,12 @@
         ],
         "PF": [
           "Javonte Green",
-          "Isaac Jones",
-          "Paul Reed"
+          "Isaac Jones"
         ],
         "C": [
           "Tolu Smith",
-          "Ugonna Onyenso"
+          "Ugonna Onyenso",
+          "Paul Reed"
         ]
       }
     },
