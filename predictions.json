@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:31:48.649Z",
+  "generated_at": "2026-12-20T23:27:17.810Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -41,7 +41,7 @@
         "SG": "Paul George",
         "SF": "Jayson Tatum",
         "PF": "Jordan Walsh",
-        "C": "Neemias Queta"
+        "C": "Mitchell Robinson"
       },
       "bench": {
         "PG": [
@@ -59,12 +59,12 @@
         ],
         "PF": [
           "Hugo Gonzalez",
-          "Chris Cenac",
           "Amari Williams"
         ],
         "C": [
-          "Mitchell Robinson",
-          "Luka Garza"
+          "Luka Garza",
+          "Chris Cenac",
+          "Neemias Queta"
         ]
       }
     },
