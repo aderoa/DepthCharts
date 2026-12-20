@@ -987,13 +987,12 @@
     "PG": [
       "Keyonte George",
       "Cam Thomas",
-      "__SPACER__"
+      "Isaiah Collier"
     ],
     "SG": [
       "Ace Bailey",
       "Josh Okogie",
-      "Isaiah Collier",
-      "Brice Sensabaugh",
+      "__SPACER__",
       "Kobe Bufkin",
       "__SPACER__",
       "__SEPARATOR__",
@@ -1001,7 +1000,7 @@
     ],
     "SF": [
       "Lauri Markkanen",
-      "Sviatoslav Mykhailiuk",
+      "Brice Sensabaugh",
       "Harrison Ingram",
       "__SPACER__",
       "__SEPARATOR__",
@@ -1009,8 +1008,9 @@
     ],
     "PF": [
       "Jaren Jackson Jr",
+      "__SPACER__",
       "Kyle Filipowski",
-      "__SPACER__"
+      "Sviatoslav Mykhailiuk"
     ],
     "C": [
       "Jaxson Hayes",
