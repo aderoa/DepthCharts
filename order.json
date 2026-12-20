@@ -59,14 +59,16 @@
     "PF": [
       "Jordan Walsh",
       "Hugo Gonzalez",
-      "Chris Cenac",
-      "Amari Williams"
+      "Amari Williams",
+      "__SPACER__"
     ],
     "C": [
-      "Neemias Queta",
       "Mitchell Robinson",
       "Luka Garza",
-      "__SPACER__"
+      "Chris Cenac",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Neemias Queta"
     ]
   },
   "BKN": {
