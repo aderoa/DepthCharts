@@ -918,6 +918,7 @@
     "PG": [
       "Stephon Castle",
       "Ja'Kobi Gillespie",
+      "__SPACER__",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
@@ -925,14 +926,13 @@
       "Dylan Harper",
       "Jordan McLaughlin",
       "David Jones",
-      "__SPACER__"
+      "Keldon Johnson"
     ],
     "SF": [
       "Devin Vassell",
-      "Tobias Harris",
       "Harrison Barnes",
-      "__SEPARATOR__",
-      "Keldon Johnson"
+      "Tobias Harris",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Julian Champagnie",
