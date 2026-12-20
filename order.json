@@ -287,19 +287,18 @@
       "Cade Cunningham"
     ],
     "SG": [
-      "Duncan Robinson",
       "Isaiah Joe",
       "Kevin Huerter"
     ],
     "SF": [
-      "Ausar Thompson",
+      "Duncan Robinson",
       "Ron Holland",
       "Chaz Lanier",
       "__SEPARATOR__",
       "Taurean Prince"
     ],
     "PF": [
-      "John Collins",
+      "Ausar Thompson",
       "Javonte Green",
       "Isaac Jones"
     ],
@@ -308,7 +307,8 @@
       "Tolu Smith",
       "Ugonna Onyenso",
       "__SEPARATOR__",
-      "Jalen Duren"
+      "Jalen Duren",
+      "John Collins"
     ]
   },
   "GSW": {
