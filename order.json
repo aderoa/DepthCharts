@@ -291,7 +291,6 @@
       "Duncan Robinson",
       "Isaiah Joe",
       "Kevin Huerter",
-      "__SPACER__",
       "__SPACER__"
     ],
     "SF": [
@@ -306,14 +305,13 @@
       "John Collins",
       "Javonte Green",
       "Isaac Jones",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "C": [
-      "Jalen Duren",
       "Tolu Smith",
       "Ugonna Onyenso",
-      "Paul Reed"
+      "Paul Reed",
+      "Jalen Duren"
     ]
   },
   "GSW": {
