@@ -669,36 +669,37 @@
   "NYK": {
     "PG": [
       "Tyler Kolek",
-      "Jalen Brunson",
       "Jose Alvarado",
       "Jaden Akins",
       "__SEPARATOR__",
-      "Miles McBride"
+      "Jalen Brunson"
     ],
     "SG": [
       "OG Anunoby",
       "Dalton Knecht",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Jordan Clarkson"
+      "Miles McBride"
     ],
     "SF": [
       "Mikal Bridges",
       "Pacome Dadiet",
       "Tyler Nickel",
       "__SEPARATOR__",
-      "Landry Shamet"
+      "Jordan Clarkson"
     ],
     "PF": [
       "Josh Hart",
       "James Wiseman",
       "__SPACER__",
       "__SEPARATOR__",
-      "Mohamed Diawara"
+      "Landry Shamet"
     ],
     "C": [
       "Karl-Anthony Towns",
+      "Andre Drummond",
       "__SPACER__",
-      "Andre Drummond"
+      "Mohamed Diawara"
     ]
   },
   "OKC": {
