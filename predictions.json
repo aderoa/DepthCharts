@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:33:36.502Z",
+  "generated_at": "2026-12-20T23:40:30.152Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -986,12 +986,11 @@
       },
       "bench": {
         "PG": [
-          "Carlton Carrington",
           "Tre Mann",
           "Tre Johnson"
         ],
         "SG": [
-          "Bilal Coulibaly",
+          "Carlton Carrington",
           "John Ukomadu",
           "Jamir Watkins"
         ],
@@ -1000,10 +999,11 @@
           "Justin Champagnie"
         ],
         "PF": [
-          "Will Riley",
+          "Bilal Coulibaly",
           "Anthony Gill"
         ],
         "C": [
+          "Will Riley",
           "Deandre Ayton",
           "Felix Okpara",
           "Tristan Vukcevic"
