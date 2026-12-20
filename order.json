@@ -288,13 +288,13 @@
     "SG": [
       "Isaiah Joe",
       "Kevin Huerter",
-      "Elijah Harkless"
+      "Elijah Harkless",
+      "__SPACER__"
     ],
     "SF": [
       "Duncan Robinson",
       "Ron Holland",
       "Chaz Lanier",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Taurean Prince"
@@ -308,10 +308,10 @@
       "Paul Reed"
     ],
     "C": [
+      "Jalen Duren",
       "John Collins",
       "Tolu Smith",
-      "Ugonna Onyenso",
-      "Jalen Duren"
+      "Ugonna Onyenso"
     ]
   },
   "GSW": {
