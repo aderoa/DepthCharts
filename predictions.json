@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:32:49.596Z",
+  "generated_at": "2026-12-20T23:33:05.250Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -915,7 +915,7 @@
         "SG": "Immanuel Quickley",
         "SF": "RJ Barrett",
         "PF": "Allen Graves",
-        "C": "Jakob Poeltl"
+        "C": "Collin Murray-Boyles"
       },
       "bench": {
         "PG": [
@@ -928,17 +928,17 @@
           "Scottie Barnes"
         ],
         "SF": [
+          "Jamison Battle",
           "Malachi Smith",
           "Kawhi Leonard"
         ],
         "PF": [
           "Kyle Anderson",
-          "Jamison Battle"
+          "Trayce Jackson-Davis"
         ],
         "C": [
-          "Collin Murray-Boyles",
           "Nate Bittle",
-          "Trayce Jackson-Davis"
+          "Jakob Poeltl"
         ]
       }
     },
