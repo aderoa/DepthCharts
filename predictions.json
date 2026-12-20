@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:27:47.456Z",
+  "generated_at": "2026-12-20T23:27:53.673Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -282,11 +282,11 @@
       "bench": {
         "PG": [
           "Ebuka Okorie",
-          "Elijah Harkless",
           "Cade Cunningham"
         ],
         "SG": [
-          "Kevin Huerter"
+          "Kevin Huerter",
+          "Elijah Harkless"
         ],
         "SF": [
           "Ron Holland",
