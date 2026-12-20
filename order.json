@@ -1018,12 +1018,13 @@
     "PG": [
       "Trae Young",
       "Carlton Carrington",
-      "Tre Mann"
+      "Tre Mann",
+      "Tre Johnson"
     ],
     "SG": [
       "Kyshawn George",
-      "Tre Johnson",
       "John Ukomadu",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
@@ -1032,15 +1033,12 @@
       "Khris Middleton",
       "Anthony Gill",
       "__SEPARATOR__",
-      "Justin Champagnie",
-      "Otega Oweh"
+      "Justin Champagnie"
     ],
     "PF": [
+      "Anthony Davis",
       "Will Riley",
-      "Bilal Coulibaly",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Anthony Davis"
+      "Bilal Coulibaly"
     ],
     "C": [
       "Alex Sarr",
