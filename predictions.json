@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:27:34.771Z",
+  "generated_at": "2026-12-20T23:27:41.556Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -277,7 +277,7 @@
         "SG": "Duncan Robinson",
         "SF": "Ausar Thompson",
         "PF": "John Collins",
-        "C": "Tolu Smith"
+        "C": "Paul Reed"
       },
       "bench": {
         "PG": [
@@ -299,8 +299,8 @@
           "Isaac Jones"
         ],
         "C": [
+          "Tolu Smith",
           "Ugonna Onyenso",
-          "Paul Reed",
           "Jalen Duren"
         ]
       }
