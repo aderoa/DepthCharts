@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:39:35.736Z",
+  "generated_at": "2026-12-20T00:08:16.656Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -894,12 +894,12 @@
         ],
         "SG": [
           "Jordan McLaughlin",
-          "David Jones"
+          "David Jones",
+          "Keldon Johnson"
         ],
         "SF": [
-          "Tobias Harris",
           "Harrison Barnes",
-          "Keldon Johnson"
+          "Tobias Harris"
         ],
         "PF": [
           "Carter Bryant",
