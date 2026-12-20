@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:39:33.653Z",
+  "generated_at": "2026-12-20T00:49:15.439Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -442,7 +442,7 @@
       "starters": {
         "PG": "Austin Reaves",
         "SG": "Quentin Grimes",
-        "SF": "Matisse Thybulle",
+        "SF": "Jarred Vanderbilt",
         "PF": "Jake LaRavia",
         "C": "Walker Kessler"
       },
@@ -458,17 +458,17 @@
           "Bronny James"
         ],
         "SF": [
-          "Jarred Vanderbilt",
-          "Cameron Carr"
+          "Cameron Carr",
+          "Matisse Thybulle"
         ],
         "PF": [
-          "Adou Thiero",
-          "Kevon Looney"
+          "Kevon Looney",
+          "Arthur Kaluma",
+          "Adou Thiero"
         ],
         "C": [
           "Sandro Mamukelashvili",
-          "Carson Cooper",
-          "Arthur Kaluma"
+          "Carson Cooper"
         ]
       }
     },
