@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:30:45.340Z",
+  "generated_at": "2026-12-20T23:31:18.446Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -714,7 +714,7 @@
         "SG": "Desmond Bane",
         "SF": "Tristan Da Silva",
         "PF": "Wendell Carter Jr",
-        "C": "Goga Bitadze"
+        "C": "Nikola Vucevic"
       },
       "bench": {
         "PG": [
@@ -736,8 +736,8 @@
           "Paolo Banchero"
         ],
         "C": [
-          "Nikola Vucevic",
           "Colin Castleton",
+          "Goga Bitadze",
           "Izaiyah Nelson"
         ]
       }
