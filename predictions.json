@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:32:44.456Z",
+  "generated_at": "2026-12-21T22:32:52.488Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -523,8 +523,7 @@
         ],
         "SG": [
           "Ryan Conwell",
-          "Tim Hardaway Jr",
-          "Simone Fontecchio"
+          "Tim Hardaway Jr"
         ],
         "SF": [
           "Andrew Wiggins",
@@ -532,6 +531,7 @@
         ],
         "PF": [
           "Nikola Jovic",
+          "Simone Fontecchio",
           "Keshad Johnson"
         ],
         "C": [
