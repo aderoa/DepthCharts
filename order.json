@@ -815,7 +815,8 @@
     "PG": [
       "Tyrese Maxey",
       "Anfernee Simons",
-      "Labaron Philon"
+      "Labaron Philon",
+      "__SEPARATOR__"
     ],
     "SG": [
       "VJ Edgecombe",
@@ -827,6 +828,7 @@
       "Jaylen Brown",
       "Dean Wade",
       "__SPACER__",
+      "__SEPARATOR__",
       "Rayan Rupert"
     ],
     "PF": [
@@ -837,8 +839,8 @@
       "Ariel Hukporti"
     ],
     "C": [
-      "Dominick Barlow",
       "Adem Bona",
+      "Dominick Barlow",
       "Tacko Fall",
       "__SEPARATOR__",
       "Joel Embiid"
