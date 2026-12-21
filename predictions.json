@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:18:10.947Z",
+  "generated_at": "2026-12-21T18:18:21.941Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -78,25 +78,25 @@
       },
       "bench": {
         "PG": [
+          "Jordan Poole",
           "Ben Saraf",
           "Mikel Brown"
         ],
         "SG": [
-          "Jordan Poole",
+          "Chaney Johnson",
           "Drake Powell",
           "Nolan Traore"
         ],
         "SF": [
-          "Chaney Johnson",
+          "Moritz Wagner",
           "Josh Minott",
           "Trey Murphy"
         ],
         "PF": [
-          "Moritz Wagner",
+          "Tyler Bilodeau",
           "Joshua Jefferson"
         ],
         "C": [
-          "Tyler Bilodeau",
           "Grant Nelson",
           "Day'Ron Sharpe"
         ]
