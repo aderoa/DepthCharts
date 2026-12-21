@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:44:54.301Z",
+  "generated_at": "2026-12-21T00:09:08.542Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -277,16 +277,16 @@
         "SG": "Isaiah Joe",
         "SF": "Duncan Robinson",
         "PF": "Ausar Thompson",
-        "C": "Paul Reed"
+        "C": "John Collins"
       },
       "bench": {
         "PG": [
           "Ebuka Okorie",
+          "Elijah Harkless",
           "Cade Cunningham"
         ],
         "SG": [
-          "Kevin Huerter",
-          "Elijah Harkless"
+          "Kevin Huerter"
         ],
         "SF": [
           "Ron Holland",
@@ -298,10 +298,10 @@
           "Isaac Jones"
         ],
         "C": [
+          "Paul Reed",
           "Tolu Smith",
           "Ugonna Onyenso",
-          "Jalen Duren",
-          "John Collins"
+          "Jalen Duren"
         ]
       }
     },
@@ -627,7 +627,8 @@
         "SF": [
           "Herb Jones",
           "Julian Reese",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Saddiq Bey",
@@ -662,7 +663,8 @@
         "SF": [
           "Pacome Dadiet",
           "Tyler Nickel",
-          "Jordan Clarkson"
+          "Jordan Clarkson",
+          "Lajae Jones"
         ],
         "PF": [
           "James Wiseman",
