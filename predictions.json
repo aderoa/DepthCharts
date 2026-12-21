@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:34:23.209Z",
+  "generated_at": "2026-12-21T21:34:46.317Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -383,22 +383,22 @@
       "bench": {
         "PG": [
           "TJ McConnell",
-          "Braden Smith",
-          "Tyrese Haliburton"
+          "Braden Smith"
         ],
         "SG": [
           "Kelly Oubre",
           "Blake Wesley",
-          "Quenton Jackson"
+          "Tyrese Haliburton"
         ],
         "SF": [
           "Johnny Furphy",
           "Kobe Brown",
-          "Ben Sheppard"
+          "Quenton Jackson"
         ],
         "PF": [
           "Obi Toppin",
-          "Jarace Walker"
+          "Jarace Walker",
+          "Ben Sheppard"
         ],
         "C": [
           "Jay Huff",
