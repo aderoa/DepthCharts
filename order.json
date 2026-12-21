@@ -929,25 +929,29 @@
       "Dylan Harper",
       "Jordan McLaughlin",
       "David Jones",
+      "__SEPARATOR__",
       "Keldon Johnson"
     ],
     "SF": [
-      "Devin Vassell",
+      "Julian Champagnie",
       "Harrison Barnes",
       "Tobias Harris",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Devin Vassell"
     ],
     "PF": [
-      "Julian Champagnie",
       "Carter Bryant",
       "Maliq Brown",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ],
     "C": [
-      "Victor Wembanyama",
       "Luke Kornet",
-      "Tarris Reed"
+      "Tarris Reed",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Victor Wembanyama"
     ]
   },
   "TOR": {
