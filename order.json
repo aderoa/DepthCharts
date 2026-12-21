@@ -388,6 +388,7 @@
       "TJ McConnell",
       "Blake Wesley",
       "Braden Smith",
+      "__SPACER__",
       "__SEPARATOR__",
       "Tyrese Haliburton"
     ],
@@ -395,12 +396,15 @@
       "Andrew Nembhard",
       "Kelly Oubre",
       "Kobe Brown",
+      "__SPACER__",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "SF": [
       "Aaron Nesmith",
       "Obi Toppin",
+      "Johnny Furphy",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Ben Sheppard"
@@ -408,14 +412,13 @@
     "PF": [
       "Pascal Siakam",
       "Jalen Slawson",
-      "Jarace Walker",
-      "__SEPARATOR__",
-      "Johnny Furphy"
+      "Jarace Walker"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
-      "Larry Nance Jr"
+      "Larry Nance Jr",
+      "__SPACER__"
     ]
   },
   "LAC": {
