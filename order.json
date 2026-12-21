@@ -463,16 +463,17 @@
       "Luka Doncic",
       "Collin Sexton",
       "Jaden Hardy",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
       "Austin Reaves",
       "Quentin Grimes",
       "Bronny James",
-      "__SPACER__",
-      "Matisse Thybulle"
+      "__SEPARATOR__"
     ],
     "SF": [
+      "Matisse Thybulle",
       "Ziaire Williams",
       "Cameron Carr",
       "Chris Manon",
@@ -491,7 +492,8 @@
       "Walker Kessler",
       "Sandro Mamukelashvili",
       "Carson Cooper",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ]
   },
   "MEM": {
