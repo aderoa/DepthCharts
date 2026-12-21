@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:18:21.941Z",
+  "generated_at": "2026-12-21T18:18:30.974Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -71,8 +71,8 @@
     "BKN": {
       "starters": {
         "PG": "Egor Demin",
-        "SG": "Danny Wolf",
-        "SF": "Keon Ellis",
+        "SG": "Keon Ellis",
+        "SF": "Danny Wolf",
         "PF": "Julius Randle",
         "C": "Noah Clowney"
       },
