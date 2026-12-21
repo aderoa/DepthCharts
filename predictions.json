@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:51:20.047Z",
+  "generated_at": "2026-12-21T21:34:23.209Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -443,7 +443,7 @@
       "starters": {
         "PG": "Luka Doncic",
         "SG": "Austin Reaves",
-        "SF": "Ziaire Williams",
+        "SF": "Matisse Thybulle",
         "PF": "Jake LaRavia",
         "C": "Walker Kessler"
       },
@@ -454,10 +454,10 @@
         ],
         "SG": [
           "Quentin Grimes",
-          "Bronny James",
-          "Matisse Thybulle"
+          "Bronny James"
         ],
         "SF": [
+          "Ziaire Williams",
           "Cameron Carr",
           "Chris Manon",
           "Adou Thiero"
