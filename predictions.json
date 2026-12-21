@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:48:01.955Z",
+  "generated_at": "2026-12-21T01:20:47.734Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -440,25 +440,25 @@
     },
     "LAL": {
       "starters": {
-        "PG": "Austin Reaves",
-        "SG": "Quentin Grimes",
+        "PG": "Quentin Grimes",
+        "SG": "Ziaire Williams",
         "SF": "Jarred Vanderbilt",
         "PF": "Jake LaRavia",
         "C": "Walker Kessler"
       },
       "bench": {
         "PG": [
+          "Austin Reaves",
           "Collin Sexton",
           "Jaden Hardy",
           "Luka Doncic"
         ],
         "SG": [
-          "Ziaire Williams",
-          "Chris Manon",
           "Bronny James"
         ],
         "SF": [
           "Cameron Carr",
+          "Chris Manon",
           "Matisse Thybulle"
         ],
         "PF": [
