@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:25:35.209Z",
+  "generated_at": "2026-12-21T02:03:05.521Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -374,7 +374,7 @@
     },
     "IND": {
       "starters": {
-        "PG": "Braden Smith",
+        "PG": "TJ McConnell",
         "SG": "Andrew Nembhard",
         "SF": "Aaron Nesmith",
         "PF": "Pascal Siakam",
@@ -382,7 +382,8 @@
       },
       "bench": {
         "PG": [
-          "TJ McConnell",
+          "Blake Wesley",
+          "Braden Smith",
           "Tyrese Haliburton"
         ],
         "SG": [
