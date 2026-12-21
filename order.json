@@ -419,14 +419,18 @@
   },
   "LAC": {
     "PG": [
-      "Darius Garland",
       "Keaton Wagler",
-      "__SPACER__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Darius Garland"
     ],
     "SG": [
       "Kobe Sanders",
       "Max Strus",
       "Jalen Pickett",
+      "__SPACER__",
       "__SEPARATOR__",
       "Bradley Beal"
     ],
@@ -434,22 +438,24 @@
       "Brandon Ingram",
       "Gradey Dick",
       "Cam Christie",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
     "PF": [
+      "Aaron Gordon",
       "Baba Miller",
       "Zeke Nnaji",
       "Nick Martinelli",
-      "__SEPARATOR__",
-      "Aaron Gordon"
+      "__SEPARATOR__"
     ],
     "C": [
       "Brook Lopez",
-      "Isaiah Jackson",
+      "Yanic Konan Niederhauser",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
-      "Yanic Konan Niederhauser"
+      "Isaiah Jackson"
     ]
   },
   "LAL": {
