@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:39:28.273Z",
+  "generated_at": "2026-12-21T23:39:36.896Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -751,7 +751,7 @@
         "SG": "VJ Edgecombe",
         "SF": "Jaylen Brown",
         "PF": "LeBron James",
-        "C": "Dominick Barlow"
+        "C": "Adem Bona"
       },
       "bench": {
         "PG": [
@@ -772,7 +772,7 @@
           "Ariel Hukporti"
         ],
         "C": [
-          "Adem Bona",
+          "Dominick Barlow",
           "Tacko Fall",
           "Joel Embiid"
         ]
