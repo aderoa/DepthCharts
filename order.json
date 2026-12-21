@@ -388,33 +388,36 @@
     "PG": [
       "Andrew Nembhard",
       "TJ McConnell",
-      "Braden Smith",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Tyrese Haliburton"
+      "Braden Smith"
     ],
     "SG": [
       "Aaron Nesmith",
       "Kelly Oubre",
       "Blake Wesley",
       "__SEPARATOR__",
-      "Quenton Jackson"
+      "Tyrese Haliburton"
     ],
     "SF": [
       "Pascal Siakam",
       "Johnny Furphy",
       "Kobe Brown",
       "__SEPARATOR__",
-      "Ben Sheppard"
+      "Quenton Jackson"
     ],
     "PF": [
       "Jalen Slawson",
       "Obi Toppin",
-      "Jarace Walker"
+      "Jarace Walker",
+      "__SEPARATOR__",
+      "Ben Sheppard"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
-      "Larry Nance Jr"
+      "Larry Nance Jr",
+      "__SEPARATOR__"
     ]
   },
   "LAC": {
