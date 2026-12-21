@@ -73,36 +73,42 @@
   },
   "BKN": {
     "PG": [
-      "Mikel Brown",
       "Egor Demin",
-      "Ben Saraf"
+      "Ben Saraf",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Mikel Brown"
     ],
     "SG": [
       "Danny Wolf",
       "Jordan Poole",
-      "Josh Minott",
       "Drake Powell",
       "__SEPARATOR__",
       "Nolan Traore"
     ],
     "SF": [
-      "Trey Murphy",
       "Keon Ellis",
       "Chaney Johnson",
-      "__SPACER__"
+      "Josh Minott",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Trey Murphy"
     ],
     "PF": [
       "Julius Randle",
       "Moritz Wagner",
-      "Grant Nelson",
-      "Joshua Jefferson",
-      "__SPACER__"
+      "__SPACER__",
+      "Joshua Jefferson"
     ],
     "C": [
-      "Day'Ron Sharpe",
       "Noah Clowney",
       "Tyler Bilodeau",
-      "__SPACER__"
+      "Grant Nelson",
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Day'Ron Sharpe"
     ]
   },
   "CHA": {
