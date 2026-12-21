@@ -282,33 +282,38 @@
     "PG": [
       "Daniss Jenkins",
       "Ebuka Okorie",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cade Cunningham"
     ],
     "SG": [
       "Isaiah Joe",
       "Kevin Huerter",
-      "Elijah Harkless"
+      "Elijah Harkless",
+      "__SPACER__"
     ],
     "SF": [
       "Duncan Robinson",
       "Ron Holland",
       "Chaz Lanier",
+      "__SPACER__",
       "__SEPARATOR__",
       "Taurean Prince"
     ],
     "PF": [
       "Ausar Thompson",
       "Javonte Green",
-      "Isaac Jones"
+      "Isaac Jones",
+      "__SPACER__"
     ],
     "C": [
+      "John Collins",
       "Paul Reed",
       "Tolu Smith",
       "Ugonna Onyenso",
       "__SEPARATOR__",
-      "Jalen Duren",
-      "John Collins"
+      "Jalen Duren"
     ]
   },
   "GSW": {
@@ -651,7 +656,8 @@
       "Julian Reese",
       "__SPACER__",
       "__SEPARATOR__",
-      "Bennedict Mathurin"
+      "Bennedict Mathurin",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
@@ -690,7 +696,8 @@
       "Pacome Dadiet",
       "Tyler Nickel",
       "__SEPARATOR__",
-      "Jordan Clarkson"
+      "Jordan Clarkson",
+      "Lajae Jones"
     ],
     "PF": [
       "Josh Hart",
