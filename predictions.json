@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:21:25.347Z",
+  "generated_at": "2026-12-22T20:21:30.837Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -883,22 +883,22 @@
       "starters": {
         "PG": "Stephon Castle",
         "SG": "Dylan Harper",
-        "SF": "Harrison Barnes",
+        "SF": "Devin Vassell",
         "PF": "Julian Champagnie",
         "C": "Victor Wembanyama"
       },
       "bench": {
         "PG": [
           "Ja'Kobi Gillespie",
+          "Jordan McLaughlin",
           "De'Aaron Fox"
         ],
         "SG": [
-          "Jordan McLaughlin",
           "David Jones",
           "Keldon Johnson"
         ],
         "SF": [
-          "Devin Vassell"
+          "Harrison Barnes"
         ],
         "PF": [
           "Carter Bryant",
