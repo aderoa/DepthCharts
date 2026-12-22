@@ -968,9 +968,8 @@
     "SF": [
       "Julian Champagnie",
       "Harrison Barnes",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Devin Vassell"
+      "Devin Vassell",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Carter Bryant",
@@ -980,11 +979,10 @@
       "Jayden Quaintance"
     ],
     "C": [
+      "Victor Wembanyama",
       "Luke Kornet",
       "Tarris Reed",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Victor Wembanyama"
+      "__SEPARATOR__"
     ]
   },
   "TOR": {
