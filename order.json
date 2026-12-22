@@ -42,33 +42,36 @@
       "Derrick White",
       "Payton Pritchard",
       "Mike Conley",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
       "Paul George",
       "Sam Hauser",
       "Devin Carter",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SF": [
       "Jayson Tatum",
       "Baylor Scheierman",
       "Ron Harper Jr",
-      "Dillon Mitchell"
+      "Dillon Mitchell",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Jordan Walsh",
       "Hugo Gonzalez",
       "Amari Williams",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
+      "Neemias Queta",
       "Luka Garza",
       "Mitchell Robinson",
       "Chris Cenac",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Neemias Queta"
+      "__SEPARATOR__"
     ]
   },
   "BKN": {
