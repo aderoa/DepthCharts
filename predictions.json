@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:25:49.474Z",
+  "generated_at": "2026-12-22T04:25:54.732Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -420,13 +420,12 @@
           "Darius Garland"
         ],
         "SG": [
-          "Bradley Beal",
           "Max Strus",
-          "Cam Christie"
+          "Cam Christie",
+          "Bradley Beal"
         ],
         "SF": [
           "Gradey Dick",
-          "Zeke Nnaji",
           "Jordan Miller"
         ],
         "PF": [
@@ -435,6 +434,7 @@
         ],
         "C": [
           "Yanic Konan Niederhauser",
+          "Zeke Nnaji",
           "Isaiah Jackson"
         ]
       }
