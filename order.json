@@ -96,11 +96,12 @@
     "PF": [
       "Julius Randle",
       "Tyler Bilodeau",
-      "Joshua Jefferson"
+      "Joshua Jefferson",
+      "__SEPARATOR__"
     ],
     "C": [
-      "Noah Clowney",
       "Grant Nelson",
+      "Noah Clowney",
       "__SPACER__",
       "__SEPARATOR__",
       "Day'Ron Sharpe"
@@ -541,9 +542,9 @@
     ],
     "PF": [
       "Kris Murray",
+      "Cameron Boozer",
       "__SPACER__",
       "Jerami Grant",
-      "Cameron Boozer",
       "__SEPARATOR__",
       "GG Jackson"
     ],
