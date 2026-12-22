@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:15:10.535Z",
+  "generated_at": "2026-12-22T04:25:42.323Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -416,12 +416,12 @@
       },
       "bench": {
         "PG": [
+          "Jalen Pickett",
           "Max Strus",
           "Darius Garland"
         ],
         "SG": [
           "Gradey Dick",
-          "Jalen Pickett",
           "Bradley Beal"
         ],
         "SF": [
