@@ -403,15 +403,14 @@
   "IND": {
     "PG": [
       "Andrew Nembhard",
-      "TJ McConnell",
-      "__SPACER__",
+      "Blake Wesley",
       "__SEPARATOR__",
       "Braden Smith"
     ],
     "SG": [
       "Aaron Nesmith",
       "Kelly Oubre",
-      "Blake Wesley",
+      "__SPACER__",
       "__SEPARATOR__",
       "Tyrese Haliburton"
     ],
@@ -419,21 +418,22 @@
       "Pascal Siakam",
       "Johnny Furphy",
       "Kobe Brown",
-      "__SEPARATOR__",
-      "Quenton Jackson"
+      "TJ McConnell",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Jalen Slawson",
       "Obi Toppin",
       "Jarace Walker",
       "__SEPARATOR__",
-      "Ben Sheppard"
+      "Quenton Jackson"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
       "Larry Nance Jr",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Ben Sheppard"
     ]
   },
   "LAC": {
