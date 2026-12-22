@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:35:02.463Z",
+  "generated_at": "2026-12-22T00:43:42.869Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -546,7 +546,7 @@
         "PG": "Brayden Burries",
         "SG": "Ryan Rollins",
         "SF": "AJ Green",
-        "PF": "Nate Ament",
+        "PF": "Pete Nance",
         "C": "Kel'el Ware"
       },
       "bench": {
@@ -569,7 +569,7 @@
           "Kyle Kuzma"
         ],
         "C": [
-          "Pete Nance",
+          "Nate Ament",
           "Bogoljub Markovic",
           "Myles Turner"
         ]
