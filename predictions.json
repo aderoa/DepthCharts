@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:39:36.896Z",
+  "generated_at": "2026-12-22T00:20:32.582Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -213,13 +213,13 @@
       },
       "bench": {
         "PG": [
-          "Walter Clayton",
-          "Marcus Sasser",
           "Sergio De Larrea",
+          "Walter Clayton",
           "Kyrie Irving"
         ],
         "SG": [
           "Max Christie",
+          "Marcus Sasser",
           "Jett Howard"
         ],
         "SF": [
