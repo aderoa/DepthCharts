@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:21:34.766Z",
+  "generated_at": "2026-12-22T00:24:37.677Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -488,17 +488,17 @@
         ],
         "SG": [
           "Scotty Pippen Jr",
+          "Jahmai Mashack",
           "Richie Saunders"
         ],
         "SF": [
-          "Jahmai Mashack",
+          "Taylor Hendricks",
           "Olivier-Maxence Prosper",
           "Karim Lopez"
         ],
         "PF": [
-          "Taylor Hendricks",
-          "Jerami Grant",
           "Cameron Boozer",
+          "Jerami Grant",
           "GG Jackson"
         ],
         "C": [
@@ -628,7 +628,8 @@
         "SF": [
           "Saddiq Bey",
           "AJ Johnson",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
