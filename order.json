@@ -446,15 +446,14 @@
     ],
     "SG": [
       "Kobe Sanders",
-      "__SEPARATOR__",
-      "Bradley Beal",
       "Max Strus",
-      "Cam Christie"
+      "Cam Christie",
+      "__SEPARATOR__",
+      "Bradley Beal"
     ],
     "SF": [
       "Brandon Ingram",
       "Gradey Dick",
-      "Zeke Nnaji",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
@@ -467,6 +466,7 @@
     "C": [
       "Brook Lopez",
       "Yanic Konan Niederhauser",
+      "Zeke Nnaji",
       "__SPACER__",
       "__SEPARATOR__",
       "Isaiah Jackson"
