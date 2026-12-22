@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:21:35.466Z",
+  "generated_at": "2026-12-22T20:46:27.249Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -344,7 +344,7 @@
         "PG": "Fred VanVleet",
         "SG": "Amen Thompson",
         "SF": "Kevin Durant",
-        "PF": "Jabari Smith",
+        "PF": "Tari Eason",
         "C": "Alperen Sengun"
       },
       "bench": {
@@ -361,13 +361,13 @@
           "Isaiah Crawford"
         ],
         "PF": [
-          "Tari Eason",
           "Julian Phillips",
-          "Quadir Copeland"
+          "Quadir Copeland",
+          "Jabari Smith"
         ],
         "C": [
-          "Clint Capela",
           "Steven Adams",
+          "Clint Capela",
           "Oscar Tshiebwe"
         ]
       }
