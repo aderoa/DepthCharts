@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:45:33.650Z",
+  "generated_at": "2026-12-23T00:15:39.473Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -70,27 +70,27 @@
     },
     "BKN": {
       "starters": {
-        "PG": "Egor Demin",
-        "SG": "Keon Ellis",
-        "SF": "Danny Wolf",
+        "PG": "Mikel Brown",
+        "SG": "Danny Wolf",
+        "SF": "Trey Murphy",
         "PF": "Julius Randle",
         "C": "Grant Nelson"
       },
       "bench": {
         "PG": [
+          "Egor Demin",
           "Jordan Poole",
-          "Ben Saraf",
-          "Mikel Brown"
+          "Ben Saraf"
         ],
         "SG": [
+          "Keon Ellis",
           "Joshua Jefferson",
           "Drake Powell",
           "Nolan Traore"
         ],
         "SF": [
           "Moritz Wagner",
-          "Chaney Johnson",
-          "Trey Murphy"
+          "Chaney Johnson"
         ],
         "PF": [
           "Tyler Bilodeau",
