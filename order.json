@@ -832,20 +832,19 @@
   "PHI": {
     "PG": [
       "Tyrese Maxey",
-      "Anfernee Simons",
+      "__SPACER__",
       "Labaron Philon",
       "__SEPARATOR__"
     ],
     "SG": [
       "VJ Edgecombe",
-      "Kentavious Caldwell-Pope",
+      "Anfernee Simons",
       "Caleb Love",
       "__SEPARATOR__"
     ],
     "SF": [
       "Jaylen Brown",
-      "Dean Wade",
-      "__SPACER__",
+      "Kentavious Caldwell-Pope",
       "__SEPARATOR__",
       "Rayan Rupert"
     ],
@@ -859,6 +858,7 @@
       "Ariel Hukporti"
     ],
     "C": [
+      "Dean Wade",
       "Adem Bona",
       "Tacko Fall",
       "__SEPARATOR__",
