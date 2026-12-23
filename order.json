@@ -694,7 +694,8 @@
       "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
-      "Bennedict Mathurin"
+      "Bennedict Mathurin",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Derik Queen",
@@ -714,15 +715,16 @@
   },
   "NYK": {
     "PG": [
+      "Jalen Brunson",
       "Tyler Kolek",
       "Jose Alvarado",
       "Jaden Akins",
-      "__SEPARATOR__",
-      "Jalen Brunson"
+      "__SEPARATOR__"
     ],
     "SG": [
       "OG Anunoby",
       "Dalton Knecht",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Miles McBride"
@@ -731,15 +733,14 @@
       "Mikal Bridges",
       "Pacome Dadiet",
       "Tyler Nickel",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Jordan Clarkson",
-      "Lajae Jones",
-      "Otega Oweh",
-      "Vsevolod Ishchenko"
+      "Jordan Clarkson"
     ],
     "PF": [
       "Josh Hart",
       "James Wiseman",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Landry Shamet"
@@ -748,6 +749,8 @@
       "Karl-Anthony Towns",
       "Andre Drummond",
       "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Mohamed Diawara"
     ]
   },
@@ -848,7 +851,8 @@
       "Rayan Rupert",
       "__SEPARATOR__",
       "__SPACER__",
-      "LeBron James"
+      "LeBron James",
+      "Lajae Jones"
     ],
     "PF": [
       "Dominick Barlow",
