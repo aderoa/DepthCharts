@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:53:28.868Z",
+  "generated_at": "2026-12-23T22:39:49.384Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -628,7 +628,8 @@
         "SF": [
           "Saddiq Bey",
           "AJ Johnson",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -644,7 +645,7 @@
     },
     "NYK": {
       "starters": {
-        "PG": "Tyler Kolek",
+        "PG": "Jalen Brunson",
         "SG": "OG Anunoby",
         "SF": "Mikal Bridges",
         "PF": "Josh Hart",
@@ -652,9 +653,9 @@
       },
       "bench": {
         "PG": [
+          "Tyler Kolek",
           "Jose Alvarado",
-          "Jaden Akins",
-          "Jalen Brunson"
+          "Jaden Akins"
         ],
         "SG": [
           "Dalton Knecht",
@@ -663,16 +664,13 @@
         "SF": [
           "Pacome Dadiet",
           "Tyler Nickel",
-          "Jordan Clarkson",
-          "Lajae Jones",
-          "Otega Oweh",
-          "Vsevolod Ishchenko"
+          "Jordan Clarkson"
         ],
         "PF": [
-          "James Wiseman",
           "Landry Shamet"
         ],
         "C": [
+          "James Wiseman",
           "Andre Drummond",
           "Mohamed Diawara"
         ]
@@ -765,7 +763,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Lajae Jones"
         ],
         "PF": [
           "Jabari Walker",
