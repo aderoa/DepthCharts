@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:04:55.031Z",
+  "generated_at": "2026-12-23T18:04:59.584Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -724,11 +724,11 @@
         "PG": [
           "Anthony Black",
           "Alex Morales",
-          "Jase Richardson",
-          "Noah Penda"
+          "Jase Richardson"
         ],
         "SG": [
-          "Jevon Carter"
+          "Jevon Carter",
+          "Noah Penda"
         ],
         "SF": [
           "Kevin Porter",
