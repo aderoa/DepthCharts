@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:16:28.437Z",
+  "generated_at": "2026-12-23T00:16:49.715Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -126,12 +126,12 @@
         ],
         "PF": [
           "Grant Williams",
-          "Royce O'Neale",
-          "PJ Hall"
+          "Royce O'Neale"
         ],
         "C": [
           "Ryan Kalkbrenner",
-          "Hannes Steinbach"
+          "Hannes Steinbach",
+          "PJ Hall"
         ]
       }
     },
