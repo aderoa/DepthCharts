@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:03:59.589Z",
+  "generated_at": "2026-12-23T18:04:07.892Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -180,15 +180,15 @@
       },
       "bench": {
         "PG": [
-          "Craig Porter",
-          "Tyrese Proctor"
+          "Craig Porter"
         ],
         "SG": [
-          "Meleek Thomas",
+          "Tyrese Proctor",
           "Zack Austin",
           "Jaylon Tyson"
         ],
         "SF": [
+          "Meleek Thomas",
           "Mario Hezonja",
           "Peyton Watson"
         ],
