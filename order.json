@@ -615,22 +615,21 @@
       "Ryan Rollins",
       "Gary Trent Jr",
       "Cormac Ryan",
-      "__SPACER__",
       "__SEPARATOR__",
       "Caris LeVert"
     ],
     "SF": [
       "AJ Green",
       "Ousmane Dieng",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jaime Jaquez"
     ],
     "PF": [
+      "Kyle Kuzma",
       "Pete Nance",
       "Nate Ament",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Kyle Kuzma"
+      "__SEPARATOR__"
     ],
     "C": [
       "Kel'el Ware",
