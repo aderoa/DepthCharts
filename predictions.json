@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:15:50.015Z",
+  "generated_at": "2026-12-23T00:15:54.665Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -78,8 +78,8 @@
       },
       "bench": {
         "PG": [
-          "Egor Demin",
           "Jordan Poole",
+          "Egor Demin",
           "Ben Saraf"
         ],
         "SG": [
