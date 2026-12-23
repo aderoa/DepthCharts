@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:19:12.509Z",
+  "generated_at": "2026-12-23T01:32:57.882Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -381,6 +381,7 @@
       },
       "bench": {
         "PG": [
+          "TJ McConnell",
           "Blake Wesley",
           "Braden Smith"
         ],
@@ -390,8 +391,7 @@
         ],
         "SF": [
           "Johnny Furphy",
-          "Kobe Brown",
-          "TJ McConnell"
+          "Kobe Brown"
         ],
         "PF": [
           "Obi Toppin",
@@ -664,7 +664,9 @@
           "Pacome Dadiet",
           "Tyler Nickel",
           "Jordan Clarkson",
-          "Lajae Jones"
+          "Lajae Jones",
+          "Otega Oweh",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "James Wiseman",
@@ -763,7 +765,8 @@
         ],
         "SF": [
           "Kentavious Caldwell-Pope",
-          "LeBron James"
+          "LeBron James",
+          "Lajae Jones"
         ],
         "PF": [
           "Jabari Walker",
