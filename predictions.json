@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:15:58.502Z",
+  "generated_at": "2026-12-23T00:16:07.513Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -79,13 +79,13 @@
       "bench": {
         "PG": [
           "Jordan Poole",
-          "Egor Demin"
+          "Egor Demin",
+          "Nolan Traore"
         ],
         "SG": [
           "Keon Ellis",
           "Ben Saraf",
-          "Drake Powell",
-          "Nolan Traore"
+          "Drake Powell"
         ],
         "SF": [
           "Moritz Wagner",
