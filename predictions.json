@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:19.839Z",
+  "generated_at": "2026-12-23T20:53:28.868Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -333,8 +333,8 @@
           "Draymond Green"
         ],
         "C": [
-          "Graham Ike",
           "Al Horford",
+          "Graham Ike",
           "Kristaps Porzingis"
         ]
       }
