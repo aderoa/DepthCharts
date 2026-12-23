@@ -339,7 +339,6 @@
       "Brandin Podziemski",
       "Brandon Williams",
       "LJ Cryer",
-      "__SPACER__",
       "__SEPARATOR__",
       "De'Anthony Melton",
       "Stephen Curry"
@@ -367,9 +366,10 @@
     ],
     "C": [
       "Charles Bassey",
-      "Graham Ike",
-      "__SEPARATOR__",
       "Al Horford",
+      "Graham Ike",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Kristaps Porzingis"
     ]
   },
