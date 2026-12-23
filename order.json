@@ -1077,9 +1077,10 @@
   "WAS": {
     "PG": [
       "Trae Young",
+      "Tre Johnson",
       "Tre Mann",
-      "__SEPARATOR__",
-      "Tre Johnson"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
       "Kyshawn George",
@@ -1098,12 +1099,12 @@
     "PF": [
       "Anthony Davis",
       "Bilal Coulibaly",
-      "Deandre Ayton"
+      "Deandre Ayton",
+      "__SEPARATOR__"
     ],
     "C": [
       "Alex Sarr",
       "Will Riley",
-      "__SPACER__",
       "Felix Okpara",
       "__SEPARATOR__",
       "Tristan Vukcevic"
