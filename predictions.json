@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:32:57.882Z",
+  "generated_at": "2026-12-23T01:32:59.564Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -391,12 +391,12 @@
         ],
         "SF": [
           "Johnny Furphy",
-          "Kobe Brown"
+          "Kobe Brown",
+          "Quenton Jackson"
         ],
         "PF": [
           "Obi Toppin",
-          "Jarace Walker",
-          "Quenton Jackson"
+          "Jarace Walker"
         ],
         "C": [
           "Jay Huff",
