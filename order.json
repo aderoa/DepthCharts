@@ -231,9 +231,8 @@
   "DAL": {
     "PG": [
       "Cooper Flagg",
-      "Sergio De Larrea",
       "Walter Clayton",
-      "__SPACER__",
+      "Sergio De Larrea",
       "__SEPARATOR__",
       "Kyrie Irving"
     ],
@@ -241,14 +240,12 @@
       "Caleb Martin",
       "Max Christie",
       "Marcus Sasser",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jett Howard"
     ],
     "SF": [
       "Zaccharie Risacher",
       "Naji Marshall",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Tarik Biberovic"
@@ -257,7 +254,6 @@
       "Morez Johnson",
       "Santiago Aldama",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "PJ Washington"
     ],
@@ -265,7 +261,6 @@
       "Daniel Gafford",
       "Moussa Cisse",
       "Tobi Lawal",
-      "__SPACER__",
       "__SEPARATOR__",
       "Dereck Lively"
     ]
