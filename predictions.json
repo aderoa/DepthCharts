@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:39:54.779Z",
+  "generated_at": "2026-12-23T22:40:01.575Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -654,25 +654,26 @@
       "bench": {
         "PG": [
           "Tyler Kolek",
-          "Jaden Akins"
+          "Jaden Akins",
+          "Miles McBride"
         ],
         "SG": [
           "Jose Alvarado",
-          "Miles McBride"
+          "Jordan Clarkson"
         ],
         "SF": [
           "Dalton Knecht",
           "Tyler Nickel",
-          "Jordan Clarkson"
+          "Landry Shamet",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Pacome Dadiet",
-          "Landry Shamet"
+          "Mohamed Diawara"
         ],
         "C": [
           "James Wiseman",
-          "Andre Drummond",
-          "Mohamed Diawara"
+          "Andre Drummond"
         ]
       }
     },
