@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:33:35.608Z",
+  "generated_at": "2026-12-23T01:33:41.976Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -861,16 +861,16 @@
           "Ben Simmons"
         ],
         "SG": [
-          "Emanuel Sharp",
-          "Daeqwon Plowden"
+          "Emanuel Sharp"
         ],
         "SF": [
           "Malik Monk",
-          "Alex Karaban"
+          "Daeqwon Plowden",
+          "Leaky Black"
         ],
         "PF": [
           "Dylan Cardwell",
-          "Leaky Black",
+          "Alex Karaban",
           "Keegan Murray"
         ],
         "C": [
