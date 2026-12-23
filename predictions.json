@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:23:15.794Z",
+  "generated_at": "2026-12-23T18:02:51.763Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -74,7 +74,7 @@
         "SG": "Danny Wolf",
         "SF": "Trey Murphy",
         "PF": "Julius Randle",
-        "C": "Grant Nelson"
+        "C": "Day'Ron Sharpe"
       },
       "bench": {
         "PG": [
@@ -92,12 +92,13 @@
         ],
         "PF": [
           "Tyler Bilodeau",
-          "Moritz Wagner"
+          "Moritz Wagner",
+          "Joshua Jefferson"
         ],
         "C": [
+          "Grant Nelson",
           "Noah Clowney",
-          "Josh Minott",
-          "Day'Ron Sharpe"
+          "Josh Minott"
         ]
       }
     },
