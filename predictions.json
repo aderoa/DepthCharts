@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:32:59.564Z",
+  "generated_at": "2026-12-23T01:33:03.167Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -396,18 +396,18 @@
         ],
         "PF": [
           "Obi Toppin",
-          "Jarace Walker"
+          "Jarace Walker",
+          "Ben Sheppard"
         ],
         "C": [
           "Jay Huff",
-          "Larry Nance Jr",
-          "Ben Sheppard"
+          "Larry Nance Jr"
         ]
       }
     },
     "LAC": {
       "starters": {
-        "PG": "Keaton Wagler",
+        "PG": "Darius Garland",
         "SG": "Kobe Sanders",
         "SF": "Brandon Ingram",
         "PF": "Aaron Gordon",
@@ -416,7 +416,7 @@
       "bench": {
         "PG": [
           "Jalen Pickett",
-          "Darius Garland"
+          "Keaton Wagler"
         ],
         "SG": [
           "Max Strus",
