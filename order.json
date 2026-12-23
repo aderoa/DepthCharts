@@ -903,30 +903,31 @@
   "POR": {
     "PG": [
       "Scoot Henderson",
-      "Ja Morant",
       "Jrue Holiday",
       "__SPACER__",
       "__SEPARATOR__",
-      "Damian Lillard"
+      "Ja Morant"
     ],
     "SG": [
       "Toumani Camara",
       "Sidy Cissoko",
       "John Tonje",
       "__SEPARATOR__",
-      "Shaedon Sharpe"
+      "Damian Lillard"
     ],
     "SF": [
       "Jayson Kent",
       "Micah Potter",
       "Chris Youngblood",
       "__SEPARATOR__",
-      "Vit Krejci"
+      "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
       "Robert Williams",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Vit Krejci"
     ],
     "C": [
       "Donovan Clingan",
