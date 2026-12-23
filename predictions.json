@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:02:51.763Z",
+  "generated_at": "2026-12-23T18:02:55.087Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -88,12 +88,12 @@
           "Drake Powell"
         ],
         "SF": [
-          "Keon Ellis"
+          "Keon Ellis",
+          "Joshua Jefferson"
         ],
         "PF": [
           "Tyler Bilodeau",
-          "Moritz Wagner",
-          "Joshua Jefferson"
+          "Moritz Wagner"
         ],
         "C": [
           "Grant Nelson",
@@ -867,7 +867,8 @@
         "SF": [
           "Malik Monk",
           "Daeqwon Plowden",
-          "Leaky Black"
+          "Leaky Black",
+          "Otega Oweh"
         ],
         "PF": [
           "Dylan Cardwell",
