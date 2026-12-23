@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:16:49.715Z",
+  "generated_at": "2026-12-23T00:17:18.139Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -476,7 +476,7 @@
       "starters": {
         "PG": "Cam Spencer",
         "SG": "Cedric Coward",
-        "SF": "Jaylen Wells",
+        "SF": "Olivier-Maxence Prosper",
         "PF": "Kris Murray",
         "C": "Zach Edey"
       },
@@ -491,13 +491,13 @@
           "Richie Saunders"
         ],
         "SF": [
-          "Olivier-Maxence Prosper",
           "Taylor Hendricks",
-          "Karim Lopez"
+          "Jaylen Wells"
         ],
         "PF": [
           "Cameron Boozer",
           "Jerami Grant",
+          "Karim Lopez",
           "GG Jackson"
         ],
         "C": [
