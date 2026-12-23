@@ -902,6 +902,7 @@
   },
   "POR": {
     "PG": [
+      "Scoot Henderson",
       "Ja Morant",
       "Jrue Holiday",
       "__SPACER__",
@@ -910,28 +911,28 @@
     ],
     "SG": [
       "Toumani Camara",
-      "Scoot Henderson",
+      "Sidy Cissoko",
       "John Tonje",
+      "__SEPARATOR__",
       "Shaedon Sharpe"
     ],
     "SF": [
       "Jayson Kent",
-      "Sidy Cissoko",
+      "Micah Potter",
       "Chris Youngblood",
       "__SEPARATOR__",
-      "Vit Krejci",
-      "Vsevolod Ishchenko"
+      "Vit Krejci"
     ],
     "PF": [
       "Deni Avdija",
       "Robert Williams",
-      "Micah Potter",
       "__SEPARATOR__"
     ],
     "C": [
       "Donovan Clingan",
       "Branden Carlson",
-      "Yang Hansen"
+      "Yang Hansen",
+      "__SEPARATOR__"
     ]
   },
   "SAC": {
