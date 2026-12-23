@@ -461,11 +461,11 @@
   },
   "LAC": {
     "PG": [
-      "Keaton Wagler",
+      "Darius Garland",
       "Jalen Pickett",
       "__SPACER__",
       "__SEPARATOR__",
-      "Darius Garland"
+      "Keaton Wagler"
     ],
     "SG": [
       "Kobe Sanders",
@@ -477,6 +477,7 @@
     "SF": [
       "Brandon Ingram",
       "Gradey Dick",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
@@ -490,7 +491,6 @@
       "Brook Lopez",
       "Yanic Konan Niederhauser",
       "Zeke Nnaji",
-      "__SPACER__",
       "__SEPARATOR__",
       "Isaiah Jackson"
     ]
