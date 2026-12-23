@@ -421,8 +421,8 @@
   "IND": {
     "PG": [
       "Andrew Nembhard",
-      "Blake Wesley",
       "TJ McConnell",
+      "Blake Wesley",
       "__SPACER__",
       "__SEPARATOR__",
       "Braden Smith"
@@ -440,7 +440,8 @@
       "Johnny Furphy",
       "Kobe Brown",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Quenton Jackson"
     ],
     "PF": [
       "Jalen Slawson",
@@ -448,15 +449,14 @@
       "Jarace Walker",
       "__SPACER__",
       "__SEPARATOR__",
-      "Quenton Jackson"
+      "Ben Sheppard"
     ],
     "C": [
       "Ivica Zubac",
       "Jay Huff",
       "Larry Nance Jr",
       "__SPACER__",
-      "__SEPARATOR__",
-      "Ben Sheppard"
+      "__SEPARATOR__"
     ]
   },
   "LAC": {
