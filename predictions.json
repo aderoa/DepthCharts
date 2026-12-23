@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:18:44.570Z",
+  "generated_at": "2026-12-23T00:18:53.041Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -820,22 +820,22 @@
       },
       "bench": {
         "PG": [
-          "Ja Morant",
           "Jrue Holiday",
-          "Damian Lillard"
+          "Ja Morant"
         ],
         "SG": [
           "Sidy Cissoko",
           "John Tonje",
-          "Shaedon Sharpe"
+          "Damian Lillard"
         ],
         "SF": [
           "Micah Potter",
           "Chris Youngblood",
-          "Vit Krejci"
+          "Shaedon Sharpe"
         ],
         "PF": [
-          "Robert Williams"
+          "Robert Williams",
+          "Vit Krejci"
         ],
         "C": [
           "Branden Carlson",
