@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:13:46.438Z",
+  "generated_at": "2026-12-23T03:14:36.437Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -307,7 +307,7 @@
     "GSW": {
       "starters": {
         "PG": "Brandon Williams",
-        "SG": "Brandin Podziemski",
+        "SG": "Will Richard",
         "SF": "Yaxel Lendeborg",
         "PF": "Gui Santos",
         "C": "Charles Bassey"
@@ -316,10 +316,10 @@
         "PG": [
           "LJ Cryer",
           "De'Anthony Melton",
-          "Stephen Curry"
+          "Stephen Curry",
+          "Brandin Podziemski"
         ],
         "SG": [
-          "Will Richard",
           "Jimmy Butler"
         ],
         "SF": [
