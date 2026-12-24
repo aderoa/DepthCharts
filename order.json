@@ -645,8 +645,7 @@
       "LaMelo Ball",
       "Zyon Pullin",
       "__SPACER__",
-      "__SEPARATOR__",
-      "__SPACER__"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Ayo Dosunmu",
@@ -671,8 +670,8 @@
     ],
     "C": [
       "Rudy Gobert",
-      "Johni Broome",
       "Rocco Zikarsky",
+      "Johni Broome",
       "__SEPARATOR__",
       "Joan Beringer"
     ]
@@ -846,7 +845,8 @@
       "Jabari Walker",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "LeBron James"
+      "LeBron James",
+      "Lajae Jones"
     ],
     "PF": [
       "Dean Wade",
