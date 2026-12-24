@@ -389,6 +389,7 @@
       "Marcus Smart",
       "Bogdan Bogdanovic",
       "Isaiah Crawford",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
@@ -402,7 +403,7 @@
       "Kevin Durant",
       "Tari Eason",
       "Oscar Tshiebwe",
-      "Quadir Copeland",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jabari Smith"
     ],
@@ -410,7 +411,6 @@
       "Alperen Sengun",
       "Steven Adams",
       "Clint Capela",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__"
     ]
