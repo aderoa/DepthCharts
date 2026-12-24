@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:37:49.581Z",
+  "generated_at": "2026-12-24T00:37:59.405Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -585,20 +585,20 @@
       },
       "bench": {
         "PG": [
-          "Zyon Pullin",
-          "Donte DiVincenzo"
+          "Zyon Pullin"
         ],
         "SG": [
-          "Jaylen Clark",
-          "Bones Hyland"
+          "Bones Hyland",
+          "Donte DiVincenzo"
         ],
         "SF": [
-          "Cody Williams",
+          "Jaylen Clark",
           "Isaiah Evans",
           "Anthony Edwards"
         ],
         "PF": [
           "Trey Lyles",
+          "Cody Williams",
           "Terrence Shannon"
         ],
         "C": [
