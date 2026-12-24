@@ -1080,7 +1080,6 @@
       "Trae Young",
       "Tre Johnson",
       "Tre Mann",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
@@ -1098,14 +1097,15 @@
       "Justin Champagnie"
     ],
     "PF": [
-      "Anthony Davis",
+      "Will Riley",
       "Bilal Coulibaly",
-      "Deandre Ayton",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Anthony Davis"
     ],
     "C": [
       "Alex Sarr",
-      "Will Riley",
+      "Deandre Ayton",
       "Felix Okpara",
       "__SEPARATOR__",
       "Tristan Vukcevic"
