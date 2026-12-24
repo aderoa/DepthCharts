@@ -828,35 +828,34 @@
   "PHI": {
     "PG": [
       "Tyrese Maxey",
+      "Anfernee Simons",
       "Labaron Philon",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "VJ Edgecombe",
-      "Anfernee Simons",
+      "Kentavious Caldwell-Pope",
       "Caleb Love",
       "__SEPARATOR__"
     ],
     "SF": [
       "Jaylen Brown",
-      "Kentavious Caldwell-Pope",
+      "Jabari Walker",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "LeBron James",
-      "Lajae Jones"
+      "LeBron James"
     ],
     "PF": [
       "Dean Wade",
-      "Jabari Walker",
+      "Dominick Barlow",
       "Justin Edwards",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ],
     "C": [
       "Adem Bona",
-      "Dominick Barlow",
       "Tacko Fall",
+      "__SPACER__",
       "__SEPARATOR__",
       "Joel Embiid"
     ]
