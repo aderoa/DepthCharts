@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:41:49.766Z",
+  "generated_at": "2026-12-24T18:15:49.821Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -147,17 +147,17 @@
       },
       "bench": {
         "PG": [
-          "Tre Jones",
-          "Dailyn Swain"
+          "Tre Jones"
         ],
         "SG": [
           "Jaylin Sellers",
+          "Dailyn Swain",
           "Jordan Hawkins",
           "Noa Essengue"
         ],
         "SF": [
           "Buddy Hield",
-          "Drew Peterson",
+          "Jordan Hawkins",
           "Patrick Williams"
         ],
         "PF": [
