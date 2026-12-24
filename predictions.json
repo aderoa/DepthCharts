@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:37:29.166Z",
+  "generated_at": "2026-12-24T00:37:33.645Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -492,14 +492,14 @@
           "Richie Saunders"
         ],
         "SF": [
-          "Taylor Hendricks"
+          "Taylor Hendricks",
+          "Olivier-Maxence Prosper",
+          "GG Jackson"
         ],
         "PF": [
           "Cameron Boozer",
-          "Olivier-Maxence Prosper",
           "Jerami Grant",
-          "Karim Lopez",
-          "GG Jackson"
+          "Karim Lopez"
         ],
         "C": [
           "Isaiah Stewart",
