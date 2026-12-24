@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:15:55.381Z",
+  "generated_at": "2026-12-24T20:41:18.384Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -960,21 +960,20 @@
         ],
         "SG": [
           "Josh Okogie",
-          "Kobe Bufkin",
+          "Harrison Ingram",
           "Darryn Peterson"
         ],
         "SF": [
           "Sviatoslav Mykhailiuk",
-          "Harrison Ingram",
+          "Kyle Filipowski",
           "Josh Green"
         ],
         "PF": [
           "Jusuf Nurkic",
-          "Kyle Filipowski"
+          "Mo Bamba"
         ],
         "C": [
           "Jaxson Hayes",
-          "Mo Bamba",
           "Jonas Aidoo"
         ]
       }
