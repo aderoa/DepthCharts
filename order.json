@@ -78,8 +78,9 @@
     "PG": [
       "Mikel Brown",
       "Egor Demin",
-      "Ben Saraf",
+      "Drake Powell",
       "__SPACER__",
+      "Ben Saraf",
       "__SEPARATOR__",
       "Nolan Traore"
     ],
@@ -87,14 +88,12 @@
       "Danny Wolf",
       "Jordan Poole",
       "Joshua Jefferson",
-      "Drake Powell",
       "__SEPARATOR__"
     ],
     "SF": [
       "Trey Murphy",
       "Tyler Bilodeau",
       "Keon Ellis",
-      "__SPACER__",
       "Chaney Johnson",
       "__SEPARATOR__"
     ],
@@ -109,6 +108,7 @@
       "Day'Ron Sharpe",
       "Noah Clowney",
       "Moritz Wagner",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
