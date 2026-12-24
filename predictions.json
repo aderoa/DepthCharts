@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:09:32.773Z",
+  "generated_at": "2026-12-24T04:09:40.445Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -421,7 +421,6 @@
           "Keaton Wagler"
         ],
         "SG": [
-          "Kobe Sanders",
           "Max Strus",
           "Cam Christie",
           "Bradley Beal"
@@ -431,6 +430,7 @@
           "Jordan Miller"
         ],
         "PF": [
+          "Kobe Sanders",
           "Nick Martinelli"
         ],
         "C": [
