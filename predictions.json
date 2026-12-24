@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:40:01.575Z",
+  "generated_at": "2026-12-24T00:36:40.121Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -151,20 +151,20 @@
         ],
         "SG": [
           "Buddy Hield",
-          "Dailyn Swain"
+          "Dailyn Swain",
+          "Noa Essengue"
         ],
         "SF": [
           "Jordan Hawkins",
           "Drew Peterson",
-          "Noa Essengue"
+          "Patrick Williams"
         ],
         "PF": [
-          "Patrick Williams",
-          "Zach Collins",
+          "Leonard Miller",
           "Caleb Wilson"
         ],
         "C": [
-          "Leonard Miller",
+          "Zach Collins",
           "Tobe Awaka",
           "Jalen Smith"
         ]
