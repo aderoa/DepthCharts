@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:44:39.965Z",
+  "generated_at": "2026-12-24T01:01:57.511Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -612,8 +612,8 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
-        "SF": "Michael Porter",
-        "PF": "Derik Queen",
+        "SF": "Saddiq Bey",
+        "PF": "Michael Porter",
         "C": "Yves Missi"
       },
       "bench": {
@@ -626,12 +626,11 @@
           "Terance Mann"
         ],
         "SF": [
-          "Saddiq Bey",
           "AJ Johnson",
-          "Bennedict Mathurin",
-          "Trey Kaufman-Renn"
+          "Bennedict Mathurin"
         ],
         "PF": [
+          "Derik Queen",
           "Trendon Watford",
           "Julian Reese",
           "Zion Williamson"
@@ -764,7 +763,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Lajae Jones"
         ],
         "PF": [
           "Jabari Walker",
