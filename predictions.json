@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:39:45.549Z",
+  "generated_at": "2026-12-24T01:40:37.009Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -602,8 +602,8 @@
           "Terrence Shannon"
         ],
         "C": [
-          "Johni Broome",
           "Rocco Zikarsky",
+          "Johni Broome",
           "Joan Beringer"
         ]
       }
@@ -765,7 +765,8 @@
         "SF": [
           "Jabari Walker",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Lajae Jones"
         ],
         "PF": [
           "Dominick Barlow",
