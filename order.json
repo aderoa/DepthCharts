@@ -155,12 +155,13 @@
     "PG": [
       "Josh Giddey",
       "Tre Jones",
-      "Dailyn Swain",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Norman Powell",
       "Jaylin Sellers",
+      "Dailyn Swain",
       "Jordan Hawkins",
       "__SEPARATOR__",
       "Noa Essengue"
@@ -168,7 +169,7 @@
     "SF": [
       "Isaac Okoro",
       "Buddy Hield",
-      "Drew Peterson",
+      "Jordan Hawkins",
       "__SEPARATOR__",
       "Patrick Williams"
     ],
