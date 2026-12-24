@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:41:18.384Z",
+  "generated_at": "2026-12-24T23:12:28.324Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -688,17 +688,17 @@
       "bench": {
         "PG": [
           "Nikola Topic",
-          "Cason Wallace",
-          "Ajay Mitchell"
+          "Cason Wallace"
         ],
         "SG": [
           "Nique Clifford",
           "Brooks Barnhizer",
-          "Jalen Williams"
+          "Ajay Mitchell"
         ],
         "SF": [
           "Micah Peavy",
-          "Alex Caruso"
+          "Alex Caruso",
+          "Jalen Williams"
         ],
         "PF": [
           "Josh Dix",
