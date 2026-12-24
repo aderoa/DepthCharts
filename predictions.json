@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:10:12.338Z",
+  "generated_at": "2026-12-24T01:10:17.304Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -90,11 +90,11 @@
         "SF": [
           "Tyler Bilodeau",
           "Keon Ellis",
-          "Josh Minott",
           "Chaney Johnson"
         ],
         "PF": [
-          "Grant Nelson"
+          "Grant Nelson",
+          "Josh Minott"
         ],
         "C": [
           "Noah Clowney",
