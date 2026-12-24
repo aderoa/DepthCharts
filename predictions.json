@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:07:37.061Z",
+  "generated_at": "2026-12-24T04:09:23.470Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -123,7 +123,8 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley"
+          "Liam McNeeley",
+          "Lajae Jones"
         ],
         "PF": [
           "Grant Williams",
@@ -412,7 +413,7 @@
         "SG": "Kobe Sanders",
         "SF": "Brandon Ingram",
         "PF": "Aaron Gordon",
-        "C": "Brook Lopez"
+        "C": "Yanic Konan Niederhauser"
       },
       "bench": {
         "PG": [
@@ -433,7 +434,7 @@
           "Nick Martinelli"
         ],
         "C": [
-          "Yanic Konan Niederhauser",
+          "Brook Lopez",
           "Zeke Nnaji",
           "Isaiah Jackson"
         ]
@@ -665,7 +666,8 @@
           "Dalton Knecht",
           "Tyler Nickel",
           "Landry Shamet",
-          "Vsevolod Ishchenko"
+          "Vsevolod Ishchenko",
+          "Otega Oweh"
         ],
         "PF": [
           "Pacome Dadiet",
@@ -833,7 +835,8 @@
         "SF": [
           "Micah Potter",
           "Chris Youngblood",
-          "Shaedon Sharpe"
+          "Shaedon Sharpe",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Robert Williams",
