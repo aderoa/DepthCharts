@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:02:08.557Z",
+  "generated_at": "2026-12-24T01:02:12.814Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -622,20 +622,20 @@
           "Jaron Pierre"
         ],
         "SG": [
-          "Herb Jones"
+          "Herb Jones",
+          "AJ Johnson"
         ],
         "SF": [
           "Saddiq Bey",
-          "AJ Johnson",
           "Bennedict Mathurin"
         ],
         "PF": [
-          "Derik Queen",
           "Trendon Watford",
           "Julian Reese",
           "Zion Williamson"
         ],
         "C": [
+          "Derik Queen",
           "DeAndre Jordan",
           "Malik Dia",
           "Karlo Matkovic"
