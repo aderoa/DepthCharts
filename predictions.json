@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:10:45.940Z",
+  "generated_at": "2026-12-24T01:11:09.255Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -755,25 +755,24 @@
       },
       "bench": {
         "PG": [
+          "Anfernee Simons",
           "Labaron Philon"
         ],
         "SG": [
-          "Anfernee Simons",
+          "Kentavious Caldwell-Pope",
           "Caleb Love"
         ],
         "SF": [
-          "Kentavious Caldwell-Pope",
+          "Jabari Walker",
           "Rayan Rupert",
-          "LeBron James",
-          "Lajae Jones"
+          "LeBron James"
         ],
         "PF": [
-          "Jabari Walker",
+          "Dominick Barlow",
           "Justin Edwards",
           "Ariel Hukporti"
         ],
         "C": [
-          "Dominick Barlow",
           "Tacko Fall",
           "Joel Embiid"
         ]
