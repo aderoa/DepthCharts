@@ -1048,36 +1048,39 @@
     "PG": [
       "Keyonte George",
       "Cam Thomas",
-      "Isaiah Collier"
+      "Isaiah Collier",
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
-      "Ace Bailey",
       "Josh Okogie",
-      "__SPACER__",
       "Kobe Bufkin",
       "__SPACER__",
       "__SEPARATOR__",
-      "Darryn Peterson"
+      "Darryn Peterson",
+      "Brice Sensabaugh"
     ],
     "SF": [
-      "Lauri Markkanen",
-      "Brice Sensabaugh",
+      "Ace Bailey",
+      "Sviatoslav Mykhailiuk",
       "Harrison Ingram",
       "__SPACER__",
       "__SEPARATOR__",
       "Josh Green"
     ],
     "PF": [
-      "Jaren Jackson Jr",
-      "Sviatoslav Mykhailiuk",
+      "Lauri Markkanen",
+      "Kyle Filipowski",
       "__SPACER__",
-      "Kyle Filipowski"
+      "__SEPARATOR__"
     ],
     "C": [
+      "Jaren Jackson Jr",
       "Jaxson Hayes",
       "Jusuf Nurkic",
       "Mo Bamba",
-      "Jonas Aidoo"
+      "Jonas Aidoo",
+      "__SEPARATOR__"
     ]
   },
   "WAS": {
