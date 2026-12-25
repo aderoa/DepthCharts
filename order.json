@@ -686,21 +686,21 @@
     "PG": [
       "Jeremiah Fears",
       "Herb Jones",
-      "Terance Mann",
-      "Jaron Pierre",
       "__SPACER__",
+      "Jaron Pierre",
       "__SEPARATOR__"
     ],
     "SG": [
       "Jalen Green",
       "Bryce McGowens",
-      "AJ Johnson",
+      "Terance Mann",
       "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Michael Porter",
       "Saddiq Bey",
+      "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
       "Bennedict Mathurin"
@@ -715,8 +715,8 @@
     "C": [
       "Yves Missi",
       "Derik Queen",
-      "__SPACER__",
       "DeAndre Jordan",
+      "__SPACER__",
       "__SEPARATOR__",
       "Karlo Matkovic"
     ]
