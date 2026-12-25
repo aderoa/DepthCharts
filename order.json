@@ -854,22 +854,22 @@
     ],
     "SF": [
       "Jaylen Brown",
-      "Jabari Walker",
+      "Dean Wade",
+      "__SPACER__",
       "Rayan Rupert",
-      "__SEPARATOR__",
-      "LeBron James"
+      "__SEPARATOR__"
     ],
     "PF": [
-      "Dean Wade",
-      "Dominick Barlow",
-      "__SPACER__",
+      "LeBron James",
+      "Jabari Walker",
+      "Justin Edwards",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ],
     "C": [
       "Adem Bona",
+      "Dominick Barlow",
       "Tacko Fall",
-      "Justin Edwards",
       "__SEPARATOR__",
       "Joel Embiid"
     ]
