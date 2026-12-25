@@ -911,6 +911,7 @@
       "Scoot Henderson",
       "Jrue Holiday",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ja Morant"
     ],
@@ -918,28 +919,31 @@
       "Toumani Camara",
       "Sidy Cissoko",
       "John Tonje",
+      "__SPACER__",
       "__SEPARATOR__",
       "Damian Lillard"
     ],
     "SF": [
       "Jayson Kent",
-      "Micah Potter",
+      "Gary Trent Jr",
       "Chris Youngblood",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Shaedon Sharpe",
-      "Vsevolod Ishchenko"
+      "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
       "Robert Williams",
-      "__SPACER__",
+      "Micah Potter",
       "__SEPARATOR__",
+      "__SPACER__",
       "Vit Krejci"
     ],
     "C": [
       "Donovan Clingan",
       "Branden Carlson",
       "Yang Hansen",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
