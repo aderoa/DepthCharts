@@ -504,7 +504,6 @@
       "Collin Sexton",
       "Jaden Hardy",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Luka Doncic"
     ],
@@ -525,13 +524,14 @@
     "PF": [
       "Jake LaRavia",
       "Jarred Vanderbilt",
+      "Kevon Looney",
       "Arthur Kaluma",
       "__SEPARATOR__"
     ],
     "C": [
       "Walker Kessler",
       "Sandro Mamukelashvili",
-      "Kevon Looney",
+      "__SPACER__",
       "Carson Cooper",
       "__SEPARATOR__"
     ]
