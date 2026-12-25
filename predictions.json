@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:28:23.302Z",
+  "generated_at": "2026-12-25T00:48:00.694Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -247,21 +247,21 @@
       },
       "bench": {
         "PG": [
-          "Kris Dunn",
+          "Ryan Nembhard",
           "Tyus Jones"
         ],
         "SG": [
-          "Julian Strawther",
-          "Ryan Nembhard",
+          "Kris Dunn",
+          "Bryce Hopkins",
           "DeMar DeRozan"
         ],
         "SF": [
-          "Spencer Jones",
-          "Bryce Hopkins"
+          "Julian Strawther",
+          "Alpha Diallo",
+          "Spencer Jones"
         ],
         "PF": [
           "Derrick Jones",
-          "Alpha Diallo",
           "Cam Whitmore",
           "Trevon Brazile"
         ],
