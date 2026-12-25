@@ -115,15 +115,16 @@
   },
   "CHA": {
     "PG": [
-      "Coby White",
       "Dennis Schroeder",
+      "Christian Anderson",
       "Kylan Boswell",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Coby White"
     ],
     "SG": [
       "Grayson Allen",
-      "Christian Anderson",
       "Sion James",
       "Michael Ajayi",
       "__SEPARATOR__",
@@ -134,22 +135,22 @@
       "Tidjane Salaun",
       "Liam McNeeley",
       "__SPACER__",
-      "__SEPARATOR__",
-      "Lajae Jones"
+      "__SEPARATOR__"
     ],
     "PF": [
       "Naz Reid",
       "Grant Williams",
       "Royce O'Neale",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
-      "Moussa Diabate",
       "Ryan Kalkbrenner",
       "Hannes Steinbach",
       "PJ Hall",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Moussa Diabate"
     ]
   },
   "CHI": {
@@ -929,7 +930,8 @@
       "Chris Youngblood",
       "__SPACER__",
       "__SEPARATOR__",
-      "Shaedon Sharpe"
+      "Shaedon Sharpe",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
