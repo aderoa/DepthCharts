@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:33:06.947Z",
+  "generated_at": "2026-12-25T20:33:11.672Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -257,10 +257,12 @@
         ],
         "SF": [
           "Julian Strawther",
-          "Alpha Diallo",
           "Spencer Jones"
         ],
         "PF": [
+          "Alpha Diallo",
+          "Cam Whitmore",
+          "Cam Whitmore",
           "Rui Hachimura"
         ],
         "C": [
