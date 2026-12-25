@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:48:00.694Z",
+  "generated_at": "2026-12-25T01:06:45.049Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -765,16 +765,15 @@
         "SF": [
           "Jabari Walker",
           "Rayan Rupert",
-          "LeBron James",
-          "Lajae Jones"
+          "LeBron James"
         ],
         "PF": [
           "Dominick Barlow",
-          "Justin Edwards",
           "Ariel Hukporti"
         ],
         "C": [
           "Tacko Fall",
+          "Justin Edwards",
           "Joel Embiid"
         ]
       }
