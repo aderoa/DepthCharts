@@ -857,20 +857,19 @@
       "Jabari Walker",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "LeBron James",
-      "Lajae Jones"
+      "LeBron James"
     ],
     "PF": [
       "Dean Wade",
       "Dominick Barlow",
-      "Justin Edwards",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ],
     "C": [
       "Adem Bona",
       "Tacko Fall",
-      "__SPACER__",
+      "Justin Edwards",
       "__SEPARATOR__",
       "Joel Embiid"
     ]
