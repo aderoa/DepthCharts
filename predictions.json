@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:57:18.357Z",
+  "generated_at": "2026-12-25T23:57:20.714Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -627,11 +627,11 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Julian Reese",
           "Bennedict Mathurin"
         ],
         "PF": [
-          "Trendon Watford"
+          "Trendon Watford",
+          "Julian Reese"
         ],
         "C": [
           "Derik Queen",
