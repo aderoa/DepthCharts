@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:14:08.980Z",
+  "generated_at": "2026-12-25T20:33:01.318Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -242,7 +242,7 @@
         "PG": "Jamal Murray",
         "SG": "Christian Braun",
         "SF": "Cameron Johnson",
-        "PF": "Rui Hachimura",
+        "PF": "Derrick Jones",
         "C": "Nikola Jokic"
       },
       "bench": {
@@ -261,13 +261,13 @@
           "Spencer Jones"
         ],
         "PF": [
-          "Derrick Jones",
           "Cam Whitmore",
-          "Trevon Brazile"
+          "Rui Hachimura"
         ],
         "C": [
           "Marvin Bagley",
-          "DaRon Holmes"
+          "DaRon Holmes",
+          "Trevon Brazile"
         ]
       }
     },
