@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:57:14.225Z",
+  "generated_at": "2026-12-25T23:57:18.357Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -617,9 +617,9 @@
       },
       "bench": {
         "PG": [
+          "Herb Jones",
           "Terance Mann",
-          "Jaron Pierre",
-          "Herb Jones"
+          "Jaron Pierre"
         ],
         "SG": [
           "Bryce McGowens",
