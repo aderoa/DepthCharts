@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:56:35.915Z",
+  "generated_at": "2026-12-25T23:57:01.305Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -611,8 +611,8 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
-        "SF": "Bryce McGowens",
-        "PF": "Michael Porter",
+        "SF": "Michael Porter",
+        "PF": "Zion Williamson",
         "C": "Yves Missi"
       },
       "bench": {
@@ -625,15 +625,14 @@
           "AJ Johnson"
         ],
         "SF": [
+          "Bryce McGowens",
           "Saddiq Bey",
           "Julian Reese",
-          "Bennedict Mathurin",
-          "Trey Kaufman-Renn"
+          "Bennedict Mathurin"
         ],
         "PF": [
           "Trendon Watford",
-          "Malik Dia",
-          "Zion Williamson"
+          "Malik Dia"
         ],
         "C": [
           "Derik Queen",
