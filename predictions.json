@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:34:37.340Z",
+  "generated_at": "2026-12-25T23:56:35.915Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -104,36 +104,35 @@
     },
     "CHA": {
       "starters": {
-        "PG": "Coby White",
+        "PG": "Dennis Schroeder",
         "SG": "Grayson Allen",
         "SF": "Brandon Miller",
         "PF": "Naz Reid",
-        "C": "Moussa Diabate"
+        "C": "Ryan Kalkbrenner"
       },
       "bench": {
         "PG": [
-          "Dennis Schroeder",
-          "Kylan Boswell"
+          "Christian Anderson",
+          "Kylan Boswell",
+          "Coby White"
         ],
         "SG": [
-          "Christian Anderson",
           "Sion James",
           "Michael Ajayi",
           "Kon Knueppel"
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley",
-          "Lajae Jones"
+          "Liam McNeeley"
         ],
         "PF": [
           "Grant Williams",
           "Royce O'Neale"
         ],
         "C": [
-          "Ryan Kalkbrenner",
           "Hannes Steinbach",
-          "PJ Hall"
+          "PJ Hall",
+          "Moussa Diabate"
         ]
       }
     },
@@ -832,7 +831,8 @@
         "SF": [
           "Gary Trent Jr",
           "Chris Youngblood",
-          "Shaedon Sharpe"
+          "Shaedon Sharpe",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Robert Williams",
