@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:37:05.126Z",
+  "generated_at": "2026-12-26T23:20:13.627Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -140,8 +140,8 @@
       "starters": {
         "PG": "Josh Giddey",
         "SG": "Norman Powell",
-        "SF": "Matas Buzelis",
-        "PF": "Caleb Wilson",
+        "SF": "Isaac Okoro",
+        "PF": "Matas Buzelis",
         "C": "Nicolas Claxton"
       },
       "bench": {
@@ -154,12 +154,12 @@
           "Dailyn Swain"
         ],
         "SF": [
-          "Isaac Okoro",
+          "Noa Essengue",
           "Jordan Hawkins",
           "Patrick Williams"
         ],
         "PF": [
-          "Noa Essengue",
+          "Caleb Wilson",
           "Leonard Miller"
         ],
         "C": [
