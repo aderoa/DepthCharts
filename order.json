@@ -747,8 +747,6 @@
     "PG": [
       "Bennett Stirtz",
       "Nikola Topic",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Shai Gilgeous-Alexander",
       "Cason Wallace"
@@ -756,7 +754,6 @@
     "SG": [
       "Nique Clifford",
       "Brooks Barnhizer",
-      "__SPACER__",
       "__SEPARATOR__",
       "Alex Caruso",
       "Ajay Mitchell"
@@ -769,18 +766,16 @@
     ],
     "PF": [
       "Kenrich Williams",
-      "__SPACER__",
       "Josh Dix",
       "__SEPARATOR__",
-      "Jaylin Williams"
+      "Jaylin Williams",
+      "Chet Holmgren"
     ],
     "C": [
       "Aday Mara",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Isaiah Hartenstein",
-      "Chet Holmgren",
       "Thomas Sorber"
     ]
   },
