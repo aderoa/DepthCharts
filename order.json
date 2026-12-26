@@ -419,6 +419,7 @@
   },
   "IND": {
     "PG": [
+      "Andrew Nembhard",
       "Braden Smith",
       "TJ McConnell",
       "Blake Wesley",
@@ -426,14 +427,13 @@
       "Tyrese Haliburton"
     ],
     "SG": [
-      "Andrew Nembhard",
+      "Aaron Nesmith",
       "Kelly Oubre",
       "Kobe Brown",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "SF": [
-      "Aaron Nesmith",
       "Obi Toppin",
       "Johnny Furphy",
       "__SEPARATOR__",
@@ -1100,7 +1100,8 @@
       "__SPACER__",
       "Khris Middleton",
       "__SEPARATOR__",
-      "Justin Champagnie"
+      "Justin Champagnie",
+      "Otega Oweh"
     ],
     "PF": [
       "Will Riley",
