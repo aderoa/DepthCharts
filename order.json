@@ -348,8 +348,7 @@
   "GSW": {
     "PG": [
       "Stephen Curry",
-      "__SPACER__",
-      "Brandon Williams",
+      "Will Richard",
       "LJ Cryer",
       "__SEPARATOR__",
       "De'Anthony Melton"
@@ -357,10 +356,8 @@
     "SG": [
       "Brandin Podziemski",
       "Gary Payton II",
-      "Will Richard",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
+      "Brandon Williams",
       "Jimmy Butler"
     ],
     "SF": [
@@ -373,7 +370,6 @@
     "PF": [
       "Gui Santos",
       "Al Horford",
-      "__SPACER__",
       "Malevy Leons",
       "__SEPARATOR__"
     ],
@@ -381,7 +377,6 @@
       "Draymond Green",
       "Charles Bassey",
       "Graham Ike",
-      "__SPACER__",
       "__SEPARATOR__",
       "Kristaps Porzingis"
     ]
