@@ -232,26 +232,29 @@
       "Cooper Flagg",
       "Sergio De Larrea",
       "Marcus Sasser",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kyrie Irving"
     ],
     "SG": [
       "Caleb Martin",
       "Walter Clayton",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jett Howard"
     ],
     "SF": [
+      "Naji Marshall",
       "Zaccharie Risacher",
       "Max Christie",
-      "Naji Marshall",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Tarik Biberovic"
+      "Tarik Biberovic",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Morez Johnson",
       "Santiago Aldama",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "PJ Washington"
@@ -259,6 +262,7 @@
     "C": [
       "Daniel Gafford",
       "Moussa Cisse",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Tobi Lawal",
