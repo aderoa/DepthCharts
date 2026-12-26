@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:14:37.603Z",
+  "generated_at": "2026-12-26T21:18:04.154Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -955,7 +955,8 @@
       "bench": {
         "PG": [
           "Cam Thomas",
-          "Isaiah Collier"
+          "Isaiah Collier",
+          "Chucky Hepburn"
         ],
         "SG": [
           "Josh Okogie",
@@ -968,12 +969,12 @@
           "Josh Green"
         ],
         "PF": [
-          "Jusuf Nurkic",
           "Mo Bamba"
         ],
         "C": [
           "Jaxson Hayes",
-          "Jonas Aidoo"
+          "Jonas Aidoo",
+          "Jusuf Nurkic"
         ]
       }
     },
