@@ -602,37 +602,41 @@
   },
   "MIL": {
     "PG": [
+      "Tyler Herro",
       "Brayden Burries",
       "Kasparas Jakucionis",
       "Kam Jones",
-      "__SEPARATOR__",
-      "Tyler Herro"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Ryan Rollins",
       "AJ Green",
       "Cormac Ryan",
-      "__SEPARATOR__",
-      "Caris LeVert"
+      "Caris LeVert",
+      "__SEPARATOR__"
     ],
     "SF": [
-      "Kyle Kuzma",
-      "Ousmane Dieng",
-      "Gary Trent Jr",
+      "__SPACER__",
+      "__SPACER__",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
+      "Kyle Kuzma",
+      "Ousmane Dieng",
       "Jaime Jaquez"
     ],
     "PF": [
       "Pete Nance",
       "Jericho Sims",
-      "__SEPARATOR__",
-      "Nate Ament"
+      "Nate Ament",
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
       "Kel'el Ware",
-      "__SPACER__",
       "Bogoljub Markovic",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Myles Turner"
     ]
