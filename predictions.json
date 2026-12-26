@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:20:32.536Z",
+  "generated_at": "2026-12-26T23:20:37.105Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -341,7 +341,7 @@
     "HOU": {
       "starters": {
         "PG": "Fred VanVleet",
-        "SG": "Marcus Smart",
+        "SG": "Amen Thompson",
         "SF": "Kevin Durant",
         "PF": "Jabari Smith",
         "C": "Alperen Sengun"
@@ -352,11 +352,12 @@
           "Bruce Thornton"
         ],
         "SG": [
-          "Bogdan Bogdanovic",
+          "Marcus Smart",
           "Isaiah Crawford",
           "Amen Thompson"
         ],
         "SF": [
+          "Bogdan Bogdanovic",
           "Jae'Sean Tate",
           "Julian Phillips",
           "Quadir Copeland"
