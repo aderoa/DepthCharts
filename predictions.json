@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:08:17.636Z",
+  "generated_at": "2026-12-26T20:08:25.352Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -117,21 +117,21 @@
           "Coby White"
         ],
         "SG": [
+          "Tidjane Salaun",
           "Michael Ajayi",
           "Kon Knueppel"
         ],
         "SF": [
-          "Tidjane Salaun",
+          "Royce O'Neale",
           "Liam McNeeley",
           "Grayson Allen"
         ],
         "PF": [
           "Grant Williams",
-          "Royce O'Neale"
+          "PJ Hall"
         ],
         "C": [
           "Hannes Steinbach",
-          "PJ Hall",
           "Moussa Diabate"
         ]
       }
