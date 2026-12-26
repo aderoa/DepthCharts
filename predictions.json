@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:14:32.463Z",
+  "generated_at": "2026-12-26T20:14:37.603Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -112,11 +112,11 @@
       },
       "bench": {
         "PG": [
+          "Sion James",
           "Kylan Boswell",
           "Coby White"
         ],
         "SG": [
-          "Sion James",
           "Tidjane Salaun",
           "Michael Ajayi",
           "Kon Knueppel"
