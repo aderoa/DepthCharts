@@ -901,20 +901,21 @@
     "SG": [
       "Toumani Camara",
       "Jrue Holiday",
-      "Gary Trent Jr",
+      "Chris Youngblood",
       "__SEPARATOR__",
       "Damian Lillard"
     ],
     "SF": [
       "Jayson Kent",
-      "Sidy Cissoko",
-      "Chris Youngblood",
+      "Gary Trent Jr",
+      "Micah Potter",
       "__SEPARATOR__",
       "Shaedon Sharpe"
     ],
     "PF": [
       "Deni Avdija",
-      "Micah Potter",
+      "Sidy Cissoko",
+      "Yang Hansen",
       "__SEPARATOR__",
       "Vit Krejci"
     ],
@@ -922,7 +923,6 @@
       "Donovan Clingan",
       "Robert Williams",
       "Branden Carlson",
-      "Yang Hansen",
       "__SEPARATOR__"
     ]
   },
