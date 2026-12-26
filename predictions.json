@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:10:07.762Z",
+  "generated_at": "2026-12-26T20:10:12.151Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -223,15 +223,15 @@
         ],
         "SF": [
           "Zaccharie Risacher",
-          "Tarik Biberovic"
+          "Tarik Biberovic",
+          "PJ Washington"
         ],
         "PF": [
           "Santiago Aldama",
-          "PJ Washington"
+          "Tobi Lawal"
         ],
         "C": [
           "Moussa Cisse",
-          "Tobi Lawal",
           "Dereck Lively"
         ]
       }
