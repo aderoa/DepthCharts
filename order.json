@@ -116,13 +116,15 @@
   "CHA": {
     "PG": [
       "Dennis Schroeder",
+      "Sion James",
       "Kylan Boswell",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Coby White"
     ],
     "SG": [
       "Christian Anderson",
-      "Sion James",
       "Tidjane Salaun",
       "Michael Ajayi",
       "__SEPARATOR__",
@@ -132,6 +134,7 @@
       "Brandon Miller",
       "Royce O'Neale",
       "Liam McNeeley",
+      "__SPACER__",
       "__SEPARATOR__",
       "Grayson Allen"
     ],
@@ -139,11 +142,13 @@
       "Naz Reid",
       "Grant Williams",
       "PJ Hall",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
       "Ryan Kalkbrenner",
       "Hannes Steinbach",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Moussa Diabate"
