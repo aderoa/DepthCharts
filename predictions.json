@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:20:27.923Z",
+  "generated_at": "2026-12-26T23:20:32.536Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -343,7 +343,7 @@
         "PG": "Fred VanVleet",
         "SG": "Marcus Smart",
         "SF": "Kevin Durant",
-        "PF": "Tari Eason",
+        "PF": "Jabari Smith",
         "C": "Alperen Sengun"
       },
       "bench": {
@@ -362,7 +362,7 @@
           "Quadir Copeland"
         ],
         "PF": [
-          "Jabari Smith",
+          "Tari Eason",
           "Oscar Tshiebwe"
         ],
         "C": [
