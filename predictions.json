@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:13:19.449Z",
+  "generated_at": "2026-12-26T20:14:32.463Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -105,18 +105,18 @@
     "CHA": {
       "starters": {
         "PG": "Dennis Schroeder",
-        "SG": "Sion James",
+        "SG": "Christian Anderson",
         "SF": "Brandon Miller",
         "PF": "Naz Reid",
         "C": "Ryan Kalkbrenner"
       },
       "bench": {
         "PG": [
-          "Christian Anderson",
           "Kylan Boswell",
           "Coby White"
         ],
         "SG": [
+          "Sion James",
           "Tidjane Salaun",
           "Michael Ajayi",
           "Kon Knueppel"
@@ -626,7 +626,8 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "AJ Johnson"
+          "AJ Johnson",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -831,7 +832,8 @@
         "SF": [
           "Gary Trent Jr",
           "Micah Potter",
-          "Vit Krejci"
+          "Vit Krejci",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Sidy Cissoko",
