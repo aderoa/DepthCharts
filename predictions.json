@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:18:11.584Z",
+  "generated_at": "2026-12-26T21:41:48.064Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -372,27 +372,27 @@
     },
     "IND": {
       "starters": {
-        "PG": "Braden Smith",
-        "SG": "Andrew Nembhard",
-        "SF": "Aaron Nesmith",
+        "PG": "Andrew Nembhard",
+        "SG": "Aaron Nesmith",
+        "SF": "Obi Toppin",
         "PF": "Pascal Siakam",
         "C": "Ivica Zubac"
       },
       "bench": {
         "PG": [
+          "Braden Smith",
           "TJ McConnell",
           "Blake Wesley",
           "Tyrese Haliburton"
         ],
         "SG": [
-          "Kelly Oubre",
           "Kobe Brown",
           "Quenton Jackson"
         ],
         "SF": [
-          "Obi Toppin",
           "Johnny Furphy",
-          "Ben Sheppard"
+          "Ben Sheppard",
+          "Kelly Oubre"
         ],
         "PF": [
           "Jalen Slawson",
@@ -999,7 +999,8 @@
         "SF": [
           "John Ukomadu",
           "Khris Middleton",
-          "Justin Champagnie"
+          "Justin Champagnie",
+          "Otega Oweh"
         ],
         "PF": [
           "Deandre Ayton",
