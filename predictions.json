@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:13:02.700Z",
+  "generated_at": "2026-12-26T20:13:09.521Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -824,22 +824,22 @@
         ],
         "SG": [
           "Jrue Holiday",
-          "Gary Trent Jr",
+          "Chris Youngblood",
           "Damian Lillard"
         ],
         "SF": [
-          "Chris Youngblood",
+          "Gary Trent Jr",
+          "Micah Potter",
           "Shaedon Sharpe"
         ],
         "PF": [
           "Sidy Cissoko",
-          "Micah Potter",
+          "Yang Hansen",
           "Vit Krejci"
         ],
         "C": [
           "Robert Williams",
-          "Branden Carlson",
-          "Yang Hansen"
+          "Branden Carlson"
         ]
       }
     },
