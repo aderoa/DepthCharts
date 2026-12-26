@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:26:19.593Z",
+  "generated_at": "2026-12-26T22:37:00.928Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -390,17 +390,17 @@
           "Quenton Jackson"
         ],
         "SF": [
-          "Obi Toppin",
           "Johnny Furphy",
           "Ben Sheppard"
         ],
         "PF": [
+          "Obi Toppin",
           "Jalen Slawson",
           "Jarace Walker"
         ],
         "C": [
-          "Jay Huff",
-          "Larry Nance Jr"
+          "Larry Nance Jr",
+          "Jay Huff"
         ]
       }
     },
