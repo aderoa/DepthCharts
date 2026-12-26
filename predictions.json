@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:20:49.301Z",
+  "generated_at": "2026-12-26T23:21:06.754Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -678,24 +678,24 @@
     },
     "OKC": {
       "starters": {
-        "PG": "Shai Gilgeous-Alexander",
-        "SG": "Alex Caruso",
+        "PG": "Bennett Stirtz",
+        "SG": "Nique Clifford",
         "SF": "Jared McCain",
         "PF": "Kenrich Williams",
-        "C": "Isaiah Hartenstein"
+        "C": "Aday Mara"
       },
       "bench": {
         "PG": [
           "Nikola Topic",
+          "Shai Gilgeous-Alexander",
           "Cason Wallace"
         ],
         "SG": [
-          "Bennett Stirtz",
           "Brooks Barnhizer",
+          "Alex Caruso",
           "Ajay Mitchell"
         ],
         "SF": [
-          "Nique Clifford",
           "Jalen Williams"
         ],
         "PF": [
@@ -704,7 +704,7 @@
           "Jaylin Williams"
         ],
         "C": [
-          "Aday Mara",
+          "Isaiah Hartenstein",
           "Chet Holmgren",
           "Thomas Sorber"
         ]
