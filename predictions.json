@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:09:23.525Z",
+  "generated_at": "2026-12-26T20:09:27.722Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -151,8 +151,7 @@
         ],
         "SG": [
           "Buddy Hield",
-          "Dailyn Swain",
-          "Noa Essengue"
+          "Dailyn Swain"
         ],
         "SF": [
           "Isaac Okoro",
@@ -160,6 +159,7 @@
           "Patrick Williams"
         ],
         "PF": [
+          "Noa Essengue",
           "Leonard Miller"
         ],
         "C": [
