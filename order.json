@@ -123,13 +123,14 @@
     ],
     "SG": [
       "Sion James",
+      "Tidjane Salaun",
       "Michael Ajayi",
       "__SEPARATOR__",
       "Kon Knueppel"
     ],
     "SF": [
       "Brandon Miller",
-      "Tidjane Salaun",
+      "Royce O'Neale",
       "Liam McNeeley",
       "__SEPARATOR__",
       "Grayson Allen"
@@ -137,13 +138,13 @@
     "PF": [
       "Naz Reid",
       "Grant Williams",
-      "Royce O'Neale",
+      "PJ Hall",
       "__SEPARATOR__"
     ],
     "C": [
       "Ryan Kalkbrenner",
       "Hannes Steinbach",
-      "PJ Hall",
+      "__SPACER__",
       "__SEPARATOR__",
       "Moussa Diabate"
     ]
