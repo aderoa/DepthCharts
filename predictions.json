@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:12:40.451Z",
+  "generated_at": "2026-12-26T20:13:02.700Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -828,17 +828,16 @@
           "Damian Lillard"
         ],
         "SF": [
-          "Sidy Cissoko",
           "Chris Youngblood",
-          "Shaedon Sharpe",
-          "Vsevolod Ishchenko"
+          "Shaedon Sharpe"
         ],
         "PF": [
-          "Robert Williams",
+          "Sidy Cissoko",
           "Micah Potter",
           "Vit Krejci"
         ],
         "C": [
+          "Robert Williams",
           "Branden Carlson",
           "Yang Hansen"
         ]
