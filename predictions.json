@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:57:53.103Z",
+  "generated_at": "2026-12-26T01:24:48.232Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -373,19 +373,18 @@
     },
     "IND": {
       "starters": {
-        "PG": "Andrew Nembhard",
-        "SG": "Aaron Nesmith",
-        "SF": "Pascal Siakam",
-        "PF": "Jalen Slawson",
+        "PG": "Braden Smith",
+        "SG": "Andrew Nembhard",
+        "SF": "Aaron Nesmith",
+        "PF": "Pascal Siakam",
         "C": "Ivica Zubac"
       },
       "bench": {
         "PG": [
           "TJ McConnell",
-          "Braden Smith"
+          "Blake Wesley"
         ],
         "SG": [
-          "Blake Wesley",
           "Kobe Brown",
           "Tyrese Haliburton"
         ],
@@ -395,6 +394,7 @@
           "Quenton Jackson"
         ],
         "PF": [
+          "Jalen Slawson",
           "Obi Toppin",
           "Jarace Walker",
           "Ben Sheppard"
@@ -627,7 +627,8 @@
         "SF": [
           "Saddiq Bey",
           "AJ Johnson",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -663,7 +664,8 @@
           "Jordan Clarkson",
           "Dalton Knecht",
           "Landry Shamet",
-          "Otega Oweh"
+          "Otega Oweh",
+          "Lajae Jones"
         ],
         "PF": [
           "Pacome Dadiet",
@@ -830,7 +832,8 @@
         "SF": [
           "Sidy Cissoko",
           "Chris Youngblood",
-          "Shaedon Sharpe"
+          "Shaedon Sharpe",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Robert Williams",
