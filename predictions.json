@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:10:50.830Z",
+  "generated_at": "2026-12-26T20:10:55.988Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -625,18 +625,18 @@
           "Bryce McGowens"
         ],
         "SF": [
-          "Saddiq Bey"
+          "Saddiq Bey",
+          "AJ Johnson"
         ],
         "PF": [
           "Trendon Watford",
-          "AJ Johnson",
-          "Malik Dia",
+          "Karlo Matkovic",
           "Julian Reese"
         ],
         "C": [
           "Derik Queen",
           "DeAndre Jordan",
-          "Karlo Matkovic"
+          "Malik Dia"
         ]
       }
     },
