@@ -426,27 +426,30 @@
   },
   "IND": {
     "PG": [
-      "Andrew Nembhard",
+      "Braden Smith",
       "TJ McConnell",
+      "Blake Wesley",
       "__SPACER__",
-      "__SEPARATOR__",
-      "Braden Smith"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
-      "Aaron Nesmith",
-      "Blake Wesley",
+      "Andrew Nembhard",
       "Kobe Brown",
+      "__SPACER__",
       "__SEPARATOR__",
       "Tyrese Haliburton"
     ],
     "SF": [
-      "Pascal Siakam",
+      "Aaron Nesmith",
       "Kelly Oubre",
       "Johnny Furphy",
+      "__SPACER__",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
     "PF": [
+      "Pascal Siakam",
       "Jalen Slawson",
       "Obi Toppin",
       "Jarace Walker",
@@ -457,6 +460,7 @@
       "Ivica Zubac",
       "Jay Huff",
       "Larry Nance Jr",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
@@ -703,7 +707,8 @@
       "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
-      "Bennedict Mathurin"
+      "Bennedict Mathurin",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
@@ -742,7 +747,8 @@
       "Dalton Knecht",
       "__SEPARATOR__",
       "Landry Shamet",
-      "Otega Oweh"
+      "Otega Oweh",
+      "Lajae Jones"
     ],
     "PF": [
       "Josh Hart",
@@ -932,7 +938,8 @@
       "__SPACER__",
       "Chris Youngblood",
       "__SEPARATOR__",
-      "Shaedon Sharpe"
+      "Shaedon Sharpe",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Deni Avdija",
