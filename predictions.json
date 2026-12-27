@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:18:02.306Z",
+  "generated_at": "2026-12-27T22:28:54.679Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -295,12 +295,12 @@
         ],
         "PF": [
           "Javonte Green",
-          "Isaac Jones",
           "John Collins"
         ],
         "C": [
-          "Tolu Smith",
+          "Isaac Jones",
           "Ugonna Onyenso",
+          "Tolu Smith",
           "Jalen Duren"
         ]
       }
@@ -662,7 +662,9 @@
         ],
         "SF": [
           "Jordan Clarkson",
-          "Dalton Knecht"
+          "Dalton Knecht",
+          "Otega Oweh",
+          "Lajae Jones"
         ],
         "PF": [
           "Landry Shamet",
