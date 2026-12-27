@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:08:43.530Z",
+  "generated_at": "2026-12-27T00:09:15.716Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -612,7 +612,7 @@
         "SG": "Jalen Green",
         "SF": "Michael Porter",
         "PF": "Zion Williamson",
-        "C": "Yves Missi"
+        "C": "DeAndre Jordan"
       },
       "bench": {
         "PG": [
@@ -626,8 +626,7 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "AJ Johnson",
-          "Trey Kaufman-Renn"
+          "AJ Johnson"
         ],
         "PF": [
           "Trendon Watford",
@@ -635,8 +634,8 @@
           "Julian Reese"
         ],
         "C": [
+          "Yves Missi",
           "Derik Queen",
-          "DeAndre Jordan",
           "Malik Dia"
         ]
       }
