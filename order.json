@@ -857,7 +857,6 @@
     "PG": [
       "Dejounte Murray",
       "Collin Gillespie",
-      "__SPACER__",
       "Pat Spencer",
       "__SEPARATOR__"
     ],
@@ -865,21 +864,21 @@
       "Devin Booker",
       "Jordan Goodwin",
       "Jamaree Bouyea",
-      "__SEPARATOR__",
-      "Dillon Brooks"
+      "__SEPARATOR__"
     ],
     "SF": [
       "Ryan Dunn",
       "Luke Kennard",
       "__SPACER__",
       "__SEPARATOR__",
-      "Koa Peat"
+      "Dillon Brooks"
     ],
     "PF": [
       "Miles Bridges",
       "Rasheer Fleming",
       "Drew Timme",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Koa Peat"
     ],
     "C": [
       "Khaman Maluach",
