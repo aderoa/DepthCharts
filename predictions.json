@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:47:46.636Z",
+  "generated_at": "2026-12-27T01:47:50.296Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -290,12 +290,12 @@
         ],
         "SF": [
           "Ron Holland",
+          "Javonte Green",
           "Taurean Prince"
         ],
         "PF": [
           "Tolu Smith",
-          "Isaac Jones",
-          "Javonte Green"
+          "Isaac Jones"
         ],
         "C": [
           "Paul Reed",
