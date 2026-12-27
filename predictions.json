@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:08:35.593Z",
+  "generated_at": "2026-12-27T00:08:43.530Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -792,16 +792,16 @@
         ],
         "SG": [
           "Jordan Goodwin",
-          "Jamaree Bouyea",
-          "Dillon Brooks"
+          "Jamaree Bouyea"
         ],
         "SF": [
           "Luke Kennard",
-          "Koa Peat"
+          "Dillon Brooks"
         ],
         "PF": [
           "Rasheer Fleming",
-          "Drew Timme"
+          "Drew Timme",
+          "Koa Peat"
         ],
         "C": [
           "Oso Ighodaro",
