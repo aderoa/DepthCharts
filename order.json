@@ -319,21 +319,23 @@
     "SF": [
       "Duncan Robinson",
       "Ron Holland",
+      "__SPACER__",
       "__SEPARATOR__",
       "Taurean Prince"
     ],
     "PF": [
       "Ausar Thompson",
       "Javonte Green",
-      "Isaac Jones",
       "__SEPARATOR__",
       "John Collins"
     ],
     "C": [
       "Paul Reed",
-      "Tolu Smith",
+      "Isaac Jones",
       "Ugonna Onyenso",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Tolu Smith",
       "Jalen Duren"
     ]
   },
@@ -729,7 +731,9 @@
       "Mikal Bridges",
       "Jordan Clarkson",
       "Dalton Knecht",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Otega Oweh",
+      "Lajae Jones"
     ],
     "PF": [
       "Josh Hart",
