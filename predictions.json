@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:10:12.657Z",
+  "generated_at": "2026-12-27T00:34:00.487Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -206,7 +206,7 @@
       "starters": {
         "PG": "Cooper Flagg",
         "SG": "Caleb Martin",
-        "SF": "Naji Marshall",
+        "SF": "Zaccharie Risacher",
         "PF": "Morez Johnson",
         "C": "Daniel Gafford"
       },
@@ -222,7 +222,7 @@
           "Jett Howard"
         ],
         "SF": [
-          "Zaccharie Risacher",
+          "Naji Marshall",
           "Tarik Biberovic",
           "PJ Washington"
         ],
@@ -626,7 +626,8 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Bennedict Mathurin"
+          "Bennedict Mathurin",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
