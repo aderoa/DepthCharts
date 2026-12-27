@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:18:32.042Z",
+  "generated_at": "2026-12-27T19:04:09.302Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -15,12 +15,12 @@
           "CJ McCollum"
         ],
         "SG": [
-          "Corey Kispert",
           "Jalen Wilson",
-          "Aaron Wiggins"
+          "Corey Kispert"
         ],
         "SF": [
           "Dorian Finney-Smith",
+          "Aaron Wiggins",
           "Jalen Johnson"
         ],
         "PF": [
