@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:17:52.291Z",
+  "generated_at": "2026-12-27T21:18:02.306Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -662,12 +662,10 @@
         ],
         "SF": [
           "Jordan Clarkson",
-          "Dalton Knecht",
-          "Landry Shamet",
-          "Otega Oweh",
-          "Lajae Jones"
+          "Dalton Knecht"
         ],
         "PF": [
+          "Landry Shamet",
           "Pacome Dadiet",
           "Mohamed Diawara"
         ],
