@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:03:17.943Z",
+  "generated_at": "2026-12-27T21:17:40.919Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -409,18 +409,17 @@
     "LAC": {
       "starters": {
         "PG": "Keaton Wagler",
-        "SG": "Brandon Ingram",
+        "SG": "Max Strus",
         "SF": "Aaron Gordon",
         "PF": "Baba Miller",
         "C": "Yanic Konan Niederhauser"
       },
       "bench": {
         "PG": [
-          "Darius Garland",
-          "Jalen Pickett"
+          "Jalen Pickett",
+          "Darius Garland"
         ],
         "SG": [
-          "Max Strus",
           "Cam Christie",
           "Bradley Beal"
         ],
@@ -430,7 +429,8 @@
         ],
         "PF": [
           "Kobe Sanders",
-          "Nick Martinelli"
+          "Nick Martinelli",
+          "Brandon Ingram"
         ],
         "C": [
           "Brook Lopez",
