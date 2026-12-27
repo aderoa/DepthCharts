@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:04:21.138Z",
+  "generated_at": "2026-12-27T20:04:32.573Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -388,11 +388,11 @@
         ],
         "SG": [
           "Blake Wesley",
-          "Johnny Furphy",
           "Kobe Brown",
           "Quenton Jackson"
         ],
         "SF": [
+          "Johnny Furphy",
           "Ben Sheppard"
         ],
         "PF": [
