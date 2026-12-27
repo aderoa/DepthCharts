@@ -673,7 +673,6 @@
       "Herb Jones",
       "Terance Mann",
       "Jaron Pierre",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
@@ -687,8 +686,8 @@
       "Michael Porter",
       "Saddiq Bey",
       "AJ Johnson",
-      "__SEPARATOR__",
-      "Trey Kaufman-Renn"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Zion Williamson",
@@ -698,9 +697,9 @@
       "__SEPARATOR__"
     ],
     "C": [
+      "DeAndre Jordan",
       "Yves Missi",
       "Derik Queen",
-      "DeAndre Jordan",
       "Malik Dia",
       "__SEPARATOR__"
     ]
