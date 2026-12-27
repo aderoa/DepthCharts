@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:04:32.573Z",
+  "generated_at": "2026-12-27T20:05:33.970Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -681,8 +681,8 @@
       "starters": {
         "PG": "Bennett Stirtz",
         "SG": "Nique Clifford",
-        "SF": "Jared McCain",
-        "PF": "Kenrich Williams",
+        "SF": "Kenrich Williams",
+        "PF": "Micah Peavy",
         "C": "Aday Mara"
       },
       "bench": {
@@ -697,7 +697,7 @@
           "Ajay Mitchell"
         ],
         "SF": [
-          "Micah Peavy",
+          "Jared McCain",
           "Jalen Williams"
         ],
         "PF": [
