@@ -419,9 +419,9 @@
       "Tyrese Haliburton"
     ],
     "SG": [
-      "Aaron Nesmith",
       "Blake Wesley",
       "Kobe Brown",
+      "__SPACER__",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
@@ -433,16 +433,18 @@
       "Ben Sheppard"
     ],
     "PF": [
-      "Pascal Siakam",
       "Obi Toppin",
       "Jalen Slawson",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Aaron Nesmith"
     ],
     "C": [
       "Ivica Zubac",
       "Larry Nance Jr",
       "Jay Huff",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Pascal Siakam"
     ]
   },
   "LAC": {
