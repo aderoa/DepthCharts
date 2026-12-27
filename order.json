@@ -856,15 +856,15 @@
   "PHX": {
     "PG": [
       "Dejounte Murray",
-      "Jamaree Bouyea",
+      "Collin Gillespie",
+      "__SPACER__",
       "Pat Spencer",
-      "__SEPARATOR__",
-      "Collin Gillespie"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Devin Booker",
       "Jordan Goodwin",
-      "__SPACER__",
+      "Jamaree Bouyea",
       "__SEPARATOR__",
       "Dillon Brooks"
     ],
@@ -872,6 +872,7 @@
       "Ryan Dunn",
       "Luke Kennard",
       "__SPACER__",
+      "__SEPARATOR__",
       "Koa Peat"
     ],
     "PF": [
