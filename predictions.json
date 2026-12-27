@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:03:56.718Z",
+  "generated_at": "2026-12-27T18:04:02.729Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -123,7 +123,8 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley"
+          "Liam McNeeley",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Royce O'Neale",
@@ -989,21 +990,21 @@
       "bench": {
         "PG": [
           "Tre Johnson",
-          "Tre Mann",
-          "Jamir Watkins"
+          "Tre Mann"
         ],
         "SG": [
           "Carlton Carrington",
-          "Kyshawn George"
+          "Jamir Watkins"
         ],
         "SF": [
           "John Ukomadu",
           "Khris Middleton",
-          "Justin Champagnie"
+          "Kyshawn George"
         ],
         "PF": [
           "Will Riley",
-          "Anthony Gill"
+          "Anthony Gill",
+          "Justin Champagnie"
         ],
         "C": [
           "Deandre Ayton",
