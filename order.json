@@ -714,6 +714,7 @@
       "Jalen Brunson",
       "Tyler Kolek",
       "Jaden Akins",
+      "__SPACER__",
       "__SEPARATOR__",
       "Miles McBride"
     ],
@@ -721,20 +722,19 @@
       "OG Anunoby",
       "Jose Alvarado",
       "Tyler Nickel",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Mikal Bridges",
       "Jordan Clarkson",
-      "__SPACER__",
       "Dalton Knecht",
-      "__SEPARATOR__",
-      "Landry Shamet",
-      "Otega Oweh",
-      "Lajae Jones"
+      "__SEPARATOR__"
     ],
     "PF": [
       "Josh Hart",
+      "Landry Shamet",
+      "__SPACER__",
       "Pacome Dadiet",
       "__SPACER__",
       "__SEPARATOR__",
@@ -744,6 +744,7 @@
       "Karl-Anthony Towns",
       "James Wiseman",
       "Andre Drummond",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
