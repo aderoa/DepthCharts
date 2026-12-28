@@ -312,19 +312,20 @@
     ],
     "SG": [
       "Isaiah Joe",
-      "Kevin Huerter",
+      "__SPACER__",
       "Chaz Lanier",
       "__SEPARATOR__"
     ],
     "SF": [
       "Duncan Robinson",
-      "Ron Holland",
+      "Kevin Huerter",
       "__SPACER__",
       "__SEPARATOR__",
       "Taurean Prince"
     ],
     "PF": [
       "Ausar Thompson",
+      "Ron Holland",
       "Javonte Green",
       "__SEPARATOR__",
       "John Collins"
@@ -333,7 +334,6 @@
       "Paul Reed",
       "Isaac Jones",
       "Ugonna Onyenso",
-      "__SPACER__",
       "__SEPARATOR__",
       "Tolu Smith",
       "Jalen Duren"
