@@ -344,33 +344,38 @@
       "Stephen Curry",
       "Will Richard",
       "LJ Cryer",
+      "__SPACER__",
       "__SEPARATOR__",
       "De'Anthony Melton"
     ],
     "SG": [
       "Brandin Podziemski",
       "Gary Payton II",
-      "__SEPARATOR__",
       "Brandon Williams",
+      "__SPACER__",
+      "__SEPARATOR__",
       "Jimmy Butler"
     ],
     "SF": [
       "Yaxel Lendeborg",
-      "Georges Niang",
+      "Brandon Williams",
+      "Malevy Leons",
       "__SPACER__",
       "__SEPARATOR__",
       "Moses Moody"
     ],
     "PF": [
       "Gui Santos",
-      "Al Horford",
-      "Malevy Leons",
+      "Georges Niang",
+      "Graham Ike",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
       "Draymond Green",
+      "Al Horford",
       "Charles Bassey",
-      "Graham Ike",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kristaps Porzingis"
     ]
