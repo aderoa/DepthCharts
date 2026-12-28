@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:08:16.817Z",
+  "generated_at": "2026-12-28T02:08:26.324Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -412,7 +412,7 @@
         "SG": "Max Strus",
         "SF": "Kobe Sanders",
         "PF": "Aaron Gordon",
-        "C": "Yanic Konan Niederhauser"
+        "C": "Brook Lopez"
       },
       "bench": {
         "PG": [
@@ -434,7 +434,7 @@
           "Baba Miller"
         ],
         "C": [
-          "Brook Lopez",
+          "Yanic Konan Niederhauser",
           "Isaiah Jackson"
         ]
       }
