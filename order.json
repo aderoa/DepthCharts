@@ -614,24 +614,20 @@
       "Tyler Herro",
       "Kasparas Jakucionis",
       "Kam Jones",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Ryan Rollins",
       "Brayden Burries",
       "Caris LeVert",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Jaime Jaquez"
+      "__SEPARATOR__"
     ],
     "SF": [
       "AJ Green",
       "Ousmane Dieng",
-      "__SPACER__",
       "Cormac Ryan",
-      "Ousmane Dieng",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Jaime Jaquez"
     ],
     "PF": [
       "Pete Nance",
@@ -644,8 +640,6 @@
       "Kel'el Ware",
       "Jericho Sims",
       "Bogoljub Markovic",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Myles Turner"
     ]
