@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:17:47.765Z",
+  "generated_at": "2026-12-28T02:08:16.817Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -750,7 +750,7 @@
         "PG": "Tyrese Maxey",
         "SG": "VJ Edgecombe",
         "SF": "Jaylen Brown",
-        "PF": "Dean Wade",
+        "PF": "Dominick Barlow",
         "C": "Adem Bona"
       },
       "bench": {
@@ -772,7 +772,7 @@
           "Ariel Hukporti"
         ],
         "C": [
-          "Dominick Barlow",
+          "Dean Wade",
           "Tacko Fall",
           "Joel Embiid"
         ]
