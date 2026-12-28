@@ -161,30 +161,34 @@
       "Josh Giddey",
       "Tre Jones",
       "Jaylin Sellers",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Norman Powell",
       "Buddy Hield",
       "Dailyn Swain",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Isaac Okoro",
       "Noa Essengue",
       "Jordan Hawkins",
-      "__SEPARATOR__",
-      "Patrick Williams"
+      "Patrick Williams",
+      "__SEPARATOR__"
     ],
     "PF": [
       "Matas Buzelis",
       "Caleb Wilson",
-      "Leonard Miller",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
       "Nicolas Claxton",
       "Zach Collins",
+      "Leonard Miller",
       "Tobe Awaka",
       "__SEPARATOR__",
       "Jalen Smith"
@@ -849,7 +853,8 @@
       "Kentavious Caldwell-Pope",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "LeBron James"
+      "LeBron James",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
@@ -921,7 +926,8 @@
       "Gary Trent Jr",
       "Micah Potter",
       "__SEPARATOR__",
-      "Vit Krejci"
+      "Vit Krejci",
+      "Lajae Jones"
     ],
     "PF": [
       "Deni Avdija",
