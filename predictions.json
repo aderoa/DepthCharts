@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:03:54.392Z",
+  "generated_at": "2026-12-28T20:03:07.596Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -155,16 +155,16 @@
           "Dailyn Swain"
         ],
         "SF": [
+          "Patrick Williams",
           "Noa Essengue",
-          "Jordan Hawkins",
-          "Patrick Williams"
+          "Jordan Hawkins"
         ],
         "PF": [
-          "Caleb Wilson",
-          "Leonard Miller"
+          "Caleb Wilson"
         ],
         "C": [
           "Zach Collins",
+          "Leonard Miller",
           "Tobe Awaka",
           "Jalen Smith"
         ]
@@ -764,7 +764,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Jabari Walker",
@@ -833,7 +834,8 @@
         "SF": [
           "Gary Trent Jr",
           "Micah Potter",
-          "Vit Krejci"
+          "Vit Krejci",
+          "Lajae Jones"
         ],
         "PF": [
           "Sidy Cissoko"
