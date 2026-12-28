@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:35:34.937Z",
+  "generated_at": "2026-12-28T03:03:54.392Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -463,13 +463,13 @@
           "Cameron Carr"
         ],
         "PF": [
+          "Sandro Mamukelashvili",
           "Jarred Vanderbilt",
-          "Kevon Looney",
           "Arthur Kaluma"
         ],
         "C": [
-          "Sandro Mamukelashvili",
-          "Carson Cooper"
+          "Carson Cooper",
+          "Kevon Looney"
         ]
       }
     },
