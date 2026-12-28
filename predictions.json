@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:03:07.596Z",
+  "generated_at": "2026-12-28T20:03:11.288Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -156,11 +156,11 @@
         ],
         "SF": [
           "Patrick Williams",
-          "Noa Essengue",
           "Jordan Hawkins"
         ],
         "PF": [
-          "Caleb Wilson"
+          "Caleb Wilson",
+          "Noa Essengue"
         ],
         "C": [
           "Zach Collins",
