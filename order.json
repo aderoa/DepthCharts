@@ -645,14 +645,12 @@
     "PG": [
       "LaMelo Ball",
       "Zyon Pullin",
-      "__SPACER__",
       "__SEPARATOR__",
       "Bones Hyland"
     ],
     "SG": [
       "Ayo Dosunmu",
       "Isaiah Evans",
-      "__SPACER__",
       "__SEPARATOR__",
       "Donte DiVincenzo",
       "Anthony Edwards"
@@ -660,21 +658,18 @@
     "SF": [
       "Jaden McDaniels",
       "Cody Williams",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jaylen Clark",
       "Terrence Shannon"
     ],
     "PF": [
+      "Jonathan Kuminga",
       "Trey Lyles",
-      "Johni Broome",
-      "__SEPARATOR__",
-      "Jonathan Kuminga"
+      "__SEPARATOR__"
     ],
     "C": [
       "Rudy Gobert",
-      "__SPACER__",
+      "Johni Broome",
       "Rocco Zikarsky",
       "__SEPARATOR__",
       "Joan Beringer"
