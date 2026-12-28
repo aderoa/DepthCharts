@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:04:39.235Z",
+  "generated_at": "2026-12-28T20:48:08.363Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -561,14 +561,15 @@
         ],
         "SF": [
           "Nate Ament",
+          "Ousmane Dieng",
           "Cormac Ryan",
           "Ousmane Dieng"
         ],
         "PF": [
-          "Jericho Sims",
           "Kyle Kuzma"
         ],
         "C": [
+          "Jericho Sims",
           "Bogoljub Markovic",
           "Myles Turner"
         ]
