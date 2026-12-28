@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:39:41.271Z",
+  "generated_at": "2026-12-28T00:49:38.021Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -579,7 +579,7 @@
         "PG": "LaMelo Ball",
         "SG": "Ayo Dosunmu",
         "SF": "Jaden McDaniels",
-        "PF": "Trey Lyles",
+        "PF": "Jonathan Kuminga",
         "C": "Rudy Gobert"
       },
       "bench": {
@@ -594,14 +594,14 @@
         ],
         "SF": [
           "Cody Williams",
-          "Jaylen Clark",
           "Terrence Shannon"
         ],
         "PF": [
-          "Johni Broome",
-          "Jonathan Kuminga"
+          "Trey Lyles",
+          "Jaylen Clark"
         ],
         "C": [
+          "Johni Broome",
           "Rocco Zikarsky",
           "Joan Beringer"
         ]
