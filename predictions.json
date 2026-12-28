@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:11:45.387Z",
+  "generated_at": "2026-12-28T00:11:52.077Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -85,11 +85,11 @@
         ],
         "SG": [
           "Keon Ellis",
-          "Jordan Poole",
-          "Joshua Jefferson"
+          "Jordan Poole"
         ],
         "SF": [
           "Tyler Bilodeau",
+          "Joshua Jefferson",
           "Chaney Johnson"
         ],
         "PF": [
