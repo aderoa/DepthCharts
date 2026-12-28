@@ -834,6 +834,7 @@
     "PG": [
       "Tyrese Maxey",
       "Labaron Philon",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
@@ -850,16 +851,15 @@
       "LeBron James"
     ],
     "PF": [
-      "Dean Wade",
+      "Dominick Barlow",
       "Jabari Walker",
       "Justin Edwards",
-      "__SPACER__",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ],
     "C": [
       "Adem Bona",
-      "Dominick Barlow",
+      "Dean Wade",
       "Tacko Fall",
       "__SEPARATOR__",
       "Joel Embiid"
