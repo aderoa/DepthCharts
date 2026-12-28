@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:37:05.818Z",
+  "generated_at": "2026-12-28T00:37:09.952Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -377,7 +377,7 @@
         "PG": "Andrew Nembhard",
         "SG": "Kelly Oubre",
         "SF": "Jarace Walker",
-        "PF": "Jalen Slawson",
+        "PF": "Obi Toppin",
         "C": "Ivica Zubac"
       },
       "bench": {
@@ -392,11 +392,11 @@
           "Quenton Jackson"
         ],
         "SF": [
-          "Obi Toppin",
           "Johnny Furphy",
           "Ben Sheppard"
         ],
         "PF": [
+          "Jalen Slawson",
           "Larry Nance Jr",
           "Aaron Nesmith"
         ],
