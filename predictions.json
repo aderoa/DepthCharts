@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:11:07.420Z",
+  "generated_at": "2026-12-28T00:11:14.103Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -551,16 +551,16 @@
       },
       "bench": {
         "PG": [
-          "Kasparas Jakucionis"
+          "Kasparas Jakucionis",
+          "Kam Jones"
         ],
         "SG": [
           "Brayden Burries",
-          "Kam Jones",
+          "Caris LeVert",
           "Jaime Jaquez"
         ],
         "SF": [
           "Nate Ament",
-          "Caris LeVert",
           "Cormac Ryan",
           "Ousmane Dieng"
         ],
