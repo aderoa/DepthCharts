@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:12:15.801Z",
+  "generated_at": "2026-12-28T00:35:07.369Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -410,8 +410,8 @@
       "starters": {
         "PG": "Keaton Wagler",
         "SG": "Max Strus",
-        "SF": "Aaron Gordon",
-        "PF": "Baba Miller",
+        "SF": "Kobe Sanders",
+        "PF": "Aaron Gordon",
         "C": "Yanic Konan Niederhauser"
       },
       "bench": {
@@ -425,10 +425,10 @@
           "Bradley Beal"
         ],
         "SF": [
-          "Kobe Sanders",
           "Jordan Miller"
         ],
         "PF": [
+          "Baba Miller",
           "Zeke Nnaji",
           "Nick Martinelli",
           "Brandon Ingram"
@@ -662,7 +662,9 @@
         ],
         "SF": [
           "Landry Shamet",
-          "Tyler Nickel"
+          "Tyler Nickel",
+          "Otega Oweh",
+          "Lajae Jones"
         ],
         "PF": [
           "Pacome Dadiet",
