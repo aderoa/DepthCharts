@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:37:14.581Z",
+  "generated_at": "2026-12-28T00:37:17.269Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -397,11 +397,11 @@
         ],
         "PF": [
           "Jalen Slawson",
-          "Larry Nance Jr",
           "Aaron Nesmith"
         ],
         "C": [
           "Jay Huff",
+          "Larry Nance Jr",
           "Pascal Siakam"
         ]
       }
