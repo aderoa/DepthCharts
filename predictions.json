@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:41:54.664Z",
+  "generated_at": "2026-12-29T02:42:14.585Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -833,14 +833,13 @@
         "SF": [
           "Gary Trent Jr",
           "Micah Potter",
-          "Vit Krejci",
-          "Lajae Jones"
+          "Vit Krejci"
         ],
         "PF": [
-          "Sidy Cissoko"
+          "Sidy Cissoko",
+          "Yang Hansen"
         ],
         "C": [
-          "Yang Hansen",
           "Robert Williams",
           "Branden Carlson"
         ]
