@@ -1009,13 +1009,15 @@
       "Trae Young",
       "Tre Johnson",
       "Tre Mann",
-      "Jamir Watkins"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "SG": [
       "Kyshawn George",
       "Moses Moody",
       "Carlton Carrington",
-      "__SPACER__"
+      "__SPACER__",
+      "Jamir Watkins"
     ],
     "SF": [
       "AJ Dybantsa",
@@ -1039,6 +1041,7 @@
     ]
   },
   "__INJURED__": [
+    "Jamir Watkins",
     "Kristaps Porzingis"
   ]
 }
