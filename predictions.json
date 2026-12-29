@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:41:41.861Z",
+  "generated_at": "2026-12-29T02:41:45.168Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -686,10 +686,10 @@
       },
       "bench": {
         "PG": [
+          "Nikola Topic",
           "Cason Wallace"
         ],
         "SG": [
-          "Nikola Topic",
           "Nique Clifford",
           "Brooks Barnhizer",
           "Ajay Mitchell"
