@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:42:14.585Z",
+  "generated_at": "2026-12-29T02:42:43.214Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -930,13 +930,12 @@
           "Scottie Barnes"
         ],
         "SF": [
+          "Allen Graves",
           "Malachi Smith",
           "Kawhi Leonard"
         ],
         "PF": [
-          "Allen Graves",
-          "Kyle Anderson",
-          "Jamison Battle"
+          "Kyle Anderson"
         ],
         "C": [
           "Nate Bittle",
