@@ -423,7 +423,6 @@
       "Kelly Oubre",
       "Blake Wesley",
       "Kobe Brown",
-      "__SPACER__",
       "__SEPARATOR__",
       "Quenton Jackson"
     ],
@@ -435,10 +434,11 @@
       "Ben Sheppard"
     ],
     "PF": [
+      "Pascal Siakam",
       "Obi Toppin",
       "Jalen Slawson",
-      "__SEPARATOR__",
-      "Pascal Siakam"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
       "Ivica Zubac",
