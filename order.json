@@ -759,35 +759,37 @@
     "PG": [
       "Bennett Stirtz",
       "Nikola Topic",
-      "__SEPARATOR__",
       "Shai Gilgeous-Alexander",
+      "__SEPARATOR__",
       "Cason Wallace"
     ],
     "SG": [
       "Nique Clifford",
       "Brooks Barnhizer",
-      "__SEPARATOR__",
       "Alex Caruso",
+      "__SEPARATOR__",
       "Ajay Mitchell"
     ],
     "SF": [
       "Kenrich Williams",
       "Jared McCain",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jalen Williams"
     ],
     "PF": [
       "Micah Peavy",
       "Josh Dix",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jaylin Williams",
       "Chet Holmgren"
     ],
     "C": [
+      "Isaiah Hartenstein",
       "Aday Mara",
       "__SPACER__",
       "__SEPARATOR__",
-      "Isaiah Hartenstein",
       "Thomas Sorber"
     ]
   },
