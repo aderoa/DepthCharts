@@ -852,7 +852,8 @@
       "Rayan Rupert",
       "__SPACER__",
       "__SEPARATOR__",
-      "LeBron James"
+      "LeBron James",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
@@ -905,15 +906,13 @@
   },
   "POR": {
     "PG": [
-      "Ja Morant",
+      "Damian Lillard",
       "Scoot Henderson",
       "John Tonje",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Damian Lillard"
+      "__SEPARATOR__"
     ],
     "SG": [
-      "Toumani Camara",
+      "Ja Morant",
       "Jrue Holiday",
       "Chris Youngblood",
       "__SPACER__",
@@ -921,13 +920,13 @@
       "Shaedon Sharpe"
     ],
     "SF": [
+      "Toumani Camara",
       "Jayson Kent",
       "Gary Trent Jr",
       "Micah Potter",
       "__SPACER__",
       "__SEPARATOR__",
-      "Vit Krejci",
-      "Lajae Jones"
+      "Vit Krejci"
     ],
     "PF": [
       "Deni Avdija",
@@ -939,8 +938,8 @@
     "C": [
       "Donovan Clingan",
       "Robert Williams",
-      "__SPACER__",
       "Branden Carlson",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
