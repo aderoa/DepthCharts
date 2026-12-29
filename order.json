@@ -759,6 +759,7 @@
     "PG": [
       "Shai Gilgeous-Alexander",
       "Nikola Topic",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cason Wallace"
     ],
@@ -780,16 +781,15 @@
       "Kenrich Williams",
       "Micah Peavy",
       "Josh Dix",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Jaylin Williams",
-      "Chet Holmgren"
+      "Jaylin Williams"
     ],
     "C": [
       "Isaiah Hartenstein",
       "Aday Mara",
       "__SPACER__",
       "__SEPARATOR__",
+      "Chet Holmgren",
       "Thomas Sorber"
     ]
   },
