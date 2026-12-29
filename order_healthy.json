@@ -1,0 +1,1045 @@
+{
+  "ATL": {
+    "PG": [
+      "CJ McCollum",
+      "Corey Kispert",
+      "Kingston Flemings",
+      "RayJ Dennis",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Nickeil Alexander-Walker",
+      "Aaron Wiggins",
+      "Jalen Wilson",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jalen Johnson",
+      "Dyson Daniels",
+      "Dorian Finney-Smith",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Luguentz Dort",
+      "Asa Newell",
+      "Mouhamed Gueye",
+      "Zuby Ejiofor",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Onyeka Okongwu",
+      "Jock Landale",
+      "Henri Veesaar",
+      "Rafael Castro",
+      "__SEPARATOR__"
+    ]
+  },
+  "BOS": {
+    "PG": [
+      "Derrick White",
+      "Payton Pritchard",
+      "Mike Conley",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Paul George",
+      "Sam Hauser",
+      "Ron Harper Jr",
+      "Devin Carter",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jayson Tatum",
+      "Baylor Scheierman",
+      "Dillon Mitchell",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Jordan Walsh",
+      "Hugo Gonzalez",
+      "Chris Cenac",
+      "Amari Williams",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Neemias Queta",
+      "Mitchell Robinson",
+      "Luka Garza",
+      "__SEPARATOR__"
+    ]
+  },
+  "BKN": {
+    "PG": [
+      "Nolan Traore",
+      "Mikel Brown",
+      "Egor Demin",
+      "Ben Saraf",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Danny Wolf",
+      "Keon Ellis",
+      "Jordan Poole",
+      "Drake Powell",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Trey Murphy",
+      "Tyler Bilodeau",
+      "Joshua Jefferson",
+      "Chaney Johnson",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Julius Randle",
+      "Grant Nelson",
+      "Josh Minott",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Day'Ron Sharpe",
+      "Noah Clowney",
+      "Moritz Wagner",
+      "__SEPARATOR__"
+    ]
+  },
+  "CHA": {
+    "PG": [
+      "Coby White",
+      "Dennis Schroeder",
+      "Christian Anderson",
+      "Kylan Boswell",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Kon Knueppel",
+      "Grayson Allen",
+      "Sion James",
+      "Michael Ajayi",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Brandon Miller",
+      "Tidjane Salaun",
+      "Liam McNeeley",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Naz Reid",
+      "Grant Williams",
+      "Royce O'Neale",
+      "PJ Hall",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Moussa Diabate",
+      "Ryan Kalkbrenner",
+      "Hannes Steinbach",
+      "__SEPARATOR__"
+    ]
+  },
+  "CHI": {
+    "PG": [
+      "Josh Giddey",
+      "Tre Jones",
+      "Jaylin Sellers",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Norman Powell",
+      "Buddy Hield",
+      "Dailyn Swain",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Isaac Okoro",
+      "Patrick Williams",
+      "Jordan Hawkins",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Matas Buzelis",
+      "Noa Essengue",
+      "Leonard Miller",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Nicolas Claxton",
+      "Jalen Smith",
+      "Caleb Wilson",
+      "Zach Collins",
+      "Tobe Awaka",
+      "__SEPARATOR__"
+    ]
+  },
+  "CLE": {
+    "PG": [
+      "Donovan Mitchell",
+      "Craig Porter",
+      "Zack Austin",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "James Harden",
+      "Tyrese Proctor",
+      "Mario Hezonja",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jaylon Tyson",
+      "Sam Merrill",
+      "Meleek Thomas",
+      "Norchad Omier",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Evan Mobley",
+      "Peyton Watson",
+      "Nae'Qwan Tomlin",
+      "Ernest Udeh",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Jarrett Allen",
+      "Thomas Bryant",
+      "Khalifa Diop",
+      "__SEPARATOR__"
+    ]
+  },
+  "DAL": {
+    "PG": [
+      "Kyrie Irving",
+      "Cooper Flagg",
+      "Sergio De Larrea",
+      "Marcus Sasser",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Caleb Martin",
+      "Max Christie",
+      "Walter Clayton",
+      "Jett Howard",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "PJ Washington",
+      "Zaccharie Risacher",
+      "Naji Marshall",
+      "Tarik Biberovic",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Morez Johnson",
+      "Santiago Aldama",
+      "Tobi Lawal",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Dereck Lively",
+      "Daniel Gafford",
+      "Moussa Cisse",
+      "__SEPARATOR__"
+    ]
+  },
+  "DEN": {
+    "PG": [
+      "Jamal Murray",
+      "Ryan Nembhard",
+      "Tyus Jones",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Christian Braun",
+      "Kris Dunn",
+      "DeMar DeRozan",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Cameron Johnson",
+      "Julian Strawther",
+      "Spencer Jones",
+      "Alpha Diallo",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Rui Hachimura",
+      "Derrick Jones",
+      "Bryce Hopkins",
+      "Cam Whitmore",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Nikola Jokic",
+      "Marvin Bagley",
+      "DaRon Holmes",
+      "Trevon Brazile",
+      "__SEPARATOR__"
+    ]
+  },
+  "DET": {
+    "PG": [
+      "Cade Cunningham",
+      "Daniss Jenkins",
+      "Ebuka Okorie",
+      "Elijah Harkless",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Isaiah Joe",
+      "Taurean Prince",
+      "Chaz Lanier",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "John Collins",
+      "Duncan Robinson",
+      "Kevin Huerter",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Ausar Thompson",
+      "Ron Holland",
+      "Javonte Green",
+      "Tolu Smith",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Jalen Duren",
+      "Paul Reed",
+      "Isaac Jones",
+      "Ugonna Onyenso",
+      "__SEPARATOR__"
+    ]
+  },
+  "GSW": {
+    "PG": [
+      "Stephen Curry",
+      "Will Richard",
+      "LJ Cryer",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Brandin Podziemski",
+      "De'Anthony Melton",
+      "Brandon Williams",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jimmy Butler",
+      "Yaxel Lendeborg",
+      "Gary Payton II",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Gui Santos",
+      "Georges Niang",
+      "Malevy Leons",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Anthony Davis",
+      "Al Horford",
+      "Charles Bassey",
+      "Graham Ike",
+      "__SEPARATOR__"
+    ]
+  },
+  "HOU": {
+    "PG": [
+      "Fred VanVleet",
+      "Reed Sheppard",
+      "Bruce Thornton",
+      "Quadir Copeland",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Amen Thompson",
+      "Marcus Smart",
+      "Isaiah Crawford",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Kevin Durant",
+      "Bogdan Bogdanovic",
+      "Jae'Sean Tate",
+      "Julian Phillips",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Jabari Smith",
+      "Tari Eason",
+      "Oscar Tshiebwe",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Alperen Sengun",
+      "Steven Adams",
+      "Clint Capela",
+      "__SEPARATOR__"
+    ]
+  },
+  "IND": {
+    "PG": [
+      "Tyrese Haliburton",
+      "Andrew Nembhard",
+      "TJ McConnell",
+      "Braden Smith",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Kelly Oubre",
+      "Quenton Jackson",
+      "Blake Wesley",
+      "Kobe Brown",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Aaron Nesmith",
+      "Johnny Furphy",
+      "Jarace Walker",
+      "Ben Sheppard",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Pascal Siakam",
+      "Obi Toppin",
+      "Jalen Slawson",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Ivica Zubac",
+      "Jay Huff",
+      "Larry Nance Jr",
+      "__SEPARATOR__"
+    ]
+  },
+  "LAC": {
+    "PG": [
+      "Darius Garland",
+      "Keaton Wagler",
+      "Jalen Pickett",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Bradley Beal",
+      "Kobe Sanders",
+      "Max Strus",
+      "Cam Christie",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Brandon Ingram",
+      "Jordan Miller",
+      "Gradey Dick",
+      "Nick Martinelli",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Aaron Gordon",
+      "Baba Miller",
+      "Zeke Nnaji",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Brook Lopez",
+      "Yanic Konan Niederhauser",
+      "Isaiah Jackson",
+      "__SEPARATOR__"
+    ]
+  },
+  "LAL": {
+    "PG": [
+      "Luka Doncic",
+      "Austin Reaves",
+      "Collin Sexton",
+      "Jaden Hardy",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Quentin Grimes",
+      "Ziaire Williams",
+      "Bronny James",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Matisse Thybulle",
+      "Adou Thiero",
+      "Cameron Carr",
+      "Chris Manon",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Jake LaRavia",
+      "Sandro Mamukelashvili",
+      "Jarred Vanderbilt",
+      "Arthur Kaluma",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Walker Kessler",
+      "Carson Cooper",
+      "Kevon Looney",
+      "__SEPARATOR__"
+    ]
+  },
+  "MEM": {
+    "PG": [
+      "Ty Jerome",
+      "Cam Spencer",
+      "Javon Small",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Cedric Coward",
+      "Scotty Pippen Jr",
+      "Richie Saunders",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "GG Jackson",
+      "Jaylen Wells",
+      "Jahmai Mashack",
+      "Olivier-Maxence Prosper",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Cameron Boozer",
+      "Taylor Hendricks",
+      "Jerami Grant",
+      "Kris Murray",
+      "Karim Lopez",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Zach Edey",
+      "Isaiah Stewart",
+      "Lawson Lovering",
+      "Quinten Post",
+      "__SEPARATOR__"
+    ]
+  },
+  "MIA": {
+    "PG": [
+      "Davion Mitchell",
+      "Dru Smith",
+      "Tre Donaldson",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Klay Thompson",
+      "Ryan Conwell",
+      "Tim Hardaway Jr",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Pelle Larsson",
+      "Andrew Wiggins",
+      "Myron Gardner",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Giannis Antetokounmpo",
+      "Nikola Jovic",
+      "Simone Fontecchio",
+      "Keshad Johnson",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Bam Adebayo",
+      "Bobby Portis",
+      "Nick Richards",
+      "Vladislav Goldin",
+      "__SEPARATOR__"
+    ]
+  },
+  "MIL": {
+    "PG": [
+      "Brayden Burries",
+      "Kasparas Jakucionis",
+      "Kam Jones",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Tyler Herro",
+      "Ryan Rollins",
+      "Caris LeVert",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jaime Jaquez",
+      "AJ Green",
+      "Ousmane Dieng",
+      "Cormac Ryan",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Kyle Kuzma",
+      "Pete Nance",
+      "Nate Ament",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Kel'el Ware",
+      "Myles Turner",
+      "Jericho Sims",
+      "Bogoljub Markovic",
+      "__SEPARATOR__"
+    ]
+  },
+  "MIN": {
+    "PG": [
+      "LaMelo Ball",
+      "Bones Hyland",
+      "Zyon Pullin",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Anthony Edwards",
+      "Ayo Dosunmu",
+      "Donte DiVincenzo",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jaden McDaniels",
+      "Terrence Shannon",
+      "Isaiah Evans",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Jonathan Kuminga",
+      "Cody Williams",
+      "Trey Lyles",
+      "Jaylen Clark",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Rudy Gobert",
+      "Joan Beringer",
+      "Johni Broome",
+      "Rocco Zikarsky",
+      "__SEPARATOR__"
+    ]
+  },
+  "NOP": {
+    "PG": [
+      "Jeremiah Fears",
+      "Bryce McGowens",
+      "Terance Mann",
+      "Jaron Pierre",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Jalen Green",
+      "Herb Jones",
+      "AJ Johnson",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Michael Porter",
+      "Saddiq Bey",
+      "Bennedict Mathurin",
+      "__SEPARATOR__",
+      "Trey Kaufman-Renn"
+    ],
+    "PF": [
+      "Zion Williamson",
+      "Trendon Watford",
+      "Karlo Matkovic",
+      "Julian Reese",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "DeAndre Jordan",
+      "Derik Queen",
+      "Yves Missi",
+      "Malik Dia",
+      "__SEPARATOR__"
+    ]
+  },
+  "NYK": {
+    "PG": [
+      "Jalen Brunson",
+      "Miles McBride",
+      "Jose Alvarado",
+      "Jaden Akins",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "OG Anunoby",
+      "Jordan Clarkson",
+      "Tyler Kolek",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Mikal Bridges",
+      "Landry Shamet",
+      "Tyler Nickel",
+      "Otega Oweh",
+      "__SEPARATOR__",
+      "Lajae Jones"
+    ],
+    "PF": [
+      "Josh Hart",
+      "Pacome Dadiet",
+      "Dalton Knecht",
+      "Mohamed Diawara",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Karl-Anthony Towns",
+      "James Wiseman",
+      "Andre Drummond",
+      "__SEPARATOR__"
+    ]
+  },
+  "OKC": {
+    "PG": [
+      "Shai Gilgeous-Alexander",
+      "Cason Wallace",
+      "Nikola Topic",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Ajay Mitchell",
+      "Bennett Stirtz",
+      "Nique Clifford",
+      "Brooks Barnhizer",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Jalen Williams",
+      "Alex Caruso",
+      "Jared McCain",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Jaylin Williams",
+      "Kenrich Williams",
+      "Micah Peavy",
+      "Josh Dix",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Chet Holmgren",
+      "Isaiah Hartenstein",
+      "Aday Mara",
+      "Thomas Sorber",
+      "__SEPARATOR__"
+    ]
+  },
+  "ORL": {
+    "PG": [
+      "Jalen Suggs",
+      "Anthony Black",
+      "Noah Penda",
+      "Alex Morales",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Franz Wagner",
+      "Desmond Bane",
+      "Jevon Carter",
+      "Jase Richardson",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Tristan Da Silva",
+      "Kevin Porter",
+      "Jonathan Isaac",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Paolo Banchero",
+      "Wendell Carter Jr",
+      "Jamal Cain",
+      "__SEPARATOR__",
+      "__SPACER__"
+    ],
+    "C": [
+      "Nikola Vucevic",
+      "Goga Bitadze",
+      "Colin Castleton",
+      "Izaiyah Nelson",
+      "__SEPARATOR__"
+    ]
+  },
+  "PHI": {
+    "PG": [
+      "Tyrese Maxey",
+      "Labaron Philon",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "VJ Edgecombe",
+      "Anfernee Simons",
+      "Caleb Love",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "LeBron James",
+      "Jaylen Brown",
+      "Kentavious Caldwell-Pope",
+      "Rayan Rupert",
+      "__SEPARATOR__",
+      "Vsevolod Ishchenko"
+    ],
+    "PF": [
+      "Dominick Barlow",
+      "Jabari Walker",
+      "Justin Edwards",
+      "Ariel Hukporti",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Joel Embiid",
+      "Adem Bona",
+      "Dean Wade",
+      "Tacko Fall",
+      "__SEPARATOR__"
+    ]
+  },
+  "PHX": {
+    "PG": [
+      "Dejounte Murray",
+      "Collin Gillespie",
+      "Pat Spencer",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Devin Booker",
+      "Jordan Goodwin",
+      "Jamaree Bouyea",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Dillon Brooks",
+      "Ryan Dunn",
+      "Luke Kennard",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Miles Bridges",
+      "Rasheer Fleming",
+      "Drew Timme",
+      "Koa Peat",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Mark Williams",
+      "Khaman Maluach",
+      "Oso Ighodaro",
+      "Duop Reath",
+      "__SEPARATOR__"
+    ]
+  },
+  "POR": {
+    "PG": [
+      "Damian Lillard",
+      "Ja Morant",
+      "Scoot Henderson",
+      "John Tonje",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Shaedon Sharpe",
+      "Toumani Camara",
+      "Jrue Holiday",
+      "Chris Youngblood",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Vit Krejci",
+      "Jayson Kent",
+      "Gary Trent Jr",
+      "Micah Potter",
+      "__SEPARATOR__",
+      "Lajae Jones"
+    ],
+    "PF": [
+      "Deni Avdija",
+      "Sidy Cissoko",
+      "Yang Hansen",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Donovan Clingan",
+      "Robert Williams",
+      "Branden Carlson",
+      "__SEPARATOR__"
+    ]
+  },
+  "SAC": {
+    "PG": [
+      "Ben Simmons",
+      "Darius Acuff",
+      "Gabe Vincent",
+      "Sean Pedulla",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Zach LaVine",
+      "Emanuel Sharp",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "De'Andre Hunter",
+      "Malik Monk",
+      "Leaky Black",
+      "Alex Karaban",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Keegan Murray",
+      "Precious Achiuwa",
+      "Daeqwon Plowden",
+      "Dylan Cardwell",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Domantas Sabonis",
+      "Maxime Raynaud",
+      "Jonathan Mogbo",
+      "__SEPARATOR__"
+    ]
+  },
+  "SAS": {
+    "PG": [
+      "De'Aaron Fox",
+      "Stephon Castle",
+      "Ja'Kobi Gillespie",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Dylan Harper",
+      "Harrison Barnes",
+      "Jordan McLaughlin",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Devin Vassell",
+      "Tobias Harris",
+      "Keldon Johnson",
+      "David Jones",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Julian Champagnie",
+      "Carter Bryant",
+      "Jayden Quaintance",
+      "Maliq Brown",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Victor Wembanyama",
+      "Luke Kornet",
+      "Tarris Reed",
+      "__SEPARATOR__"
+    ]
+  },
+  "TOR": {
+    "PG": [
+      "Immanuel Quickley",
+      "Jamal Shead",
+      "Jaden Bradley",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Ja'Kobe Walter",
+      "Alijah Martin",
+      "Tyreke Key",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Kawhi Leonard",
+      "RJ Barrett",
+      "Allen Graves",
+      "Malachi Smith",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Scottie Barnes",
+      "Collin Murray-Boyles",
+      "Jamison Battle",
+      "Kyle Anderson",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Jakob Poeltl",
+      "Trayce Jackson-Davis",
+      "Nate Bittle",
+      "__SEPARATOR__"
+    ]
+  },
+  "UTA": {
+    "PG": [
+      "Keyonte George",
+      "Isaiah Collier",
+      "Chucky Hepburn",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Ace Bailey",
+      "Cam Thomas",
+      "Darryn Peterson",
+      "Harrison Ingram",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Sviatoslav Mykhailiuk",
+      "Brice Sensabaugh",
+      "Kyle Filipowski",
+      "Josh Green",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Lauri Markkanen",
+      "Josh Okogie",
+      "Mo Bamba",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Jaren Jackson Jr",
+      "Jusuf Nurkic",
+      "Jaxson Hayes",
+      "Jonas Aidoo",
+      "__SEPARATOR__"
+    ]
+  },
+  "WAS": {
+    "PG": [
+      "Trae Young",
+      "Tre Johnson",
+      "Tre Mann",
+      "Jamir Watkins",
+      "__SEPARATOR__"
+    ],
+    "SG": [
+      "Moses Moody",
+      "Carlton Carrington",
+      "John Ukomadu",
+      "__SEPARATOR__"
+    ],
+    "SF": [
+      "Kyshawn George",
+      "AJ Dybantsa",
+      "Khris Middleton",
+      "__SEPARATOR__"
+    ],
+    "PF": [
+      "Draymond Green",
+      "Justin Champagnie",
+      "Will Riley",
+      "Bilal Coulibaly",
+      "Anthony Gill",
+      "__SEPARATOR__"
+    ],
+    "C": [
+      "Kristaps Porzingis",
+      "Alex Sarr",
+      "Deandre Ayton",
+      "Tristan Vukcevic",
+      "Felix Okpara",
+      "__SEPARATOR__"
+    ]
+  }
+}
