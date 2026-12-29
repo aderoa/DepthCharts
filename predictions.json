@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:42:58.908Z",
+  "generated_at": "2026-12-29T02:43:04.339Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -926,8 +926,7 @@
         ],
         "SG": [
           "Alijah Martin",
-          "Tyreke Key",
-          "Scottie Barnes"
+          "Tyreke Key"
         ],
         "SF": [
           "Allen Graves",
@@ -936,7 +935,8 @@
         ],
         "PF": [
           "Jamison Battle",
-          "Kyle Anderson"
+          "Kyle Anderson",
+          "Scottie Barnes"
         ],
         "C": [
           "Nate Bittle",
