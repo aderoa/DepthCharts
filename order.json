@@ -1086,28 +1086,31 @@
       "Trae Young",
       "Tre Johnson",
       "Tre Mann",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Jamir Watkins"
     ],
     "SG": [
       "Carlton Carrington",
       "Bilal Coulibaly",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Jamir Watkins"
+      "Moses Moody"
     ],
     "SF": [
       "AJ Dybantsa",
-      "__SPACER__",
       "John Ukomadu",
       "Khris Middleton",
       "__SEPARATOR__",
       "Kyshawn George"
     ],
     "PF": [
-      "Anthony Davis",
       "Will Riley",
       "Anthony Gill",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Justin Champagnie"
+      "Justin Champagnie",
+      "Draymond Green",
+      "Kristaps Porzingis"
     ],
     "C": [
       "Alex Sarr",
