@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:29:12.035Z",
+  "generated_at": "2026-12-29T18:28:17.107Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -310,31 +310,29 @@
         "SG": "Brandin Podziemski",
         "SF": "Yaxel Lendeborg",
         "PF": "Gui Santos",
-        "C": "Charles Bassey"
+        "C": "Anthony Davis"
       },
       "bench": {
         "PG": [
           "LJ Cryer",
-          "Stephen Curry",
-          "De'Anthony Melton"
+          "Stephen Curry"
         ],
         "SG": [
           "Brandon Williams",
-          "Jimmy Butler"
+          "De'Anthony Melton"
         ],
         "SF": [
           "Gary Payton II",
-          "Moses Moody"
+          "Jimmy Butler"
         ],
         "PF": [
           "Georges Niang",
-          "Malevy Leons",
-          "Draymond Green"
+          "Malevy Leons"
         ],
         "C": [
+          "Charles Bassey",
           "Graham Ike",
-          "Al Horford",
-          "Kristaps Porzingis"
+          "Al Horford"
         ]
       }
     },
