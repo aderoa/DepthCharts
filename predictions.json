@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:28:17.107Z",
+  "generated_at": "2026-12-29T18:28:23.612Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -982,17 +982,18 @@
         "PG": "Trae Young",
         "SG": "Carlton Carrington",
         "SF": "AJ Dybantsa",
-        "PF": "Anthony Davis",
+        "PF": "Will Riley",
         "C": "Alex Sarr"
       },
       "bench": {
         "PG": [
           "Tre Johnson",
-          "Tre Mann"
+          "Tre Mann",
+          "Jamir Watkins"
         ],
         "SG": [
           "Bilal Coulibaly",
-          "Jamir Watkins"
+          "Moses Moody"
         ],
         "SF": [
           "John Ukomadu",
@@ -1000,14 +1001,15 @@
           "Kyshawn George"
         ],
         "PF": [
-          "Will Riley",
           "Anthony Gill",
-          "Justin Champagnie"
+          "Justin Champagnie",
+          "Draymond Green"
         ],
         "C": [
           "Deandre Ayton",
           "Felix Okpara",
-          "Tristan Vukcevic"
+          "Tristan Vukcevic",
+          "Kristaps Porzingis"
         ]
       }
     }
