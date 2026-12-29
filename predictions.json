@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T04:19:20.388Z",
+  "generated_at": "2026-12-29T17:29:08.734Z",
   "teams": {
     "ATL": {
       "starters": {
-        "PG": "Kingston Flemings",
+        "PG": "CJ McCollum",
         "SG": "Nickeil Alexander-Walker",
         "SF": "Dyson Daniels",
         "PF": "Luguentz Dort",
@@ -11,16 +11,16 @@
       },
       "bench": {
         "PG": [
+          "Kingston Flemings",
           "RayJ Dennis",
-          "CJ McCollum"
+          "Corey Kispert"
         ],
         "SG": [
           "Jalen Wilson",
-          "Corey Kispert"
+          "Aaron Wiggins"
         ],
         "SF": [
           "Dorian Finney-Smith",
-          "Aaron Wiggins",
           "Jalen Johnson"
         ],
         "PF": [
