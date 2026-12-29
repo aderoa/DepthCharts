@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:40:17.248Z",
+  "generated_at": "2026-12-29T02:40:35.345Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -374,8 +374,8 @@
     "IND": {
       "starters": {
         "PG": "Andrew Nembhard",
-        "SG": "Blake Wesley",
-        "SF": "Kelly Oubre",
+        "SG": "Kelly Oubre",
+        "SF": "Aaron Nesmith",
         "PF": "Obi Toppin",
         "C": "Ivica Zubac"
       },
@@ -386,6 +386,7 @@
           "Tyrese Haliburton"
         ],
         "SG": [
+          "Blake Wesley",
           "Kobe Brown",
           "Quenton Jackson"
         ],
@@ -395,8 +396,7 @@
           "Ben Sheppard"
         ],
         "PF": [
-          "Jalen Slawson",
-          "Aaron Nesmith"
+          "Jalen Slawson"
         ],
         "C": [
           "Jay Huff",
