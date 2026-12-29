@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T23:05:26.766Z",
+  "generated_at": "2026-12-29T23:45:02.407Z",
   "teams": {
     "ATL": {
       "starters": {
-        "PG": "CJ McCollum",
+        "PG": "Kingston Flemings",
         "SG": "Nickeil Alexander-Walker",
         "SF": "Dyson Daniels",
         "PF": "Luguentz Dort",
@@ -11,7 +11,7 @@
       },
       "bench": {
         "PG": [
-          "Kingston Flemings",
+          "CJ McCollum",
           "RayJ Dennis",
           "Aaron Wiggins"
         ],
@@ -831,7 +831,8 @@
         "SF": [
           "Gary Trent Jr",
           "Micah Potter",
-          "Vit Krejci"
+          "Vit Krejci",
+          "Lajae Jones"
         ],
         "PF": [
           "Sidy Cissoko",
