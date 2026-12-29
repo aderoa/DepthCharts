@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- BUILD 2026-12-29a · ?healthy is a second 2026-27 chart with nobody injured: its own file (order_healthy.json), its own copy in this browser, no injury row, no predictions.json. Without ?healthy nothing changes. || 2026-12-21a · the red injury line is in every column of the season being played, with a drop zone where nobody is under it, so a Questionable player can always be moved to the injury row. || 2026-11-30a · no admin word in the page: ?admin opens the editor only when the GitHub token saved in this browser can push to the repo (checkAdmin). || 2026-11-06a · the 2026-27 Presto export (Copy 2026-27 Teams / A-K / L-Z, generateFutureYearExportHTML) honours the red line for Questionable: placed below it on the admin board, he exports in the injury row; above it, in the healthy rows. It used to ignore the separator and put every Questionable player in the healthy rows. || 2026-10-29a · 10-DAY contracts take the non-guaranteed yellow (#e0e000) instead of the two-way purple, on every board and every export; no 2W badge for them. Placement below the line is unchanged. || 2026-10-27b · the ?admin editor reads /api/sheet with nocache, so a contract typed into the sheet shows on the next load instead of up to five minutes later (Worker cache + browser cache). || 2026-10-27a · injury colours only on 2026-27: Out/Doubtful/Questionable/Probable cells no longer paint 2027-28..2030-31, on the admin board or in the copied export (the injury ROW was already 2026-27 only; the cell colour was not). || 2026-10-20a · Questionable is placed, not forced: out of INJURY_ROW_STATUSES, and the export honours the separator for him. Four injury colours instead of one -- Out lightcoral, Doubtful #fdba74, Questionable #ffc94d, Probable #bbf7d0 -- across all THREE cCls() exporters and the admin board, which previously read _ps.sc (contracts only) above the line and hardcoded "injured" below it. || 2026-09-13e · injured players show their salary like everyone else; the red cell carries the status. || 2026-09-13d · injury row and red cells in the Presto export too, not only the admin board. || 2026-09-13c · unsigned draftees off the chart (cap holds, not rotation places). || 2026-09-13b · injuries applied to every team, not just the two not marked eliminated. || 2026-09-13a · injury row on 2026-27 (Out/Doubtful/Questionable below a red line); free agents removed from 2027-28 onward. || 2026-07-13c · removed the "Copy All Eliminated" button from #copyBtns2627 (A-K + L-Z halves cover it). || 2026-07-13b · base 2026-27 page now carries per-season Presto copy buttons for 2027-28..2030-31 (ATL-MEM / MIA-WAS halves) via copyFutureYearHalf() — reads each target year's saved order key, not the live DOM, so no tab-switching needed. Buttons live in #copyBtns2627 (the span actually shown on the 2026-27 landing view; #copyBtns2526 is dead now the season is over). || 2026-07-01c · 2026-27 two-way reads ST 26-27 only; signed rookies override draft pick; headshot backfill from draft DB; per-year future salaries (2027-28..2030-31); ESPN headshots: combiner->direct AND served un-proxied so they actually render; effective contract-end carries it to 2027-28+. RFA/UFA = rookie-scale (guarded) OR two-way OR <=3 YOS (YOS from contracts sheet); short-tenured vets are restricted. -->
+<!-- BUILD 2026-12-29b · ?healthy is a second 2026-27 chart with nobody injured unless marked by hand in the editor (the button on each card): its own file (order_healthy.json), its own copy in this browser, no injury report, no predictions.json. Without ?healthy nothing changes. || 2026-12-21a · the red injury line is in every column of the season being played, with a drop zone where nobody is under it, so a Questionable player can always be moved to the injury row. || 2026-11-30a · no admin word in the page: ?admin opens the editor only when the GitHub token saved in this browser can push to the repo (checkAdmin). || 2026-11-06a · the 2026-27 Presto export (Copy 2026-27 Teams / A-K / L-Z, generateFutureYearExportHTML) honours the red line for Questionable: placed below it on the admin board, he exports in the injury row; above it, in the healthy rows. It used to ignore the separator and put every Questionable player in the healthy rows. || 2026-10-29a · 10-DAY contracts take the non-guaranteed yellow (#e0e000) instead of the two-way purple, on every board and every export; no 2W badge for them. Placement below the line is unchanged. || 2026-10-27b · the ?admin editor reads /api/sheet with nocache, so a contract typed into the sheet shows on the next load instead of up to five minutes later (Worker cache + browser cache). || 2026-10-27a · injury colours only on 2026-27: Out/Doubtful/Questionable/Probable cells no longer paint 2027-28..2030-31, on the admin board or in the copied export (the injury ROW was already 2026-27 only; the cell colour was not). || 2026-10-20a · Questionable is placed, not forced: out of INJURY_ROW_STATUSES, and the export honours the separator for him. Four injury colours instead of one -- Out lightcoral, Doubtful #fdba74, Questionable #ffc94d, Probable #bbf7d0 -- across all THREE cCls() exporters and the admin board, which previously read _ps.sc (contracts only) above the line and hardcoded "injured" below it. || 2026-09-13e · injured players show their salary like everyone else; the red cell carries the status. || 2026-09-13d · injury row and red cells in the Presto export too, not only the admin board. || 2026-09-13c · unsigned draftees off the chart (cap holds, not rotation places). || 2026-09-13b · injuries applied to every team, not just the two not marked eliminated. || 2026-09-13a · injury row on 2026-27 (Out/Doubtful/Questionable below a red line); free agents removed from 2027-28 onward. || 2026-07-13c · removed the "Copy All Eliminated" button from #copyBtns2627 (A-K + L-Z halves cover it). || 2026-07-13b · base 2026-27 page now carries per-season Presto copy buttons for 2027-28..2030-31 (ATL-MEM / MIA-WAS halves) via copyFutureYearHalf() — reads each target year's saved order key, not the live DOM, so no tab-switching needed. Buttons live in #copyBtns2627 (the span actually shown on the 2026-27 landing view; #copyBtns2526 is dead now the season is over). || 2026-07-01c · 2026-27 two-way reads ST 26-27 only; signed rookies override draft pick; headshot backfill from draft DB; per-year future salaries (2027-28..2030-31); ESPN headshots: combiner->direct AND served un-proxied so they actually render; effective contract-end carries it to 2027-28+. RFA/UFA = rookie-scale (guarded) OR two-way OR <=3 YOS (YOS from contracts sheet); short-tenured vets are restricted. -->
 <html lang="en">
 <head>
 <script>
@@ -212,6 +212,10 @@ footer a { color:var(--accent); text-decoration:none; }
 .photo-link a { color:#3b82f6; text-decoration:none; pointer-events:auto; }
 .photo-link a:hover { text-decoration:underline; }
 .photo-link .no-photo { color:#c0392b; }
+/* The healthy version's "mark injured" button, under the Photo link. */
+.inj-toggle { font-size:0.58rem; line-height:1.2; margin-top:2px; color:#b91c1c; cursor:pointer; pointer-events:auto; user-select:none; }
+.inj-toggle:hover { text-decoration:underline; }
+.inj-toggle.on { color:#047857; font-weight:700; }
 .admin-player-card:hover { transform:translateY(-1px); box-shadow:0 2px 6px rgba(0,0,0,0.08); border-color:var(--accent); }
 .admin-player-card.starter { background:linear-gradient(135deg, #fff 0%, #f0f4ff 100%); border:2px solid var(--accent); }
 .admin-player-card.dragging { opacity:0.5; cursor:grabbing; }
@@ -365,11 +369,67 @@ footer a { color:var(--accent); text-decoration:none; }
 // IT SHARES NOTHING THAT IS WRITTEN. Its own file on GitHub, its own keys in
 // this browser, and it never writes predictions.json -- so the main chart,
 // the Presto export and whatever reads predictions.json are exactly as they
-// were. Injuries are simply never applied in this mode, which is what makes
-// every injury path in this file (the red line, the injury row, the status
-// colours, the exports) fall silent without being edited one by one.
+// were. The injury report is never applied in this mode.
+//
+// THE ONLY INJURED PLAYER HERE IS ONE MARKED BY HAND, with the button on his
+// card in the editor. The names are kept in order_healthy.json itself, under
+// HEALTHY_INJ_KEY beside the thirty teams, so they travel with the chart and
+// need no second file (and no second push to race the first). A marked player
+// is given the status Out, which is all the injury row and the exports ever
+// ask about -- so they show him exactly as the main chart shows a man who is
+// out, with no code of their own.
 const HEALTHY = new URLSearchParams(location.search).has('healthy');
 const HEALTHY_SFX = HEALTHY ? '_healthy' : '';
+const HEALTHY_INJ_KEY = '__INJURED__';
+// Set by the export view, which reads the chart by URL rather than through
+// the cache the board uses.
+let healthyMarksFrom = null;
+function manualInjuredList(orders) {
+  const o = orders || healthyMarksFrom || loadOrdersForYear('2026-27');
+  const l = o && o[HEALTHY_INJ_KEY];
+  return Array.isArray(l) ? l.filter(n => typeof n === 'string' && n) : [];
+}
+// The rule alone: the list after one click on a name.
+function toggledInjuredList(list, name) {
+  const cur = (list || []).slice();
+  const i = cur.indexOf(name);
+  if (i >= 0) cur.splice(i, 1); else cur.push(name);
+  return cur.sort((a, b) => a.localeCompare(b));
+}
+function toggleManualInjured(name) {
+  // Only on the 2026-27 board of the healthy version: that is the one chart
+  // these marks belong to, and the one saveAllOrders() sends to GitHub.
+  if (!HEALTHY || !isAdmin || !name || _activeStorageKey !== GH_KEY) return;
+  const all = loadAllOrders();
+  const next = toggledInjuredList(manualInjuredList(all), name);
+  if (next.length) all[HEALTHY_INJ_KEY] = next; else delete all[HEALTHY_INJ_KEY];
+  saveAllOrders(all);
+  showSaveStatus('local');
+  applyInjuriesJSON(null, 0);
+  renderFutureYearAdmin('2026-27');
+}
+// The button on every card of the healthy board. Added after render, like
+// the Photo links and for the same reason: one pass cannot fall out of step
+// with the card templates.
+function addInjuryToggles(root) {
+  if (!HEALTHY || !isAdmin || !root) return;
+  const marked = new Set(manualInjuredList());
+  for (const card of root.querySelectorAll('.admin-player-card[data-player]')) {
+    const nm = card.getAttribute('data-player') || '';
+    if (!nm || nm.indexOf('__') === 0) continue;                 // blanks and draft picks
+    if (card.classList.contains('free-agent')) continue;         // not on the squad
+    if (card.querySelector('.inj-toggle')) continue;
+    const on = marked.has(nm);
+    const b = document.createElement('div');
+    b.className = 'inj-toggle' + (on ? ' on' : '');
+    b.setAttribute('draggable', 'false');
+    b.title = on ? 'Marked injured by hand. Click to make him healthy again.' : 'Mark this player as injured in the healthy version';
+    b.textContent = on ? '\u2713 healthy again' : '\u271a mark injured';
+    b.addEventListener('mousedown', e => e.stopPropagation());
+    b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); toggleManualInjured(nm); });
+    card.appendChild(b);
+  }
+}
 const STORAGE_KEY = 'depthcharts_orders' + HEALTHY_SFX;
 let _activeStorageKey = STORAGE_KEY; // Changes per year view
 
@@ -656,6 +716,7 @@ function buildHealthySeed(base, hurt, tvOf) {
   const isTok = n => n === '__SEPARATOR__' || n === '__SPACER__' || (typeof n === 'string' && n.indexOf('__DRAFT__:') === 0);
   const orders = {}, moved = [];
   for (const team of Object.keys(base || {})) {
+    if (team === HEALTHY_INJ_KEY) continue;
     orders[team] = {};
     for (const pos of Object.keys(base[team] || {})) {
       const list = (base[team][pos] || []).slice();
@@ -1207,8 +1268,18 @@ function applyInjuriesJSON(injuries, jsonTime) {
     p.colorCode = base;
   }
   // The healthy version stops here: every player has just been set healthy
-  // and no report, published or in this browser, is laid over that.
-  if (HEALTHY) return;
+  // and no report, published or in this browser, is laid over that. Only the
+  // players marked by hand in the editor are injured.
+  if (HEALTHY) {
+    const marked = new Set(manualInjuredList());
+    if (marked.size) for (const p of allPlayers) {
+      if (!marked.has(p.name)) continue;
+      p.injuryStatus = 'Out';
+      p.injuryReason = '';
+      p.colorCode = 'injured';
+    }
+    return;
+  }
 
   // THE PUBLISHED FILE IS THE TRUTH; THIS BROWSER ONLY ADDS WHAT IS TOO NEW
   // TO BE IN IT YET.
@@ -1969,7 +2040,7 @@ function renderFutureYearAdmin(year) {
   
   let html = `<div style="padding:0.5rem;margin-bottom:1rem;background:rgba(99,102,241,0.08);border:1px solid rgba(99,102,241,0.2);border-radius:8px;text-align:center">
     <span style="font-size:0.85rem;font-weight:700;color:#6366f1">📅 ${year} Season Depth Charts — All 30 Teams</span>
-    <div style="font-size:0.65rem;color:#6b7280;margin-top:0.2rem">${HEALTHY ? 'Healthy version &middot; every player available, no injury row &middot; saved to order_healthy.json' : 'Players under contract above the line &middot; injured below in red'}</div>
+    <div style="font-size:0.65rem;color:#6b7280;margin-top:0.2rem">${HEALTHY ? 'Healthy version &middot; every player available unless you mark him injured on his card &middot; saved to order_healthy.json' : 'Players under contract above the line &middot; injured below in red'}</div>
   </div>`;
   
   for (const team of NBA_TEAMS) {
@@ -1990,7 +2061,7 @@ function renderFutureYearAdmin(year) {
     // An injury is a fact about now: who is out this week. Applying it to
     // 2029-30 would be asserting that a man will still be hurt in four years,
     // which is nonsense -- so later years show their squads whole.
-    const injuryRowYear = (year === '2026-27') && !HEALTHY;
+    const injuryRowYear = (year === '2026-27');
 
     // Default draft placement (cascade-driven). Used when there's no saved
     // draft order, or to validate/fall back stale saved draft entries.
@@ -2137,9 +2208,11 @@ function renderFutureYearAdmin(year) {
       // column with nobody injured could not be moved to the injury row at
       // all. Now every column of the season being played has the line, and a
       // column with nobody under it has a drop zone there instead.
-      if (injuryRowYear) {
+      // The healthy version has no drop zone: a player gets here by being
+      // marked on his card, so the line is drawn only where somebody is.
+      if (injuryRowYear && (!HEALTHY || injByPos[pos].length)) {
         html += `<div class="admin-separator" style="background:#dc2626"></div>`;
-        if (!injByPos[pos].length) {
+        if (!HEALTHY && !injByPos[pos].length) {
           html += `<div class="inj-drop" title="Drop a Questionable player here to list him in the injury row">injury row &middot; drop a questionable player</div>`;
         }
         injByPos[pos].forEach(p => {
@@ -2152,7 +2225,7 @@ function renderFutureYearAdmin(year) {
             + ` data-player="${escDC(p.name)}" data-tv="${p.tradeValue}">`
             + `<div class="admin-player-name">${escDC(p.name)}</div>`
             + `<div class="admin-trade-value" style="color:#b91c1c">`
-            + escDC(why ? st + ' \u00b7 ' + why : st) + `</div></div>`;
+            + escDC(HEALTHY ? 'Injured \u00b7 marked by hand' : (why ? st + ' \u00b7 ' + why : st)) + `</div></div>`;
         });
       }
 
@@ -2174,6 +2247,7 @@ function renderFutureYearAdmin(year) {
   
   container.innerHTML = html;
   addPhotoLinks(container);
+  if (year === '2026-27') addInjuryToggles(container);
   document.querySelectorAll('.admin-depth-chart').forEach(c => setupDragDrop(c, c.dataset.team, true));
   } catch(e) {
     console.error('[DepthCharts] renderFutureYearAdmin failed:', e);
@@ -2689,9 +2763,10 @@ async function renderExportView(exportParam, withHeadshots) {
 
     const [tvText, rText, orderData] = await Promise.all([tvR.text(), rR.text(), oR.json()]);
     tradeValueMap = computeTradeValues(tvText);
+    if (HEALTHY) healthyMarksFrom = orderData;
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR && cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
+    try { const ij = HEALTHY ? null : await fetchInjuriesJSON(); if (ij || HEALTHY) applyInjuriesJSON(ij, 0); } catch(e) {}
     // Fetch projected draft picks (offseason export only needs them, but cheap).
     await fetchDraftPicks();
 
@@ -3522,7 +3597,7 @@ async function autoRefreshData() {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
+    try { const ij = HEALTHY ? null : await fetchInjuriesJSON(); if (ij || HEALTHY) applyInjuriesJSON(ij, 0); } catch(e) {}
     await fetchDraftPicks(true);   // re-inject drafted players (roster parse wiped them) + pick up new picks
     renderStaleWarningBanner(detectStaleDepthChartEntries(allPlayers, loadAllOrders()));
     // Re-render current view (stay on future year if active)
@@ -3551,7 +3626,7 @@ async function manualRefresh(btn) {
     tradeValueMap = computeTradeValues(tvText);
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) {} }
-    try { const ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) {}
+    try { const ij = HEALTHY ? null : await fetchInjuriesJSON(); if (ij || HEALTHY) applyInjuriesJSON(ij, 0); } catch(e) {}
     await fetchDraftPicks(true);   // re-inject drafted players (roster parse wiped them) + pick up new picks
     renderStaleWarningBanner(detectStaleDepthChartEntries(allPlayers, loadAllOrders()));
     // Re-render current view (stay on future year if active)
@@ -3642,7 +3717,7 @@ async function init() {
     const b = document.getElementById('adminBanner');
     if (b) b.style.background = 'linear-gradient(135deg,#34d399 0%,#059669 100%)';
     const l = document.getElementById('adminModeLabel');
-    if (l) l.textContent = '💪 HEALTHY VERSION — nobody injured · saved to order_healthy.json';
+    if (l) l.textContent = '💪 HEALTHY VERSION — injured only if marked here · saved to order_healthy.json';
     const back = document.getElementById('backAllTeams');
     if (back) back.setAttribute('href', '?healthy');
   }
@@ -3678,7 +3753,10 @@ async function init() {
     await loadOffseasonMoves(); allPlayers = parseRosterCSV(rText);
     if (cR && cR.ok) { try { futureStatusMap = parseContractsCSV(await cR.text()); } catch(e) { console.warn('Contracts parse error:', e); } }
     let ij = null;
-    try { ij = await fetchInjuriesJSON(); if (ij) applyInjuriesJSON(ij, 0); } catch(e) { console.warn('Injuries JSON unavailable:', e); }
+    // The healthy version reads the report only to build its first chart
+    // (below); what is applied to the players there is the hand-made list.
+    try { if (!HEALTHY || healthyNeedsSeed) ij = await fetchInjuriesJSON(); } catch(e) { console.warn('Injuries JSON unavailable:', e); }
+    try { if (ij || HEALTHY) applyInjuriesJSON(ij, 0); } catch(e) { console.warn('Injuries not applied:', e); }
     // The healthy chart does not exist yet: build it from order.json, and --
     // in the editor only -- write it straight away, so that it is one file
     // from the first minute and not rebuilt differently on every visit.
