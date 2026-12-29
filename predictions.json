@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:54:50.391Z",
+  "generated_at": "2026-12-29T20:54:57.360Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -760,6 +760,7 @@
           "Jaylen Brown"
         ],
         "SF": [
+          "Dean Wade",
           "Rayan Rupert",
           "LeBron James"
         ],
@@ -769,7 +770,6 @@
           "Ariel Hukporti"
         ],
         "C": [
-          "Dean Wade",
           "Tacko Fall",
           "Joel Embiid"
         ]
