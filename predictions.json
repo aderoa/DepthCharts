@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:48:25.125Z",
+  "generated_at": "2026-12-29T02:40:17.248Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -107,8 +107,8 @@
         "PG": "Dennis Schroeder",
         "SG": "Grayson Allen",
         "SF": "Brandon Miller",
-        "PF": "Grant Williams",
-        "C": "Ryan Kalkbrenner"
+        "PF": "Naz Reid",
+        "C": "Moussa Diabate"
       },
       "bench": {
         "PG": [
@@ -123,17 +123,16 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley",
-          "Vsevolod Ishchenko"
+          "Liam McNeeley"
         ],
         "PF": [
+          "Grant Williams",
           "Royce O'Neale",
-          "PJ Hall",
-          "Naz Reid"
+          "PJ Hall"
         ],
         "C": [
-          "Hannes Steinbach",
-          "Moussa Diabate"
+          "Ryan Kalkbrenner",
+          "Hannes Steinbach"
         ]
       }
     },
