@@ -611,9 +611,10 @@
     ],
     "SG": [
       "Tyler Herro",
-      "Ryan Rollins",
       "Caris LeVert",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Ryan Rollins"
     ],
     "SF": [
       "AJ Green",
