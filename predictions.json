@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:41:04.925Z",
+  "generated_at": "2026-12-29T02:41:31.370Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -682,7 +682,7 @@
         "SG": "Nique Clifford",
         "SF": "Kenrich Williams",
         "PF": "Micah Peavy",
-        "C": "Aday Mara"
+        "C": "Isaiah Hartenstein"
       },
       "bench": {
         "PG": [
@@ -705,7 +705,7 @@
           "Chet Holmgren"
         ],
         "C": [
-          "Isaiah Hartenstein",
+          "Aday Mara",
           "Thomas Sorber"
         ]
       }
