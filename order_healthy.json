@@ -1010,35 +1010,35 @@
       "Tre Johnson",
       "Tre Mann",
       "Jamir Watkins",
-      "__SEPARATOR__"
+      "__SPACER__"
     ],
     "SG": [
       "Moses Moody",
       "Carlton Carrington",
       "John Ukomadu",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SPACER__"
     ],
     "SF": [
       "Kyshawn George",
       "AJ Dybantsa",
       "Khris Middleton",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SPACER__"
     ],
     "PF": [
       "Draymond Green",
       "Justin Champagnie",
       "Will Riley",
       "Bilal Coulibaly",
-      "Anthony Gill",
-      "__SEPARATOR__"
+      "Anthony Gill"
     ],
     "C": [
-      "Kristaps Porzingis",
       "Alex Sarr",
       "Deandre Ayton",
       "Tristan Vukcevic",
       "Felix Okpara",
-      "__SEPARATOR__"
+      "Kristaps Porzingis"
     ]
   }
 }
