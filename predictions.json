@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:34:26.777Z",
+  "generated_at": "2026-12-30T02:34:32.130Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -756,22 +756,22 @@
         ],
         "SG": [
           "Anfernee Simons",
-          "Caleb Love",
-          "Jaylen Brown"
+          "Caleb Love"
         ],
         "SF": [
           "Dean Wade",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Jaylen Brown"
         ],
         "PF": [
           "Jabari Walker",
-          "Justin Edwards",
-          "Ariel Hukporti"
+          "Justin Edwards"
         ],
         "C": [
           "Adem Bona",
-          "Tacko Fall"
+          "Tacko Fall",
+          "Ariel Hukporti"
         ]
       }
     },
