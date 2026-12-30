@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:12:37.308Z",
+  "generated_at": "2026-12-30T02:12:52.756Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -217,20 +217,20 @@
           "Kyrie Irving"
         ],
         "SG": [
-          "Max Christie",
           "Walter Clayton",
           "Jett Howard"
         ],
         "SF": [
-          "Naji Marshall",
+          "Max Christie",
           "Tarik Biberovic",
           "PJ Washington"
         ],
         "PF": [
-          "Santiago Aldama",
+          "Naji Marshall",
           "Tobi Lawal"
         ],
         "C": [
+          "Santiago Aldama",
           "Moussa Cisse",
           "Dereck Lively"
         ]
