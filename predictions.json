@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:01:12.452Z",
+  "generated_at": "2026-12-30T19:01:45.182Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -981,7 +981,7 @@
         "PG": "Trae Young",
         "SG": "Carlton Carrington",
         "SF": "AJ Dybantsa",
-        "PF": "Will Riley",
+        "PF": "Bilal Coulibaly",
         "C": "Alex Sarr"
       },
       "bench": {
@@ -996,12 +996,12 @@
         ],
         "SF": [
           "Khris Middleton",
-          "Moses Moody"
+          "Moses Moody",
+          "Justin Champagnie"
         ],
         "PF": [
-          "Bilal Coulibaly",
           "Anthony Gill",
-          "Justin Champagnie",
+          "Will Riley",
           "Draymond Green"
         ],
         "C": [
