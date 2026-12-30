@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:16:15.270Z",
+  "generated_at": "2026-12-30T02:24:31.481Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -356,12 +356,12 @@
         ],
         "SF": [
           "Bogdan Bogdanovic",
-          "Jae'Sean Tate",
           "Julian Phillips"
         ],
         "PF": [
-          "Tari Eason",
-          "Oscar Tshiebwe"
+          "Jae'Sean Tate",
+          "Oscar Tshiebwe",
+          "Tari Eason"
         ],
         "C": [
           "Steven Adams",
