@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:11:51.296Z",
+  "generated_at": "2026-12-30T02:12:37.308Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -515,16 +515,16 @@
       },
       "bench": {
         "PG": [
-          "Dru Smith",
+          "Ryan Conwell",
           "Tre Donaldson"
         ],
         "SG": [
-          "Ryan Conwell",
-          "Tim Hardaway Jr"
+          "Myron Gardner",
+          "Dru Smith"
         ],
         "SF": [
           "Andrew Wiggins",
-          "Myron Gardner"
+          "Tim Hardaway Jr"
         ],
         "PF": [
           "Nikola Jovic",
