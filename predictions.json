@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:12:52.756Z",
+  "generated_at": "2026-12-30T02:13:06.544Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -888,15 +888,15 @@
       "bench": {
         "PG": [
           "Ja'Kobi Gillespie",
-          "Jordan McLaughlin",
           "De'Aaron Fox"
         ],
         "SG": [
-          "Harrison Barnes"
+          "Jordan McLaughlin",
+          "David Jones"
         ],
         "SF": [
           "Tobias Harris",
-          "David Jones",
+          "Harrison Barnes",
           "Keldon Johnson"
         ],
         "PF": [
