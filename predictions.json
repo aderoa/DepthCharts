@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:34:51.933Z",
+  "generated_at": "2026-12-30T03:35:36.524Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -83,8 +83,8 @@
           "Nolan Traore"
         ],
         "SG": [
-          "Keon Ellis",
           "Jordan Poole",
+          "Keon Ellis",
           "Drake Powell"
         ],
         "SF": [
@@ -762,7 +762,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Jabari Walker",
-          "Jaylen Brown"
+          "Jaylen Brown",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dean Wade",
