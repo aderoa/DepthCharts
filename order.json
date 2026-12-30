@@ -678,24 +678,24 @@
     "PG": [
       "Jeremiah Fears",
       "Bryce McGowens",
-      "Terance Mann",
+      "__SPACER__",
       "Jaron Pierre",
       "__SEPARATOR__"
     ],
     "SG": [
       "Jalen Green",
       "Herb Jones",
-      "AJ Johnson",
-      "__SPACER__",
+      "Terance Mann",
       "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Michael Porter",
-      "Saddiq Bey",
       "Bennedict Mathurin",
+      "AJ Johnson",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Trey Kaufman-Renn"
+      "Saddiq Bey"
     ],
     "PF": [
       "Zion Williamson",
