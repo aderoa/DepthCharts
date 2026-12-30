@@ -380,28 +380,29 @@
       "Reed Sheppard",
       "Bruce Thornton",
       "Quadir Copeland",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Amen Thompson",
       "Marcus Smart",
       "Isaiah Crawford",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Kevin Durant",
       "Bogdan Bogdanovic",
-      "Jae'Sean Tate",
-      "__SPACER__",
       "Julian Phillips",
       "__SEPARATOR__"
     ],
     "PF": [
       "Jabari Smith",
-      "Tari Eason",
+      "Jae'Sean Tate",
       "Oscar Tshiebwe",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Tari Eason"
     ],
     "C": [
       "Alperen Sengun",
