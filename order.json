@@ -79,15 +79,15 @@
       "Mikel Brown",
       "Egor Demin",
       "Ben Saraf",
+      "__SPACER__",
       "__SEPARATOR__",
       "Nolan Traore"
     ],
     "SG": [
       "Danny Wolf",
-      "Keon Ellis",
       "Jordan Poole",
+      "Keon Ellis",
       "Drake Powell",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
@@ -850,7 +850,8 @@
       "Kentavious Caldwell-Pope",
       "Jabari Walker",
       "__SEPARATOR__",
-      "Jaylen Brown"
+      "Jaylen Brown",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
