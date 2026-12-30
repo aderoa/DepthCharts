@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:34:43.290Z",
+  "generated_at": "2026-12-30T02:34:46.035Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -752,11 +752,11 @@
       },
       "bench": {
         "PG": [
-          "Labaron Philon"
+          "Labaron Philon",
+          "Caleb Love"
         ],
         "SG": [
-          "Anfernee Simons",
-          "Caleb Love"
+          "Anfernee Simons"
         ],
         "SF": [
           "Kentavious Caldwell-Pope",
