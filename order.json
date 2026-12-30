@@ -981,6 +981,7 @@
     "PG": [
       "Stephon Castle",
       "Ja'Kobi Gillespie",
+      "Jordan McLaughlin",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
@@ -988,8 +989,7 @@
       "Dylan Harper",
       "Harrison Barnes",
       "__SPACER__",
-      "__SEPARATOR__",
-      "Jordan McLaughlin"
+      "__SEPARATOR__"
     ],
     "SF": [
       "Devin Vassell",
@@ -1006,11 +1006,10 @@
       "Jayden Quaintance"
     ],
     "C": [
+      "Victor Wembanyama",
       "Luke Kornet",
       "Tarris Reed",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Victor Wembanyama"
+      "__SEPARATOR__"
     ]
   },
   "TOR": {
