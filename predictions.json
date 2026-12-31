@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:38:08.702Z",
+  "generated_at": "2026-12-31T02:39:35.709Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -761,16 +761,16 @@
         ],
         "SF": [
           "Kentavious Caldwell-Pope",
-          "Jabari Walker",
-          "LeBron James",
-          "Vsevolod Ishchenko"
+          "LeBron James"
         ],
         "PF": [
-          "Dean Wade",
+          "Jabari Walker",
           "Justin Edwards",
           "Joel Embiid"
         ],
         "C": [
+          "Dean Wade",
+          "Tacko Fall",
           "Tacko Fall",
           "Ariel Hukporti"
         ]
