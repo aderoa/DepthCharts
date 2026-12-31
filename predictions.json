@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:21:15.011Z",
+  "generated_at": "2026-12-31T23:25:24.405Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -441,7 +441,7 @@
         "SG": "Austin Reaves",
         "SF": "Matisse Thybulle",
         "PF": "Jake LaRavia",
-        "C": "Walker Kessler"
+        "C": "Carson Cooper"
       },
       "bench": {
         "PG": [
@@ -460,12 +460,12 @@
         ],
         "PF": [
           "Sandro Mamukelashvili",
-          "Jarred Vanderbilt",
-          "Arthur Kaluma"
+          "Jarred Vanderbilt"
         ],
         "C": [
-          "Carson Cooper",
-          "Kevon Looney"
+          "Kevon Looney",
+          "Arthur Kaluma",
+          "Walker Kessler"
         ]
       }
     },
