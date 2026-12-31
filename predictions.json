@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:02:24.466Z",
+  "generated_at": "2026-12-31T00:20:08.803Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -241,7 +241,7 @@
         "PG": "Jamal Murray",
         "SG": "Christian Braun",
         "SF": "Cameron Johnson",
-        "PF": "Derrick Jones",
+        "PF": "Bryce Hopkins",
         "C": "Nikola Jokic"
       },
       "bench": {
@@ -251,16 +251,15 @@
         ],
         "SG": [
           "Kris Dunn",
-          "DeMar DeRozan"
-        ],
-        "SF": [
-          "Julian Strawther",
-          "Alpha Diallo",
           "Spencer Jones"
         ],
+        "SF": [
+          "Julian Strawther"
+        ],
         "PF": [
-          "Bryce Hopkins",
+          "Alpha Diallo",
           "Cam Whitmore",
+          "Derrick Jones",
           "Rui Hachimura"
         ],
         "C": [
@@ -558,7 +557,8 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Jaime Jaquez"
+          "Jaime Jaquez",
+          "Lajae Jones"
         ],
         "PF": [
           "Pete Nance",
@@ -624,7 +624,8 @@
         "SF": [
           "Bennedict Mathurin",
           "AJ Johnson",
-          "Saddiq Bey"
+          "Saddiq Bey",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -997,7 +998,8 @@
         "SF": [
           "Khris Middleton",
           "Moses Moody",
-          "Justin Champagnie"
+          "Justin Champagnie",
+          "Otega Oweh"
         ],
         "PF": [
           "Deandre Ayton",
