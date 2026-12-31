@@ -375,12 +375,15 @@
   },
   "HOU": {
     "PG": [
+      "Fred VanVleet",
       "Marcus Smart",
       "Bogdan Bogdanovic",
       "Bruce Thornton",
+      "Fred VanVleet",
       "__SEPARATOR__"
     ],
     "SG": [
+      "Amen Thompson",
       "Reed Sheppard",
       "Isaiah Crawford",
       "Quadir Copeland",
@@ -388,10 +391,9 @@
       "__SEPARATOR__"
     ],
     "SF": [
-      "Amen Thompson",
+      "Kevin Durant",
       "Jae'Sean Tate",
       "Julian Phillips",
-      "Kevin Durant",
       "__SEPARATOR__"
     ],
     "PF": [
