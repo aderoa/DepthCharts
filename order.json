@@ -1092,14 +1092,14 @@
     ],
     "SG": [
       "Tre Johnson",
-      "John Ukomadu",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
     ],
     "SF": [
       "AJ Dybantsa",
-      "Anthony Gill",
+      "John Ukomadu",
       "Khris Middleton",
       "__SEPARATOR__",
       "Moses Moody",
@@ -1107,7 +1107,7 @@
     ],
     "PF": [
       "Bilal Coulibaly",
-      "Deandre Ayton",
+      "Anthony Gill",
       "__SPACER__",
       "__SEPARATOR__",
       "Will Riley",
@@ -1115,8 +1115,8 @@
     ],
     "C": [
       "Alex Sarr",
+      "Deandre Ayton",
       "Felix Okpara",
-      "__SPACER__",
       "__SEPARATOR__",
       "Tristan Vukcevic",
       "Kristaps Porzingis"
