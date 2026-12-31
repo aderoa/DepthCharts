@@ -378,27 +378,27 @@
       "Fred VanVleet",
       "Marcus Smart",
       "Bruce Thornton",
-      "Fred VanVleet",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Amen Thompson",
       "Reed Sheppard",
-      "__SPACER__",
       "Isaiah Crawford",
       "Quadir Copeland",
-      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Kevin Durant",
       "Bogdan Bogdanovic",
-      "Julian Phillips",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "PF": [
       "Jabari Smith",
       "Jae'Sean Tate",
+      "Julian Phillips",
       "__SPACER__",
       "__SEPARATOR__",
       "Tari Eason"
@@ -408,7 +408,6 @@
       "Steven Adams",
       "Clint Capela",
       "Oscar Tshiebwe",
-      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
