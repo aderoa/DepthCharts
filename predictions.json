@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:37:53.142Z",
+  "generated_at": "2026-12-31T02:38:08.702Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -920,12 +920,12 @@
       },
       "bench": {
         "PG": [
-          "Tyreke Key",
           "Jaden Bradley",
           "Immanuel Quickley"
         ],
         "SG": [
-          "Alijah Martin"
+          "Alijah Martin",
+          "Tyreke Key"
         ],
         "SF": [
           "Allen Graves",
