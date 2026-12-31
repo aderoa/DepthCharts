@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:49:14.039Z",
+  "generated_at": "2026-12-31T22:49:18.416Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -346,7 +346,6 @@
       "bench": {
         "PG": [
           "Marcus Smart",
-          "Bogdan Bogdanovic",
           "Bruce Thornton",
           "Fred VanVleet"
         ],
@@ -356,6 +355,7 @@
           "Quadir Copeland"
         ],
         "SF": [
+          "Bogdan Bogdanovic",
           "Julian Phillips"
         ],
         "PF": [
