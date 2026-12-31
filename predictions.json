@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:37:49.157Z",
+  "generated_at": "2026-12-31T02:37:53.142Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -987,11 +987,11 @@
       },
       "bench": {
         "PG": [
-          "Carlton Carrington",
           "Tre Mann",
           "Kyshawn George"
         ],
         "SG": [
+          "Carlton Carrington",
           "Jamir Watkins"
         ],
         "SF": [
