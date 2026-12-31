@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:48:45.449Z",
+  "generated_at": "2026-12-31T00:48:52.077Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -624,7 +624,8 @@
         "SF": [
           "Trendon Watford",
           "AJ Johnson",
-          "Michael Porter"
+          "Michael Porter",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Derik Queen",
@@ -853,15 +854,15 @@
       },
       "bench": {
         "PG": [
+          "Emanuel Sharp",
           "Sean Pedulla",
           "Ben Simmons"
         ],
         "SG": [
-          "Emanuel Sharp",
+          "Malik Monk",
           "Gabe Vincent"
         ],
         "SF": [
-          "Malik Monk",
           "Daeqwon Plowden",
           "Leaky Black"
         ],
@@ -997,7 +998,8 @@
         "SF": [
           "Khris Middleton",
           "Moses Moody",
-          "Justin Champagnie"
+          "Justin Champagnie",
+          "Otega Oweh"
         ],
         "PF": [
           "Deandre Ayton",
