@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:50:17.633Z",
+  "generated_at": "2026-12-31T23:21:15.011Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -995,20 +995,17 @@
         ],
         "SF": [
           "John Ukomadu",
-          "Khris Middleton",
           "Moses Moody",
-          "Justin Champagnie",
-          "Otega Oweh"
+          "Justin Champagnie"
         ],
         "PF": [
-          "Anthony Gill",
+          "Khris Middleton",
           "Will Riley",
           "Draymond Green"
         ],
         "C": [
           "Deandre Ayton",
           "Felix Okpara",
-          "Tristan Vukcevic",
           "Kristaps Porzingis"
         ]
       }
