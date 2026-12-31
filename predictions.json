@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:23:19.110Z",
+  "generated_at": "2026-12-31T00:23:49.752Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -910,7 +910,7 @@
     },
     "TOR": {
       "starters": {
-        "PG": "Immanuel Quickley",
+        "PG": "Jamal Shead",
         "SG": "Ja'Kobe Walter",
         "SF": "RJ Barrett",
         "PF": "Collin Murray-Boyles",
@@ -918,12 +918,12 @@
       },
       "bench": {
         "PG": [
-          "Jamal Shead",
-          "Jaden Bradley"
+          "Tyreke Key",
+          "Jaden Bradley",
+          "Immanuel Quickley"
         ],
         "SG": [
-          "Alijah Martin",
-          "Tyreke Key"
+          "Alijah Martin"
         ],
         "SF": [
           "Allen Graves",
