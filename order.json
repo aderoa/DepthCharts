@@ -691,7 +691,8 @@
       "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
-      "Michael Porter"
+      "Michael Porter",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
@@ -1055,29 +1056,30 @@
     "SG": [
       "Ace Bailey",
       "Cam Thomas",
-      "Harrison Ingram",
       "__SEPARATOR__",
       "Darryn Peterson"
     ],
     "SF": [
       "Sviatoslav Mykhailiuk",
       "Brice Sensabaugh",
-      "Kyle Filipowski",
+      "Harrison Ingram",
       "__SEPARATOR__",
       "Josh Green"
     ],
     "PF": [
       "Lauri Markkanen",
       "Josh Okogie",
-      "Mo Bamba",
-      "__SEPARATOR__"
+      "Kyle Filipowski",
+      "__SEPARATOR__",
+      "Jusuf Nurkic"
     ],
     "C": [
       "Jaren Jackson Jr",
-      "Jaxson Hayes",
+      "Mo Bamba",
+      "__SPACER__",
       "Jonas Aidoo",
       "__SEPARATOR__",
-      "Jusuf Nurkic"
+      "Jaxson Hayes"
     ]
   },
   "WAS": {
@@ -1101,7 +1103,8 @@
       "__SPACER__",
       "__SEPARATOR__",
       "Moses Moody",
-      "Justin Champagnie"
+      "Justin Champagnie",
+      "Otega Oweh"
     ],
     "PF": [
       "Bilal Coulibaly",
