@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:20:51.479Z",
+  "generated_at": "2026-12-31T00:21:00.790Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -321,17 +321,17 @@
           "De'Anthony Melton"
         ],
         "SF": [
-          "Gary Payton II",
-          "Jimmy Butler"
+          "Georges Niang",
+          "Gary Payton II"
         ],
         "PF": [
-          "Georges Niang",
           "Malevy Leons",
-          "Anthony Davis"
+          "Jimmy Butler"
         ],
         "C": [
           "Al Horford",
-          "Graham Ike"
+          "Graham Ike",
+          "Anthony Davis"
         ]
       }
     },
