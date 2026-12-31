@@ -449,7 +449,6 @@
       "Keaton Wagler",
       "Jalen Pickett",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Darius Garland"
     ],
@@ -457,7 +456,6 @@
       "Kobe Sanders",
       "Max Strus",
       "Cam Christie",
-      "__SPACER__",
       "__SEPARATOR__",
       "Bradley Beal"
     ],
@@ -465,22 +463,19 @@
       "Brandon Ingram",
       "Gradey Dick",
       "Nick Martinelli",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
     "PF": [
       "Aaron Gordon",
-      "Baba Miller",
-      "__SPACER__",
       "Zeke Nnaji",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Baba Miller"
     ],
     "C": [
       "Brook Lopez",
       "Yanic Konan Niederhauser",
       "Isaiah Jackson",
-      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
