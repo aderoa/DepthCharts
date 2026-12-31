@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:23:49.752Z",
+  "generated_at": "2026-12-31T00:36:36.089Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -608,13 +608,12 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
-        "SF": "Trendon Watford",
+        "SF": "Bryce McGowens",
         "PF": "Zion Williamson",
         "C": "DeAndre Jordan"
       },
       "bench": {
         "PG": [
-          "Bryce McGowens",
           "Jaron Pierre"
         ],
         "SG": [
@@ -622,6 +621,7 @@
           "Terance Mann"
         ],
         "SF": [
+          "Trendon Watford",
           "Bennedict Mathurin",
           "AJ Johnson",
           "Michael Porter"
@@ -761,7 +761,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Jabari Walker",
-          "LeBron James"
+          "LeBron James",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dean Wade",
