@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:23:09.117Z",
+  "generated_at": "2026-12-31T00:23:13.201Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -759,9 +759,9 @@
           "Rayan Rupert"
         ],
         "SF": [
-          "LeBron James",
           "Kentavious Caldwell-Pope",
-          "Jabari Walker"
+          "Jabari Walker",
+          "LeBron James"
         ],
         "PF": [
           "Dean Wade",
