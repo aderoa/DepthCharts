@@ -2,37 +2,38 @@
   "ATL": {
     "PG": [
       "Kingston Flemings",
-      "CJ McCollum",
       "RayJ Dennis",
+      "__SPACER__",
       "__SEPARATOR__",
       "Aaron Wiggins"
     ],
     "SG": [
       "Nickeil Alexander-Walker",
-      "Corey Kispert",
+      "CJ McCollum",
       "Jalen Wilson",
       "__SEPARATOR__",
       "Jalen Johnson"
     ],
     "SF": [
       "Dyson Daniels",
-      "Dorian Finney-Smith",
+      "Corey Kispert",
       "__SPACER__",
       "__SEPARATOR__",
       "Asa Newell"
     ],
     "PF": [
       "Luguentz Dort",
-      "Zuby Ejiofor",
+      "Dorian Finney-Smith",
       "__SPACER__",
       "__SEPARATOR__",
       "Mouhamed Gueye"
     ],
     "C": [
       "Onyeka Okongwu",
-      "Jock Landale",
+      "Zuby Ejiofor",
       "Rafael Castro",
       "__SEPARATOR__",
+      "Jock Landale",
       "Henri Veesaar"
     ]
   },
