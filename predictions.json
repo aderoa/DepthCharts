@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:17:46.118Z",
+  "generated_at": "2026-12-31T22:22:57.685Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -305,7 +305,7 @@
     },
     "GSW": {
       "starters": {
-        "PG": "Brandin Podziemski",
+        "PG": "Will Richard",
         "SG": "Yaxel Lendeborg",
         "SF": "Gui Santos",
         "PF": "Malevy Leons",
@@ -314,6 +314,7 @@
       "bench": {
         "PG": [
           "LJ Cryer",
+          "Brandin Podziemski",
           "Stephen Curry"
         ],
         "SG": [
@@ -321,11 +322,10 @@
           "De'Anthony Melton"
         ],
         "SF": [
-          "Will Richard",
+          "Georges Niang",
           "Gary Payton II"
         ],
         "PF": [
-          "Georges Niang",
           "Graham Ike",
           "Jimmy Butler"
         ],
@@ -660,7 +660,8 @@
         "SF": [
           "Dalton Knecht",
           "Tyler Nickel",
-          "Landry Shamet"
+          "Landry Shamet",
+          "Otega Oweh"
         ],
         "PF": [
           "Pacome Dadiet",
