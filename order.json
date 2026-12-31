@@ -611,7 +611,8 @@
       "Ousmane Dieng",
       "__SPACER__",
       "__SEPARATOR__",
-      "Jaime Jaquez"
+      "Jaime Jaquez",
+      "Lajae Jones"
     ],
     "PF": [
       "Pete Nance",
@@ -711,32 +712,28 @@
     "PG": [
       "Jalen Brunson",
       "Jose Alvarado",
-      "__SPACER__",
       "Jaden Akins",
       "__SEPARATOR__",
       "Miles McBride"
     ],
     "SG": [
-      "OG Anunoby",
       "Jordan Clarkson",
       "Tyler Kolek",
       "__SPACER__",
-      "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "OG Anunoby"
     ],
     "SF": [
       "Mikal Bridges",
-      "Landry Shamet",
+      "Dalton Knecht",
       "Tyler Nickel",
-      "__SPACER__",
       "__SEPARATOR__",
-      "Otega Oweh",
-      "Lajae Jones"
+      "Landry Shamet"
     ],
     "PF": [
       "Josh Hart",
       "Pacome Dadiet",
-      "Dalton Knecht",
+      "__SPACER__",
       "__SEPARATOR__",
       "Mohamed Diawara"
     ],
@@ -744,7 +741,6 @@
       "Karl-Anthony Towns",
       "James Wiseman",
       "Andre Drummond",
-      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
