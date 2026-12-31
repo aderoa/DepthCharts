@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:37:43.626Z",
+  "generated_at": "2026-12-31T00:48:45.449Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -853,12 +853,12 @@
       },
       "bench": {
         "PG": [
-          "Gabe Vincent",
           "Sean Pedulla",
           "Ben Simmons"
         ],
         "SG": [
-          "Emanuel Sharp"
+          "Emanuel Sharp",
+          "Gabe Vincent"
         ],
         "SF": [
           "Malik Monk",
