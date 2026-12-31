@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:22:41.167Z",
+  "generated_at": "2026-12-31T00:22:55.078Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -693,16 +693,16 @@
         ],
         "SF": [
           "Jared McCain",
+          "Micah Peavy",
           "Jalen Williams"
         ],
         "PF": [
+          "Jaylin Williams",
           "Josh Dix",
-          "Micah Peavy",
-          "Jaylin Williams"
+          "Chet Holmgren"
         ],
         "C": [
           "Aday Mara",
-          "Chet Holmgren",
           "Thomas Sorber"
         ]
       }
