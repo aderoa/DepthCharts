@@ -485,16 +485,16 @@
   "LAL": {
     "PG": [
       "Luka Doncic",
-      "__SPACER__",
       "Collin Sexton",
       "Jaden Hardy",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "Austin Reaves",
       "Quentin Grimes",
       "Bronny James",
-      "__SPACER__",
+      "Cameron Carr",
       "__SEPARATOR__"
     ],
     "SF": [
@@ -503,7 +503,7 @@
       "Adou Thiero",
       "Chris Manon",
       "__SEPARATOR__",
-      "Cameron Carr"
+      "__SPACER__"
     ],
     "PF": [
       "Jake LaRavia",
