@@ -940,6 +940,7 @@
       "Darius Acuff",
       "Emanuel Sharp",
       "Sean Pedulla",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ben Simmons"
     ],
@@ -947,27 +948,31 @@
       "Zach LaVine",
       "Malik Monk",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Gabe Vincent"
     ],
     "SF": [
-      "De'Andre Hunter",
+      "Keegan Murray",
       "Daeqwon Plowden",
       "__SPACER__",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
+      "De'Andre Hunter",
       "Leaky Black"
     ],
     "PF": [
       "Precious Achiuwa",
       "Alex Karaban",
       "Dylan Cardwell",
-      "__SEPARATOR__",
-      "Keegan Murray"
+      "__SEPARATOR__"
     ],
     "C": [
       "Domantas Sabonis",
       "Maxime Raynaud",
       "Jonathan Mogbo",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
