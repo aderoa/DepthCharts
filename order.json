@@ -275,22 +275,22 @@
     "SG": [
       "Christian Braun",
       "Kris Dunn",
+      "__SPACER__",
       "__SEPARATOR__",
-      "DeMar DeRozan"
+      "Spencer Jones"
     ],
     "SF": [
       "Cameron Johnson",
       "Julian Strawther",
-      "Alpha Diallo",
-      "__SEPARATOR__",
-      "Spencer Jones"
+      "__SEPARATOR__"
     ],
     "PF": [
-      "Derrick Jones",
       "Bryce Hopkins",
-      "__SPACER__",
+      "Alpha Diallo",
       "Cam Whitmore",
+      "__SPACER__",
       "__SEPARATOR__",
+      "Derrick Jones",
       "Rui Hachimura"
     ],
     "C": [
@@ -619,7 +619,8 @@
       "AJ Green",
       "Ousmane Dieng",
       "__SEPARATOR__",
-      "Jaime Jaquez"
+      "Jaime Jaquez",
+      "Lajae Jones"
     ],
     "PF": [
       "Nate Ament",
@@ -695,7 +696,8 @@
       "AJ Johnson",
       "__SPACER__",
       "__SEPARATOR__",
-      "Saddiq Bey"
+      "Saddiq Bey",
+      "Trey Kaufman-Renn"
     ],
     "PF": [
       "Zion Williamson",
@@ -1106,7 +1108,8 @@
       "__SPACER__",
       "__SEPARATOR__",
       "Moses Moody",
-      "Justin Champagnie"
+      "Justin Champagnie",
+      "Otega Oweh"
     ],
     "PF": [
       "Bilal Coulibaly",
