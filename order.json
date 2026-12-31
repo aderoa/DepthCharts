@@ -233,8 +233,6 @@
     "PG": [
       "Walter Clayton",
       "Sergio De Larrea",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "Cooper Flagg",
       "Kyrie Irving"
@@ -243,27 +241,24 @@
       "Max Christie",
       "Marcus Sasser",
       "__SEPARATOR__",
-      "Caleb Martin",
       "Jett Howard"
     ],
     "SF": [
       "Zaccharie Risacher",
-      "__SPACER__",
       "Tarik Biberovic",
       "__SEPARATOR__",
-      "PJ Washington"
+      "Caleb Martin"
     ],
     "PF": [
       "Morez Johnson",
       "Naji Marshall",
-      "__SPACER__",
       "__SEPARATOR__",
+      "PJ Washington",
       "Tobi Lawal"
     ],
     "C": [
       "Santiago Aldama",
       "Moussa Cisse",
-      "__SPACER__",
       "__SEPARATOR__",
       "Daniel Gafford",
       "Dereck Lively"
