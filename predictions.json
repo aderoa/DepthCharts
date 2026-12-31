@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:48:52.077Z",
+  "generated_at": "2026-12-31T02:35:48.470Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -958,22 +958,22 @@
         ],
         "SG": [
           "Cam Thomas",
-          "Harrison Ingram",
           "Darryn Peterson"
         ],
         "SF": [
           "Brice Sensabaugh",
-          "Kyle Filipowski",
+          "Harrison Ingram",
           "Josh Green"
         ],
         "PF": [
           "Josh Okogie",
-          "Mo Bamba"
+          "Kyle Filipowski",
+          "Jusuf Nurkic"
         ],
         "C": [
-          "Jaxson Hayes",
+          "Mo Bamba",
           "Jonas Aidoo",
-          "Jusuf Nurkic"
+          "Jaxson Hayes"
         ]
       }
     },
