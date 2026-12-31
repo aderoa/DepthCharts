@@ -384,13 +384,13 @@
     "SG": [
       "Reed Sheppard",
       "Bogdan Bogdanovic",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Amen Thompson",
       "Isaiah Crawford",
       "Julian Phillips",
-      "__SPACER__",
       "__SEPARATOR__",
       "Kevin Durant"
     ],
@@ -403,8 +403,8 @@
     ],
     "C": [
       "Alperen Sengun",
-      "Steven Adams",
       "Clint Capela",
+      "Steven Adams",
       "__SEPARATOR__"
     ]
   },
