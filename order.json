@@ -941,15 +941,17 @@
   "SAC": {
     "PG": [
       "Darius Acuff",
-      "Gabe Vincent",
       "Sean Pedulla",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ben Simmons"
     ],
     "SG": [
       "Zach LaVine",
       "Emanuel Sharp",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Gabe Vincent"
     ],
     "SF": [
       "De'Andre Hunter",
@@ -962,7 +964,6 @@
       "Precious Achiuwa",
       "Alex Karaban",
       "Dylan Cardwell",
-      "__SPACER__",
       "__SEPARATOR__",
       "Keegan Murray"
     ],
