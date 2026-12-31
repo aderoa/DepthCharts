@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:40:38.990Z",
+  "generated_at": "2026-12-31T04:49:17.195Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -313,7 +313,6 @@
       },
       "bench": {
         "PG": [
-          "Will Richard",
           "LJ Cryer",
           "Stephen Curry"
         ],
@@ -322,10 +321,11 @@
           "De'Anthony Melton"
         ],
         "SF": [
-          "Georges Niang",
+          "Will Richard",
           "Gary Payton II"
         ],
         "PF": [
+          "Georges Niang",
           "Graham Ike",
           "Jimmy Butler"
         ],
@@ -761,7 +761,8 @@
         "SF": [
           "Kentavious Caldwell-Pope",
           "Rayan Rupert",
-          "LeBron James"
+          "LeBron James",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Jabari Walker",
@@ -997,7 +998,8 @@
           "John Ukomadu",
           "Khris Middleton",
           "Moses Moody",
-          "Justin Champagnie"
+          "Justin Champagnie",
+          "Otega Oweh"
         ],
         "PF": [
           "Anthony Gill",
