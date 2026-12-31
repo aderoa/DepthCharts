@@ -93,14 +93,15 @@
     ],
     "SF": [
       "Trey Murphy",
-      "Tyler Bilodeau",
+      "Moritz Wagner",
       "Joshua Jefferson",
       "Chaney Johnson",
       "__SEPARATOR__"
     ],
     "PF": [
       "Julius Randle",
-      "Grant Nelson",
+      "Tyler Bilodeau",
+      "__SPACER__",
       "Josh Minott",
       "__SPACER__",
       "__SEPARATOR__"
@@ -108,8 +109,7 @@
     "C": [
       "Day'Ron Sharpe",
       "Noah Clowney",
-      "Moritz Wagner",
-      "__SPACER__",
+      "Grant Nelson",
       "__SEPARATOR__"
     ]
   },
