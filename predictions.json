@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:26:10.638Z",
+  "generated_at": "2026-12-31T23:26:19.598Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -751,14 +751,15 @@
       },
       "bench": {
         "PG": [
-          "Labaron Philon",
-          "Caleb Love"
+          "Anfernee Simons",
+          "Labaron Philon"
         ],
         "SG": [
-          "Anfernee Simons"
+          "Kentavious Caldwell-Pope",
+          "Caleb Love"
         ],
         "SF": [
-          "Kentavious Caldwell-Pope",
+          "Dean Wade",
           "Jabari Walker",
           "Rayan Rupert"
         ],
@@ -768,7 +769,6 @@
         ],
         "C": [
           "Adem Bona",
-          "Dean Wade",
           "Tacko Fall",
           "Ariel Hukporti"
         ]
