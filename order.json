@@ -561,7 +561,6 @@
     "PG": [
       "Davion Mitchell",
       "Ryan Conwell",
-      "__SPACER__",
       "Tre Donaldson",
       "__SPACER__",
       "__SEPARATOR__"
@@ -576,14 +575,16 @@
     "SF": [
       "Pelle Larsson",
       "Andrew Wiggins",
-      "Tim Hardaway Jr",
-      "__SEPARATOR__"
+      "Keshad Johnson",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Tim Hardaway Jr"
     ],
     "PF": [
       "Giannis Antetokounmpo",
       "Nikola Jovic",
       "Simone Fontecchio",
-      "Keshad Johnson",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
@@ -844,7 +845,8 @@
       "Dean Wade",
       "Jabari Walker",
       "Rayan Rupert",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "LeBron James",
