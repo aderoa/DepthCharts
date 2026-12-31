@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:48:06.710Z",
+  "generated_at": "2026-12-31T22:48:47.231Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -213,20 +213,20 @@
       "bench": {
         "PG": [
           "Sergio De Larrea",
-          "Cooper Flagg",
           "Kyrie Irving"
         ],
         "SG": [
           "Marcus Sasser",
-          "Caleb Martin",
           "Jett Howard"
         ],
         "SF": [
           "Tarik Biberovic",
-          "PJ Washington"
+          "Cooper Flagg",
+          "Caleb Martin"
         ],
         "PF": [
           "Naji Marshall",
+          "PJ Washington",
           "Tobi Lawal"
         ],
         "C": [
