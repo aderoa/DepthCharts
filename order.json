@@ -501,22 +501,22 @@
       "Ziaire Williams",
       "Adou Thiero",
       "Chris Manon",
-      "__SEPARATOR__",
-      "__SPACER__"
+      "__SEPARATOR__"
     ],
     "PF": [
       "Jake LaRavia",
       "Sandro Mamukelashvili",
       "Jarred Vanderbilt",
-      "Arthur Kaluma",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
-      "Walker Kessler",
       "Carson Cooper",
       "Kevon Looney",
+      "Arthur Kaluma",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Walker Kessler"
     ]
   },
   "MEM": {
