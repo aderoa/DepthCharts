@@ -832,18 +832,19 @@
     "PG": [
       "Tyrese Maxey",
       "Labaron Philon",
-      "Caleb Love",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
       "VJ Edgecombe",
       "Anfernee Simons",
-      "Rayan Rupert",
+      "Caleb Love",
       "__SEPARATOR__"
     ],
     "SF": [
       "Jaylen Brown",
       "Kentavious Caldwell-Pope",
+      "Rayan Rupert",
       "__SEPARATOR__",
       "LeBron James"
     ],
@@ -857,7 +858,6 @@
     "C": [
       "Adem Bona",
       "Dean Wade",
-      "Tacko Fall",
       "Tacko Fall",
       "__SEPARATOR__",
       "Ariel Hukporti"
