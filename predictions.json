@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:26:19.598Z",
+  "generated_at": "2026-12-31T23:32:24.864Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -523,12 +523,12 @@
         ],
         "SF": [
           "Andrew Wiggins",
+          "Keshad Johnson",
           "Tim Hardaway Jr"
         ],
         "PF": [
           "Nikola Jovic",
-          "Simone Fontecchio",
-          "Keshad Johnson"
+          "Simone Fontecchio"
         ],
         "C": [
           "Bobby Portis",
@@ -761,7 +761,8 @@
         "SF": [
           "Dean Wade",
           "Jabari Walker",
-          "Rayan Rupert"
+          "Rayan Rupert",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dominick Barlow",
