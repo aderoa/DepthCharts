@@ -306,6 +306,7 @@
       "Daniss Jenkins",
       "Ebuka Okorie",
       "Elijah Harkless",
+      "__SPACER__",
       "__SEPARATOR__",
       "Cade Cunningham"
     ],
@@ -313,12 +314,14 @@
       "Isaiah Joe",
       "Chaz Lanier",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Taurean Prince"
     ],
     "SF": [
       "Duncan Robinson",
       "Kevin Huerter",
+      "Javonte Green",
       "__SPACER__",
       "__SEPARATOR__",
       "John Collins"
@@ -326,9 +329,8 @@
     "PF": [
       "Ausar Thompson",
       "Ron Holland",
-      "Javonte Green",
-      "__SEPARATOR__",
-      "Tolu Smith"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
       "Jalen Duren",
