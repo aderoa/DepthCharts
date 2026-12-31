@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:57:49.544Z",
+  "generated_at": "2026-12-31T21:17:46.118Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -557,7 +557,8 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Jaime Jaquez"
+          "Jaime Jaquez",
+          "Lajae Jones"
         ],
         "PF": [
           "Nate Ament",
@@ -641,7 +642,7 @@
     "NYK": {
       "starters": {
         "PG": "Jalen Brunson",
-        "SG": "OG Anunoby",
+        "SG": "Jordan Clarkson",
         "SF": "Mikal Bridges",
         "PF": "Josh Hart",
         "C": "Karl-Anthony Towns"
@@ -653,18 +654,16 @@
           "Miles McBride"
         ],
         "SG": [
-          "Jordan Clarkson",
-          "Tyler Kolek"
+          "Tyler Kolek",
+          "OG Anunoby"
         ],
         "SF": [
-          "Landry Shamet",
+          "Dalton Knecht",
           "Tyler Nickel",
-          "Otega Oweh",
-          "Lajae Jones"
+          "Landry Shamet"
         ],
         "PF": [
           "Pacome Dadiet",
-          "Dalton Knecht",
           "Mohamed Diawara"
         ],
         "C": [
