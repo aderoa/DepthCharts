@@ -673,7 +673,6 @@
   "NOP": {
     "PG": [
       "Jeremiah Fears",
-      "Bryce McGowens",
       "Jaron Pierre",
       "__SPACER__",
       "__SEPARATOR__"
@@ -686,10 +685,10 @@
       "__SEPARATOR__"
     ],
     "SF": [
+      "Bryce McGowens",
       "Trendon Watford",
       "Bennedict Mathurin",
       "AJ Johnson",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Michael Porter"
@@ -698,6 +697,7 @@
       "Zion Williamson",
       "Derik Queen",
       "Julian Reese",
+      "__SPACER__",
       "__SEPARATOR__",
       "Saddiq Bey"
     ],
@@ -845,7 +845,8 @@
       "Kentavious Caldwell-Pope",
       "Jabari Walker",
       "__SEPARATOR__",
-      "LeBron James"
+      "LeBron James",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
