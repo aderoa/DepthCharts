@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:20:25.538Z",
+  "generated_at": "2026-12-31T00:20:32.305Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -289,12 +289,11 @@
         ],
         "SF": [
           "Kevin Huerter",
+          "Javonte Green",
           "John Collins"
         ],
         "PF": [
-          "Ron Holland",
-          "Javonte Green",
-          "Tolu Smith"
+          "Ron Holland"
         ],
         "C": [
           "Paul Reed",
