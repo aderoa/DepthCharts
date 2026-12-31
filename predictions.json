@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:50:09.800Z",
+  "generated_at": "2026-12-31T22:50:17.633Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -863,12 +863,12 @@
         ],
         "SF": [
           "Daeqwon Plowden",
-          "De'Andre Hunter",
           "Leaky Black"
         ],
         "PF": [
           "Alex Karaban",
-          "Dylan Cardwell"
+          "Dylan Cardwell",
+          "De'Andre Hunter"
         ],
         "C": [
           "Maxime Raynaud",
