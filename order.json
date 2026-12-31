@@ -446,11 +446,10 @@
   },
   "LAC": {
     "PG": [
+      "Darius Garland",
       "Keaton Wagler",
       "Jalen Pickett",
-      "__SPACER__",
-      "__SEPARATOR__",
-      "Darius Garland"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Kobe Sanders",
@@ -469,6 +468,7 @@
     "PF": [
       "Aaron Gordon",
       "Zeke Nnaji",
+      "__SPACER__",
       "__SEPARATOR__",
       "Baba Miller"
     ],
