@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:16:51.041Z",
+  "generated_at": "2026-12-31T20:18:38.489Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -542,7 +542,7 @@
         "PG": "Brayden Burries",
         "SG": "Tyler Herro",
         "SF": "AJ Green",
-        "PF": "Nate Ament",
+        "PF": "Pete Nance",
         "C": "Kel'el Ware"
       },
       "bench": {
@@ -557,11 +557,10 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Jaime Jaquez",
-          "Lajae Jones"
+          "Jaime Jaquez"
         ],
         "PF": [
-          "Pete Nance",
+          "Nate Ament",
           "Kyle Kuzma"
         ],
         "C": [
