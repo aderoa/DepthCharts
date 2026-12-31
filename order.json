@@ -338,6 +338,7 @@
   },
   "GSW": {
     "PG": [
+      "Brandin Podziemski",
       "Will Richard",
       "LJ Cryer",
       "__SPACER__",
@@ -345,29 +346,29 @@
       "Stephen Curry"
     ],
     "SG": [
-      "Brandin Podziemski",
+      "Yaxel Lendeborg",
       "Brandon Williams",
       "__SPACER__",
       "__SEPARATOR__",
       "De'Anthony Melton"
     ],
     "SF": [
-      "Yaxel Lendeborg",
+      "Gui Santos",
       "Georges Niang",
-      "Gary Payton II",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Gary Payton II"
     ],
     "PF": [
-      "Gui Santos",
-      "Graham Ike",
       "Malevy Leons",
+      "Graham Ike",
       "__SEPARATOR__",
       "Jimmy Butler"
     ],
     "C": [
       "Charles Bassey",
       "Al Horford",
+      "__SPACER__",
       "__SEPARATOR__",
       "Anthony Davis"
     ]
