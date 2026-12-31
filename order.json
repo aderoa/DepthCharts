@@ -1085,14 +1085,14 @@
   "WAS": {
     "PG": [
       "Trae Young",
-      "Carlton Carrington",
+      "__SPACER__",
       "Tre Mann",
       "__SEPARATOR__",
       "Kyshawn George"
     ],
     "SG": [
       "Tre Johnson",
-      "__SPACER__",
+      "Carlton Carrington",
       "__SPACER__",
       "__SEPARATOR__",
       "Jamir Watkins"
