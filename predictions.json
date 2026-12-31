@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:19:32.475Z",
+  "generated_at": "2026-12-31T20:56:49.327Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -564,8 +564,8 @@
           "Kyle Kuzma"
         ],
         "C": [
-          "Jericho Sims",
           "Bogoljub Markovic",
+          "Jericho Sims",
           "Myles Turner"
         ]
       }
@@ -624,7 +624,8 @@
         "SF": [
           "Trendon Watford",
           "AJ Johnson",
-          "Saddiq Bey"
+          "Saddiq Bey",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Karlo Matkovic",
