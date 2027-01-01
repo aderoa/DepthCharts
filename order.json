@@ -978,7 +978,6 @@
       "Dylan Harper",
       "Ja'Kobi Gillespie",
       "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
@@ -990,8 +989,9 @@
       "Stephon Castle"
     ],
     "SF": [
-      "Tobias Harris",
       "Harrison Barnes",
+      "Tobias Harris",
+      "__SPACER__",
       "__SEPARATOR__",
       "Keldon Johnson"
     ],
