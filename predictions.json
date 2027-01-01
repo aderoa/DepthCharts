@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:34:36.285Z",
+  "generated_at": "2027-01-01T01:43:46.412Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -643,9 +643,9 @@
     "NYK": {
       "starters": {
         "PG": "Jalen Brunson",
-        "SG": "Jordan Clarkson",
-        "SF": "Mikal Bridges",
-        "PF": "Josh Hart",
+        "SG": "Mikal Bridges",
+        "SF": "Josh Hart",
+        "PF": "Pacome Dadiet",
         "C": "Karl-Anthony Towns"
       },
       "bench": {
@@ -659,13 +659,12 @@
           "OG Anunoby"
         ],
         "SF": [
-          "Dalton Knecht",
+          "Jordan Clarkson",
           "Tyler Nickel",
-          "Landry Shamet",
-          "Otega Oweh"
+          "Landry Shamet"
         ],
         "PF": [
-          "Pacome Dadiet",
+          "Dalton Knecht",
           "Mohamed Diawara"
         ],
         "C": [
