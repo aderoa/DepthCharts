@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:09:23.760Z",
+  "generated_at": "2027-01-01T00:17:54.628Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -614,19 +614,18 @@
       },
       "bench": {
         "PG": [
-          "Herb Jones",
-          "Jaron Pierre"
+          "Terance Mann",
+          "Jaron Pierre",
+          "Herb Jones"
         ],
         "SG": [
           "Bennedict Mathurin",
-          "Terance Mann",
+          "AJ Johnson",
           "Michael Porter"
         ],
         "SF": [
           "Trendon Watford",
-          "AJ Johnson",
-          "Saddiq Bey",
-          "Trey Kaufman-Renn"
+          "Saddiq Bey"
         ],
         "PF": [
           "Karlo Matkovic",
