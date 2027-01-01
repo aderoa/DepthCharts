@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:53:37.658Z",
+  "generated_at": "2027-01-01T22:55:33.189Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -626,7 +626,8 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Julian Reese"
+          "Julian Reese",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
@@ -890,20 +891,20 @@
           "De'Aaron Fox"
         ],
         "SG": [
-          "Harrison Barnes",
           "David Jones",
           "Stephon Castle"
         ],
         "SF": [
-          "Tobias Harris",
+          "Harrison Barnes",
           "Keldon Johnson"
         ],
         "PF": [
-          "Luke Kornet",
+          "Tobias Harris",
           "Maliq Brown",
           "Julian Champagnie"
         ],
         "C": [
+          "Luke Kornet",
           "Tarris Reed",
           "Jayden Quaintance"
         ]
