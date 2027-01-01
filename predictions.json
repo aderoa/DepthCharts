@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:47:57.151Z",
+  "generated_at": "2027-01-01T01:17:47.239Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -626,7 +626,8 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Julian Reese"
+          "Julian Reese",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Karlo Matkovic",
@@ -777,7 +778,7 @@
     },
     "PHX": {
       "starters": {
-        "PG": "Dejounte Murray",
+        "PG": "Collin Gillespie",
         "SG": "Devin Booker",
         "SF": "Ryan Dunn",
         "PF": "Miles Bridges",
@@ -785,12 +786,12 @@
       },
       "bench": {
         "PG": [
-          "Collin Gillespie",
-          "Pat Spencer"
+          "Jamaree Bouyea",
+          "Pat Spencer",
+          "Dejounte Murray"
         ],
         "SG": [
-          "Jordan Goodwin",
-          "Jamaree Bouyea"
+          "Jordan Goodwin"
         ],
         "SF": [
           "Luke Kennard",
