@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:53:12.558Z",
+  "generated_at": "2027-01-01T22:53:37.658Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -610,7 +610,7 @@
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
         "SF": "Bryce McGowens",
-        "PF": "Trendon Watford",
+        "PF": "Zion Williamson",
         "C": "Derik Queen"
       },
       "bench": {
@@ -626,13 +626,12 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Julian Reese",
-          "Trey Kaufman-Renn"
+          "Julian Reese"
         ],
         "PF": [
+          "Trendon Watford",
           "Karlo Matkovic",
-          "Malik Dia",
-          "Zion Williamson"
+          "Malik Dia"
         ],
         "C": [
           "Yves Missi",
