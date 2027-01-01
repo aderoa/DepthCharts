@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:48:50.449Z",
+  "generated_at": "2027-01-01T19:48:55.177Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -879,8 +879,8 @@
     "SAS": {
       "starters": {
         "PG": "Dylan Harper",
-        "SG": "Jordan McLaughlin",
-        "SF": "Devin Vassell",
+        "SG": "Devin Vassell",
+        "SF": "Harrison Barnes",
         "PF": "Carter Bryant",
         "C": "Victor Wembanyama"
       },
@@ -890,12 +890,12 @@
           "De'Aaron Fox"
         ],
         "SG": [
+          "Jordan McLaughlin",
           "David Jones",
           "Stephon Castle"
         ],
         "SF": [
           "Tobias Harris",
-          "Harrison Barnes",
           "Keldon Johnson"
         ],
         "PF": [
