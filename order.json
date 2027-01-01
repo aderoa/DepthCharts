@@ -576,7 +576,6 @@
     "SF": [
       "Myron Gardner",
       "Simone Fontecchio",
-      "__SPACER__",
       "Keshad Johnson",
       "__SPACER__",
       "__SEPARATOR__",
@@ -584,12 +583,13 @@
     ],
     "PF": [
       "Giannis Antetokounmpo",
-      "Nikola Jovic",
       "Pelle Larsson",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "C": [
       "Bam Adebayo",
+      "Nikola Jovic",
       "Bobby Portis",
       "Nick Richards",
       "Vladislav Goldin",
