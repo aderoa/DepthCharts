@@ -841,19 +841,15 @@
       "Jaylen Brown",
       "Anfernee Simons",
       "Caleb Love",
-      "__SPACER__",
-      "__SPACER__",
-      "__SPACER__",
       "__SEPARATOR__",
-      "VJ Edgecombe",
-      "Kentavious Caldwell-Pope"
+      "VJ Edgecombe"
     ],
     "SF": [
       "LeBron James",
       "Dean Wade",
-      "__SPACER__",
       "Rayan Rupert",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Kentavious Caldwell-Pope"
     ],
     "PF": [
       "Dominick Barlow",
@@ -865,7 +861,6 @@
       "Joel Embiid",
       "Adem Bona",
       "Tacko Fall",
-      "__SPACER__",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ]
