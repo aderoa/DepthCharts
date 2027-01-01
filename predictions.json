@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:02:39.049Z",
+  "generated_at": "2027-01-01T23:02:42.192Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -915,7 +915,7 @@
         "PG": "Jamal Shead",
         "SG": "Ja'Kobe Walter",
         "SF": "RJ Barrett",
-        "PF": "Jamison Battle",
+        "PF": "Allen Graves",
         "C": "Collin Murray-Boyles"
       },
       "bench": {
@@ -929,11 +929,11 @@
           "Kawhi Leonard"
         ],
         "SF": [
-          "Allen Graves",
           "Malachi Smith",
           "Scottie Barnes"
         ],
         "PF": [
+          "Jamison Battle",
           "Kyle Anderson",
           "Trayce Jackson-Davis"
         ],
