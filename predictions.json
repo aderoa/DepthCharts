@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:49:04.915Z",
+  "generated_at": "2027-01-01T21:43:32.995Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -878,19 +878,19 @@
     },
     "SAS": {
       "starters": {
-        "PG": "Dylan Harper",
-        "SG": "Devin Vassell",
-        "SF": "Harrison Barnes",
+        "PG": "Ja'Kobi Gillespie",
+        "SG": "Dylan Harper",
+        "SF": "Devin Vassell",
         "PF": "Carter Bryant",
         "C": "Victor Wembanyama"
       },
       "bench": {
         "PG": [
-          "Ja'Kobi Gillespie",
+          "Jordan McLaughlin",
           "De'Aaron Fox"
         ],
         "SG": [
-          "Jordan McLaughlin",
+          "Harrison Barnes",
           "David Jones",
           "Stephon Castle"
         ],
