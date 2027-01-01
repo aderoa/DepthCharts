@@ -272,26 +272,31 @@
       "Jamal Murray",
       "Ryan Nembhard",
       "Tyus Jones",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "SG": [
+      "Christian Braun",
       "Kris Dunn",
       "Julian Strawther",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Spencer Jones"
     ],
     "SF": [
-      "Christian Braun",
+      "Cameron Johnson",
       "Alpha Diallo",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Derrick Jones"
     ],
     "PF": [
-      "Cameron Johnson",
+      "Trevon Brazile",
       "Bryce Hopkins",
-      "__SPACER__",
       "Cam Whitmore",
+      "__SPACER__",
       "__SEPARATOR__",
       "Rui Hachimura"
     ],
@@ -299,8 +304,7 @@
       "Nikola Jokic",
       "Marvin Bagley",
       "DaRon Holmes",
-      "__SEPARATOR__",
-      "Trevon Brazile"
+      "__SEPARATOR__"
     ]
   },
   "DET": {
@@ -731,7 +735,8 @@
       "Jordan Clarkson",
       "Tyler Nickel",
       "__SEPARATOR__",
-      "Landry Shamet"
+      "Landry Shamet",
+      "Otega Oweh"
     ],
     "PF": [
       "Pacome Dadiet",
