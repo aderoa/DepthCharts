@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:02:52.232Z",
+  "generated_at": "2027-01-01T23:32:41.723Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -745,9 +745,9 @@
     "PHI": {
       "starters": {
         "PG": "Tyrese Maxey",
-        "SG": "VJ Edgecombe",
-        "SF": "Jaylen Brown",
-        "PF": "LeBron James",
+        "SG": "Jaylen Brown",
+        "SF": "LeBron James",
+        "PF": "Dominick Barlow",
         "C": "Joel Embiid"
       },
       "bench": {
@@ -756,17 +756,16 @@
           "Labaron Philon"
         ],
         "SG": [
-          "Kentavious Caldwell-Pope",
-          "Caleb Love"
+          "Caleb Love",
+          "VJ Edgecombe",
+          "Kentavious Caldwell-Pope"
         ],
         "SF": [
           "Dean Wade",
           "Jabari Walker",
-          "Rayan Rupert",
-          "Vsevolod Ishchenko"
+          "Rayan Rupert"
         ],
         "PF": [
-          "Dominick Barlow",
           "Justin Edwards"
         ],
         "C": [
