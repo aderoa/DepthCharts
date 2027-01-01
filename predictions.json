@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:55:33.189Z",
+  "generated_at": "2027-01-01T23:02:39.049Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -915,8 +915,8 @@
         "PG": "Jamal Shead",
         "SG": "Ja'Kobe Walter",
         "SF": "RJ Barrett",
-        "PF": "Collin Murray-Boyles",
-        "C": "Jakob Poeltl"
+        "PF": "Jamison Battle",
+        "C": "Collin Murray-Boyles"
       },
       "bench": {
         "PG": [
@@ -925,21 +925,21 @@
         ],
         "SG": [
           "Alijah Martin",
-          "Tyreke Key"
+          "Tyreke Key",
+          "Kawhi Leonard"
         ],
         "SF": [
           "Allen Graves",
           "Malachi Smith",
-          "Kawhi Leonard"
+          "Scottie Barnes"
         ],
         "PF": [
-          "Jamison Battle",
           "Kyle Anderson",
-          "Scottie Barnes"
+          "Trayce Jackson-Davis"
         ],
         "C": [
           "Nate Bittle",
-          "Trayce Jackson-Davis"
+          "Jakob Poeltl"
         ]
       }
     },
