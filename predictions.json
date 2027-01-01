@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:32:41.723Z",
+  "generated_at": "2027-01-01T23:32:49.527Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -752,21 +752,21 @@
       },
       "bench": {
         "PG": [
-          "Anfernee Simons",
           "Labaron Philon"
         ],
         "SG": [
+          "Anfernee Simons",
           "Caleb Love",
           "VJ Edgecombe",
           "Kentavious Caldwell-Pope"
         ],
         "SF": [
           "Dean Wade",
-          "Jabari Walker",
           "Rayan Rupert"
         ],
         "PF": [
-          "Justin Edwards"
+          "Justin Edwards",
+          "Jabari Walker"
         ],
         "C": [
           "Adem Bona",
