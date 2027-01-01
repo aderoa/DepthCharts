@@ -49,30 +49,32 @@
       "Paul George",
       "Sam Hauser",
       "Ron Harper Jr",
-      "Devin Carter",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Devin Carter"
     ],
     "SF": [
-      "Jayson Tatum",
       "Baylor Scheierman",
       "Dillon Mitchell",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SEPARATOR__",
+      "Jayson Tatum"
     ],
     "PF": [
       "Jordan Walsh",
       "Hugo Gonzalez",
       "Chris Cenac",
-      "Amari Williams",
-      "__SEPARATOR__",
-      "__SPACER__"
+      "__SPACER__",
+      "__SEPARATOR__"
     ],
     "C": [
       "Neemias Queta",
-      "Mitchell Robinson",
       "Luka Garza",
+      "Amari Williams",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Mitchell Robinson"
     ]
   },
   "BKN": {
