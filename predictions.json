@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:43:17.929Z",
+  "generated_at": "2027-01-01T00:43:27.560Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -675,8 +675,8 @@
     "OKC": {
       "starters": {
         "PG": "Shai Gilgeous-Alexander",
-        "SG": "Bennett Stirtz",
-        "SF": "Alex Caruso",
+        "SG": "Alex Caruso",
+        "SF": "Jared McCain",
         "PF": "Kenrich Williams",
         "C": "Isaiah Hartenstein"
       },
@@ -686,12 +686,12 @@
           "Cason Wallace"
         ],
         "SG": [
-          "Nique Clifford",
+          "Bennett Stirtz",
           "Brooks Barnhizer",
           "Ajay Mitchell"
         ],
         "SF": [
-          "Jared McCain",
+          "Nique Clifford",
           "Micah Peavy",
           "Jalen Williams"
         ],
