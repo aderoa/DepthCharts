@@ -975,21 +975,21 @@
   },
   "SAS": {
     "PG": [
-      "Dylan Harper",
       "Ja'Kobi Gillespie",
-      "__SPACER__",
+      "Jordan McLaughlin",
       "__SEPARATOR__",
       "De'Aaron Fox"
     ],
     "SG": [
-      "Devin Vassell",
-      "Jordan McLaughlin",
+      "Dylan Harper",
+      "Harrison Barnes",
+      "__SPACER__",
       "David Jones",
       "__SEPARATOR__",
       "Stephon Castle"
     ],
     "SF": [
-      "Harrison Barnes",
+      "Devin Vassell",
       "Tobias Harris",
       "__SPACER__",
       "__SEPARATOR__",
@@ -1004,8 +1004,8 @@
     ],
     "C": [
       "Victor Wembanyama",
-      "__SPACER__",
       "Tarris Reed",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jayden Quaintance"
     ]
