@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:42:32.337Z",
+  "generated_at": "2027-01-01T00:43:04.270Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -619,16 +619,16 @@
           "Herb Jones"
         ],
         "SG": [
-          "Bennedict Mathurin",
           "AJ Johnson",
           "Michael Porter"
         ],
         "SF": [
+          "Bennedict Mathurin",
+          "Julian Reese",
           "Saddiq Bey"
         ],
         "PF": [
           "Karlo Matkovic",
-          "Julian Reese",
           "Zion Williamson"
         ],
         "C": [
