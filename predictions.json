@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:34:20.903Z",
+  "generated_at": "2027-01-01T01:34:33.274Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -528,12 +528,12 @@
           "Tim Hardaway Jr"
         ],
         "PF": [
-          "Nikola Jovic",
-          "Pelle Larsson"
+          "Pelle Larsson",
+          "Nick Richards"
         ],
         "C": [
+          "Nikola Jovic",
           "Bobby Portis",
-          "Nick Richards",
           "Vladislav Goldin"
         ]
       }
