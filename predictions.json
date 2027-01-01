@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:43:46.412Z",
+  "generated_at": "2027-01-01T19:47:58.843Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -39,7 +39,7 @@
       "starters": {
         "PG": "Derrick White",
         "SG": "Paul George",
-        "SF": "Jayson Tatum",
+        "SF": "Baylor Scheierman",
         "PF": "Jordan Walsh",
         "C": "Neemias Queta"
       },
@@ -54,17 +54,17 @@
           "Devin Carter"
         ],
         "SF": [
-          "Baylor Scheierman",
-          "Dillon Mitchell"
+          "Dillon Mitchell",
+          "Jayson Tatum"
         ],
         "PF": [
           "Hugo Gonzalez",
-          "Chris Cenac",
-          "Amari Williams"
+          "Chris Cenac"
         ],
         "C": [
-          "Mitchell Robinson",
-          "Luka Garza"
+          "Luka Garza",
+          "Amari Williams",
+          "Mitchell Robinson"
         ]
       }
     },
