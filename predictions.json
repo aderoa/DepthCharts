@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:43:04.270Z",
+  "generated_at": "2027-01-01T00:43:08.139Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -629,12 +629,12 @@
         ],
         "PF": [
           "Karlo Matkovic",
+          "Malik Dia",
           "Zion Williamson"
         ],
         "C": [
           "Yves Missi",
-          "DeAndre Jordan",
-          "Malik Dia"
+          "DeAndre Jordan"
         ]
       }
     },
