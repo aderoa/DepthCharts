@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:43:08.139Z",
+  "generated_at": "2027-01-01T00:43:17.929Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -508,7 +508,7 @@
       "starters": {
         "PG": "Davion Mitchell",
         "SG": "Klay Thompson",
-        "SF": "Pelle Larsson",
+        "SF": "Myron Gardner",
         "PF": "Giannis Antetokounmpo",
         "C": "Bam Adebayo"
       },
@@ -518,11 +518,11 @@
           "Tre Donaldson"
         ],
         "SG": [
-          "Myron Gardner",
+          "Andrew Wiggins",
           "Dru Smith"
         ],
         "SF": [
-          "Andrew Wiggins",
+          "Pelle Larsson",
           "Keshad Johnson",
           "Tim Hardaway Jr"
         ],
