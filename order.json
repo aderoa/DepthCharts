@@ -675,6 +675,7 @@
       "Jeremiah Fears",
       "Terance Mann",
       "Jaron Pierre",
+      "__SPACER__",
       "__SEPARATOR__",
       "Herb Jones"
     ],
@@ -682,19 +683,23 @@
       "Jalen Green",
       "AJ Johnson",
       "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__",
       "Michael Porter"
     ],
     "SF": [
       "Bryce McGowens",
       "Bennedict Mathurin",
+      "Julian Reese",
+      "__SPACER__",
       "__SEPARATOR__",
       "Saddiq Bey"
     ],
     "PF": [
       "Trendon Watford",
       "Karlo Matkovic",
-      "Julian Reese",
+      "Malik Dia",
+      "__SPACER__",
       "__SEPARATOR__",
       "Zion Williamson"
     ],
@@ -702,7 +707,7 @@
       "Derik Queen",
       "Yves Missi",
       "DeAndre Jordan",
-      "Malik Dia",
+      "__SPACER__",
       "__SEPARATOR__"
     ]
   },
