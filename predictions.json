@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:48:09.675Z",
+  "generated_at": "2027-01-01T19:48:12.816Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -39,7 +39,7 @@
       "starters": {
         "PG": "Derrick White",
         "SG": "Sam Hauser",
-        "SF": "Baylor Scheierman",
+        "SF": "Paul George",
         "PF": "Jordan Walsh",
         "C": "Neemias Queta"
       },
@@ -49,11 +49,11 @@
           "Mike Conley"
         ],
         "SG": [
-          "Paul George",
           "Ron Harper Jr",
           "Devin Carter"
         ],
         "SF": [
+          "Baylor Scheierman",
           "Dillon Mitchell",
           "Jayson Tatum"
         ],
