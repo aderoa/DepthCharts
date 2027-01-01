@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:18:03.752Z",
+  "generated_at": "2027-01-01T00:42:32.337Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -609,8 +609,8 @@
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
         "SF": "Bryce McGowens",
-        "PF": "Derik Queen",
-        "C": "DeAndre Jordan"
+        "PF": "Trendon Watford",
+        "C": "Derik Queen"
       },
       "bench": {
         "PG": [
@@ -624,7 +624,6 @@
           "Michael Porter"
         ],
         "SF": [
-          "Trendon Watford",
           "Saddiq Bey"
         ],
         "PF": [
@@ -634,6 +633,7 @@
         ],
         "C": [
           "Yves Missi",
+          "DeAndre Jordan",
           "Malik Dia"
         ]
       }
