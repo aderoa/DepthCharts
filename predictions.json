@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:36:11.064Z",
+  "generated_at": "2027-01-01T00:09:19.243Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -945,7 +945,7 @@
     "UTA": {
       "starters": {
         "PG": "Keyonte George",
-        "SG": "Ace Bailey",
+        "SG": "Brice Sensabaugh",
         "SF": "Sviatoslav Mykhailiuk",
         "PF": "Lauri Markkanen",
         "C": "Jaren Jackson Jr"
@@ -953,14 +953,14 @@
       "bench": {
         "PG": [
           "Isaiah Collier",
-          "Chucky Hepburn"
+          "Chucky Hepburn",
+          "Ace Bailey"
         ],
         "SG": [
           "Cam Thomas",
           "Darryn Peterson"
         ],
         "SF": [
-          "Brice Sensabaugh",
           "Harrison Ingram",
           "Josh Green"
         ],
