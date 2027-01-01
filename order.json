@@ -839,25 +839,25 @@
       "__SEPARATOR__"
     ],
     "SG": [
-      "VJ Edgecombe",
-      "Kentavious Caldwell-Pope",
+      "Jaylen Brown",
       "Caleb Love",
       "__SPACER__",
-      "__SEPARATOR__"
+      "__SPACER__",
+      "__SPACER__",
+      "__SEPARATOR__",
+      "VJ Edgecombe",
+      "Kentavious Caldwell-Pope"
     ],
     "SF": [
-      "Jaylen Brown",
+      "LeBron James",
       "Dean Wade",
       "Jabari Walker",
       "Rayan Rupert",
-      "__SEPARATOR__",
-      "Vsevolod Ishchenko"
+      "__SEPARATOR__"
     ],
     "PF": [
-      "LeBron James",
       "Dominick Barlow",
       "Justin Edwards",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__"
     ],
@@ -865,6 +865,7 @@
       "Joel Embiid",
       "Adem Bona",
       "Tacko Fall",
+      "__SPACER__",
       "__SEPARATOR__",
       "Ariel Hukporti"
     ]
