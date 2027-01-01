@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:43:43.487Z",
+  "generated_at": "2027-01-01T22:53:09.492Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -240,9 +240,9 @@
     "DEN": {
       "starters": {
         "PG": "Jamal Murray",
-        "SG": "Kris Dunn",
-        "SF": "Christian Braun",
-        "PF": "Cameron Johnson",
+        "SG": "Christian Braun",
+        "SF": "Cameron Johnson",
+        "PF": "Trevon Brazile",
         "C": "Nikola Jokic"
       },
       "bench": {
@@ -251,10 +251,11 @@
           "Tyus Jones"
         ],
         "SG": [
-          "Julian Strawther",
+          "Kris Dunn",
           "Spencer Jones"
         ],
         "SF": [
+          "Julian Strawther",
           "Alpha Diallo",
           "Derrick Jones"
         ],
@@ -265,8 +266,7 @@
         ],
         "C": [
           "Marvin Bagley",
-          "DaRon Holmes",
-          "Trevon Brazile"
+          "DaRon Holmes"
         ]
       }
     },
@@ -661,7 +661,8 @@
         "SF": [
           "Jordan Clarkson",
           "Tyler Nickel",
-          "Landry Shamet"
+          "Landry Shamet",
+          "Otega Oweh"
         ],
         "PF": [
           "Dalton Knecht",
