@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:43:27.560Z",
+  "generated_at": "2027-01-01T00:43:32.081Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -123,7 +123,8 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley"
+          "Liam McNeeley",
+          "Lajae Jones"
         ],
         "PF": [
           "Grant Williams",
@@ -677,7 +678,7 @@
         "PG": "Shai Gilgeous-Alexander",
         "SG": "Alex Caruso",
         "SF": "Jared McCain",
-        "PF": "Kenrich Williams",
+        "PF": "Aday Mara",
         "C": "Isaiah Hartenstein"
       },
       "bench": {
@@ -696,12 +697,12 @@
           "Jalen Williams"
         ],
         "PF": [
-          "Jaylin Williams",
+          "Kenrich Williams",
           "Josh Dix",
           "Chet Holmgren"
         ],
         "C": [
-          "Aday Mara",
+          "Jaylin Williams",
           "Thomas Sorber"
         ]
       }
