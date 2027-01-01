@@ -1020,9 +1020,9 @@
   },
   "TOR": {
     "PG": [
+      "Immanuel Quickley",
       "Jamal Shead",
       "Jaden Bradley",
-      "Immanuel Quickley",
       "__SEPARATOR__"
     ],
     "SG": [
@@ -1034,13 +1034,13 @@
     ],
     "SF": [
       "RJ Barrett",
-      "Allen Graves",
+      "__SPACER__",
       "Malachi Smith",
       "__SEPARATOR__",
       "Scottie Barnes"
     ],
     "PF": [
-      "__SPACER__",
+      "Allen Graves",
       "Jamison Battle",
       "Kyle Anderson",
       "__SEPARATOR__",
