@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:48:28.282Z",
+  "generated_at": "2027-01-01T19:48:50.449Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -878,10 +878,10 @@
     },
     "SAS": {
       "starters": {
-        "PG": "Stephon Castle",
-        "SG": "Dylan Harper",
+        "PG": "Dylan Harper",
+        "SG": "Jordan McLaughlin",
         "SF": "Devin Vassell",
-        "PF": "Julian Champagnie",
+        "PF": "Carter Bryant",
         "C": "Victor Wembanyama"
       },
       "bench": {
@@ -890,8 +890,8 @@
           "De'Aaron Fox"
         ],
         "SG": [
-          "Jordan McLaughlin",
-          "David Jones"
+          "David Jones",
+          "Stephon Castle"
         ],
         "SF": [
           "Tobias Harris",
@@ -899,13 +899,13 @@
           "Keldon Johnson"
         ],
         "PF": [
-          "Carter Bryant",
           "Maliq Brown",
-          "Jayden Quaintance"
+          "Julian Champagnie"
         ],
         "C": [
           "Luke Kornet",
-          "Tarris Reed"
+          "Tarris Reed",
+          "Jayden Quaintance"
         ]
       }
     },
