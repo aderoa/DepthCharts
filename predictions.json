@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:41:26.211Z",
+  "generated_at": "2027-01-02T00:41:34.547Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -543,7 +543,7 @@
         "PG": "Brayden Burries",
         "SG": "Tyler Herro",
         "SF": "AJ Green",
-        "PF": "Pete Nance",
+        "PF": "Nate Ament",
         "C": "Kel'el Ware"
       },
       "bench": {
@@ -558,11 +558,10 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Jaime Jaquez",
-          "Lajae Jones"
+          "Jaime Jaquez"
         ],
         "PF": [
-          "Nate Ament",
+          "Pete Nance",
           "Kyle Kuzma"
         ],
         "C": [
@@ -762,7 +761,8 @@
         "SF": [
           "Jabari Walker",
           "Rayan Rupert",
-          "Kentavious Caldwell-Pope"
+          "Kentavious Caldwell-Pope",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dominick Barlow",
