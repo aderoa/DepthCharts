@@ -231,35 +231,37 @@
     "PG": [
       "Walter Clayton",
       "Sergio De Larrea",
+      "__SPACER__",
       "__SEPARATOR__",
       "Kyrie Irving"
     ],
     "SG": [
       "Zaccharie Risacher",
       "Marcus Sasser",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jett Howard"
     ],
     "SF": [
-      "Naji Marshall",
+      "Caleb Martin",
       "Max Christie",
-      "Zaccharie Risacher",
       "__SEPARATOR__",
-      "Cooper Flagg",
-      "Caleb Martin"
+      "Cooper Flagg"
     ],
     "PF": [
-      "Morez Johnson",
+      "Naji Marshall",
       "Tarik Biberovic",
+      "__SPACER__",
       "__SEPARATOR__",
       "PJ Washington",
       "Tobi Lawal"
     ],
     "C": [
+      "Morez Johnson",
       "Moussa Cisse",
       "Santiago Aldama",
-      "__SEPARATOR__",
       "Daniel Gafford",
+      "__SEPARATOR__",
       "Dereck Lively"
     ]
   },
