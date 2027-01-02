@@ -870,21 +870,23 @@
   },
   "PHX": {
     "PG": [
+      "Dejounte Murray",
       "Collin Gillespie",
-      "Jamaree Bouyea",
+      "__SPACER__",
       "Pat Spencer",
-      "__SEPARATOR__",
-      "Dejounte Murray"
+      "__SEPARATOR__"
     ],
     "SG": [
       "Devin Booker",
       "Jordan Goodwin",
+      "Jamaree Bouyea",
       "__SPACER__",
       "__SEPARATOR__"
     ],
     "SF": [
       "Ryan Dunn",
       "Luke Kennard",
+      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Dillon Brooks"
@@ -893,6 +895,7 @@
       "Miles Bridges",
       "Rasheer Fleming",
       "Drew Timme",
+      "__SPACER__",
       "__SEPARATOR__",
       "Koa Peat"
     ],
@@ -900,6 +903,7 @@
       "Khaman Maluach",
       "Oso Ighodaro",
       "Duop Reath",
+      "__SPACER__",
       "__SEPARATOR__",
       "Mark Williams"
     ]
