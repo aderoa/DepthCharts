@@ -850,7 +850,8 @@
       "Justin Edwards",
       "Jabari Walker",
       "__SEPARATOR__",
-      "Kentavious Caldwell-Pope"
+      "Kentavious Caldwell-Pope",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dean Wade",
@@ -1063,16 +1064,15 @@
       "Ace Bailey"
     ],
     "SG": [
-      "Brice Sensabaugh",
+      "Josh Okogie",
       "Cam Thomas",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Darryn Peterson"
     ],
     "SF": [
       "Sviatoslav Mykhailiuk",
-      "Josh Okogie",
+      "Brice Sensabaugh",
       "Harrison Ingram",
       "__SEPARATOR__",
       "Josh Green"
@@ -1080,6 +1080,7 @@
     "PF": [
       "Lauri Markkanen",
       "Kyle Filipowski",
+      "__SPACER__",
       "__SEPARATOR__",
       "Jusuf Nurkic"
     ],
