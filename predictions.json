@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:59:29.972Z",
+  "generated_at": "2027-01-02T02:06:42.184Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -763,7 +763,8 @@
         "SF": [
           "Justin Edwards",
           "Jabari Walker",
-          "Kentavious Caldwell-Pope"
+          "Kentavious Caldwell-Pope",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Dominick Barlow"
@@ -945,7 +946,7 @@
     "UTA": {
       "starters": {
         "PG": "Keyonte George",
-        "SG": "Brice Sensabaugh",
+        "SG": "Josh Okogie",
         "SF": "Sviatoslav Mykhailiuk",
         "PF": "Lauri Markkanen",
         "C": "Jaren Jackson Jr"
@@ -961,7 +962,7 @@
           "Darryn Peterson"
         ],
         "SF": [
-          "Josh Okogie",
+          "Brice Sensabaugh",
           "Harrison Ingram",
           "Josh Green"
         ],
