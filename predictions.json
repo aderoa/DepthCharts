@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:48:01.224Z",
+  "generated_at": "2027-01-02T18:48:07.325Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -451,22 +451,22 @@
         ],
         "SG": [
           "Quentin Grimes",
+          "Cameron Carr",
           "Bronny James"
         ],
         "SF": [
           "Ziaire Williams",
-          "Cameron Carr",
+          "Adou Thiero",
           "Chris Manon"
         ],
         "PF": [
           "Jarred Vanderbilt",
-          "Adou Thiero",
+          "Sandro Mamukelashvili",
           "Arthur Kaluma"
         ],
         "C": [
           "Carson Cooper",
-          "Kevon Looney",
-          "Sandro Mamukelashvili"
+          "Kevon Looney"
         ]
       }
     },
