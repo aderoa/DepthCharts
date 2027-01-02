@@ -727,7 +727,6 @@
     ],
     "SG": [
       "Mikal Bridges",
-      "__SPACER__",
       "Tyler Kolek",
       "__SPACER__",
       "__SEPARATOR__",
@@ -735,23 +734,24 @@
     ],
     "SF": [
       "Josh Hart",
-      "Jordan Clarkson",
       "Tyler Nickel",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Landry Shamet",
-      "Otega Oweh"
+      "Jordan Clarkson"
     ],
     "PF": [
       "Pacome Dadiet",
       "Dalton Knecht",
+      "__SPACER__",
       "__SEPARATOR__",
-      "Mohamed Diawara"
+      "Landry Shamet"
     ],
     "C": [
       "Karl-Anthony Towns",
       "James Wiseman",
       "Andre Drummond",
-      "__SEPARATOR__"
+      "__SEPARATOR__",
+      "Mohamed Diawara"
     ]
   },
   "OKC": {
@@ -849,7 +849,8 @@
       "Dean Wade",
       "Rayan Rupert",
       "__SEPARATOR__",
-      "Kentavious Caldwell-Pope"
+      "Kentavious Caldwell-Pope",
+      "Vsevolod Ishchenko"
     ],
     "PF": [
       "Dominick Barlow",
