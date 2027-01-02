@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:04:09.353Z",
+  "generated_at": "2027-01-02T17:04:13.973Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -608,7 +608,7 @@
       "starters": {
         "PG": "Jeremiah Fears",
         "SG": "Jalen Green",
-        "SF": "Bryce McGowens",
+        "SF": "Michael Porter",
         "PF": "Zion Williamson",
         "C": "Derik Queen"
       },
@@ -620,10 +620,10 @@
         ],
         "SG": [
           "Bennedict Mathurin",
-          "AJ Johnson",
-          "Michael Porter"
+          "AJ Johnson"
         ],
         "SF": [
+          "Bryce McGowens",
           "Saddiq Bey"
         ],
         "PF": [
