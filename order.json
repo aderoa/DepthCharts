@@ -457,10 +457,12 @@
     "PG": [
       "Keaton Wagler",
       "Jalen Pickett",
+      "__SPACER__",
       "__SEPARATOR__",
       "Darius Garland"
     ],
     "SG": [
+      "Brandon Ingram",
       "Kobe Sanders",
       "Max Strus",
       "Cam Christie",
@@ -468,14 +470,13 @@
       "Bradley Beal"
     ],
     "SF": [
-      "Brandon Ingram",
+      "Aaron Gordon",
       "Gradey Dick",
       "Nick Martinelli",
       "__SEPARATOR__",
       "Jordan Miller"
     ],
     "PF": [
-      "Aaron Gordon",
       "Isaiah Jackson",
       "Zeke Nnaji",
       "__SEPARATOR__",
@@ -737,7 +738,8 @@
       "Dalton Knecht",
       "Tyler Nickel",
       "__SEPARATOR__",
-      "Jordan Clarkson"
+      "Jordan Clarkson",
+      "Otega Oweh"
     ],
     "PF": [
       "Pacome Dadiet",
