@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:32:56.494Z",
+  "generated_at": "2027-01-02T00:03:24.571Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -659,18 +659,17 @@
           "OG Anunoby"
         ],
         "SF": [
-          "Jordan Clarkson",
           "Tyler Nickel",
-          "Landry Shamet",
-          "Otega Oweh"
+          "Jordan Clarkson"
         ],
         "PF": [
           "Dalton Knecht",
-          "Mohamed Diawara"
+          "Landry Shamet"
         ],
         "C": [
           "James Wiseman",
-          "Andre Drummond"
+          "Andre Drummond",
+          "Mohamed Diawara"
         ]
       }
     },
@@ -762,7 +761,8 @@
         "SF": [
           "Dean Wade",
           "Rayan Rupert",
-          "Kentavious Caldwell-Pope"
+          "Kentavious Caldwell-Pope",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Justin Edwards",
