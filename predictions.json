@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:02:39.399Z",
+  "generated_at": "2027-01-02T18:02:46.301Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -208,16 +208,16 @@
         "PG": "Walter Clayton",
         "SG": "Zaccharie Risacher",
         "SF": "Caleb Martin",
-        "PF": "Naji Marshall",
-        "C": "Morez Johnson"
+        "PF": "Morez Johnson",
+        "C": "Daniel Gafford"
       },
       "bench": {
         "PG": [
           "Sergio De Larrea",
+          "Marcus Sasser",
           "Kyrie Irving"
         ],
         "SG": [
-          "Marcus Sasser",
           "Jett Howard"
         ],
         "SF": [
@@ -225,6 +225,7 @@
           "Cooper Flagg"
         ],
         "PF": [
+          "Naji Marshall",
           "Tarik Biberovic",
           "PJ Washington",
           "Tobi Lawal"
@@ -232,7 +233,6 @@
         "C": [
           "Moussa Cisse",
           "Santiago Aldama",
-          "Daniel Gafford",
           "Dereck Lively"
         ]
       }
