@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:03:30.987Z",
+  "generated_at": "2027-01-02T00:23:52.541Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -406,9 +406,9 @@
     "LAC": {
       "starters": {
         "PG": "Keaton Wagler",
-        "SG": "Kobe Sanders",
-        "SF": "Brandon Ingram",
-        "PF": "Aaron Gordon",
+        "SG": "Brandon Ingram",
+        "SF": "Aaron Gordon",
+        "PF": "Isaiah Jackson",
         "C": "Brook Lopez"
       },
       "bench": {
@@ -417,6 +417,7 @@
           "Darius Garland"
         ],
         "SG": [
+          "Kobe Sanders",
           "Max Strus",
           "Cam Christie",
           "Bradley Beal"
@@ -427,7 +428,6 @@
           "Jordan Miller"
         ],
         "PF": [
-          "Isaiah Jackson",
           "Zeke Nnaji",
           "Baba Miller"
         ],
@@ -661,7 +661,8 @@
         "SF": [
           "Dalton Knecht",
           "Tyler Nickel",
-          "Jordan Clarkson"
+          "Jordan Clarkson",
+          "Otega Oweh"
         ],
         "PF": [
           "James Wiseman",
