@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:04:13.973Z",
+  "generated_at": "2027-01-02T17:04:20.744Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -614,8 +614,8 @@
       },
       "bench": {
         "PG": [
-          "Terance Mann",
           "Herb Jones",
+          "Terance Mann",
           "Jaron Pierre"
         ],
         "SG": [
@@ -624,6 +624,7 @@
         ],
         "SF": [
           "Bryce McGowens",
+          "Saddiq Bey",
           "Saddiq Bey"
         ],
         "PF": [
