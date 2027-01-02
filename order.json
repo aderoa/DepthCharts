@@ -193,30 +193,26 @@
   "CLE": {
     "PG": [
       "Donovan Mitchell",
-      "Zack Austin",
-      "__SPACER__",
+      "Tyrese Proctor",
       "__SPACER__",
       "__SEPARATOR__",
       "Craig Porter"
     ],
     "SG": [
       "James Harden",
-      "Tyrese Proctor",
-      "Mario Hezonja",
-      "__SPACER__",
+      "Meleek Thomas",
+      "Zack Austin",
       "__SEPARATOR__"
     ],
     "SF": [
       "Sam Merrill",
-      "Meleek Thomas",
-      "Norchad Omier",
-      "__SPACER__",
-      "__SPACER__",
+      "Jaylon Tyson",
+      "Mario Hezonja",
       "__SEPARATOR__"
     ],
     "PF": [
       "Peyton Watson",
-      "Jaylon Tyson",
+      "Norchad Omier",
       "Ernest Udeh",
       "__SEPARATOR__",
       "Nae'Qwan Tomlin"
@@ -225,7 +221,6 @@
       "Evan Mobley",
       "Thomas Bryant",
       "Khalifa Diop",
-      "__SPACER__",
       "__SEPARATOR__",
       "Jarrett Allen"
     ]
