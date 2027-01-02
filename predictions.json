@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:18:28.470Z",
+  "generated_at": "2027-01-02T01:59:10.800Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -752,18 +752,17 @@
       },
       "bench": {
         "PG": [
+          "Anfernee Simons",
           "Labaron Philon"
         ],
         "SG": [
-          "Anfernee Simons",
+          "Rayan Rupert",
           "Caleb Love",
           "VJ Edgecombe"
         ],
         "SF": [
           "Jabari Walker",
-          "Rayan Rupert",
-          "Kentavious Caldwell-Pope",
-          "Vsevolod Ishchenko"
+          "Kentavious Caldwell-Pope"
         ],
         "PF": [
           "Dominick Barlow",
