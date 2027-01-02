@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:04:26.697Z",
+  "generated_at": "2027-01-02T17:19:12.729Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -175,13 +175,13 @@
         "PG": "Donovan Mitchell",
         "SG": "James Harden",
         "SF": "Sam Merrill",
-        "PF": "Evan Mobley",
-        "C": "Jarrett Allen"
+        "PF": "Peyton Watson",
+        "C": "Evan Mobley"
       },
       "bench": {
         "PG": [
-          "Craig Porter",
-          "Zack Austin"
+          "Zack Austin",
+          "Craig Porter"
         ],
         "SG": [
           "Tyrese Proctor",
@@ -189,17 +189,17 @@
         ],
         "SF": [
           "Meleek Thomas",
-          "Norchad Omier",
           "Jaylon Tyson"
         ],
         "PF": [
-          "Peyton Watson",
           "Ernest Udeh",
+          "Norchad Omier",
           "Nae'Qwan Tomlin"
         ],
         "C": [
           "Thomas Bryant",
-          "Khalifa Diop"
+          "Khalifa Diop",
+          "Jarrett Allen"
         ]
       }
     },
@@ -559,7 +559,8 @@
         ],
         "SF": [
           "Ousmane Dieng",
-          "Jaime Jaquez"
+          "Jaime Jaquez",
+          "Vsevolod Ishchenko"
         ],
         "PF": [
           "Pete Nance",
@@ -625,7 +626,8 @@
         ],
         "SF": [
           "Saddiq Bey",
-          "Bryce McGowens"
+          "Bryce McGowens",
+          "Trey Kaufman-Renn"
         ],
         "PF": [
           "Trendon Watford",
