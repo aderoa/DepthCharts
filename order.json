@@ -240,12 +240,14 @@
       "Kyrie Irving"
     ],
     "SG": [
+      "Zaccharie Risacher",
       "Max Christie",
       "Marcus Sasser",
       "__SEPARATOR__",
       "Jett Howard"
     ],
     "SF": [
+      "Naji Marshall",
       "Zaccharie Risacher",
       "Tarik Biberovic",
       "__SEPARATOR__",
@@ -254,14 +256,13 @@
     ],
     "PF": [
       "Morez Johnson",
-      "Naji Marshall",
       "__SEPARATOR__",
       "PJ Washington",
       "Tobi Lawal"
     ],
     "C": [
-      "Santiago Aldama",
       "Moussa Cisse",
+      "Santiago Aldama",
       "__SEPARATOR__",
       "Daniel Gafford",
       "Dereck Lively"
