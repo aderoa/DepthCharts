@@ -210,13 +210,14 @@
       "Sam Merrill",
       "Meleek Thomas",
       "Norchad Omier",
-      "Jaylon Tyson",
+      "__SPACER__",
+      "__SPACER__",
       "__SEPARATOR__"
     ],
     "PF": [
       "Peyton Watson",
+      "Jaylon Tyson",
       "Ernest Udeh",
-      "__SPACER__",
       "__SEPARATOR__",
       "Nae'Qwan Tomlin"
     ],
@@ -224,7 +225,6 @@
       "Evan Mobley",
       "Thomas Bryant",
       "Khalifa Diop",
-      "__SPACER__",
       "__SPACER__",
       "__SEPARATOR__",
       "Jarrett Allen"
