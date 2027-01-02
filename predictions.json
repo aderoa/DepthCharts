@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:02:56.863Z",
+  "generated_at": "2027-01-02T18:26:54.882Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -11,24 +11,24 @@
       },
       "bench": {
         "PG": [
+          "CJ McCollum",
           "RayJ Dennis",
           "Aaron Wiggins"
         ],
         "SG": [
-          "CJ McCollum",
+          "Jalen Wilson",
           "Jalen Johnson"
         ],
         "SF": [
-          "Jalen Wilson",
+          "Dorian Finney-Smith",
           "Corey Kispert"
         ],
         "PF": [
-          "Dorian Finney-Smith",
+          "Zuby Ejiofor",
           "Asa Newell",
           "Mouhamed Gueye"
         ],
         "C": [
-          "Zuby Ejiofor",
           "Rafael Castro",
           "Jock Landale",
           "Henri Veesaar"
