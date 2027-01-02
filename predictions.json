@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:03:31.677Z",
+  "generated_at": "2027-01-02T17:03:36.689Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -11,15 +11,15 @@
       },
       "bench": {
         "PG": [
-          "CJ McCollum",
           "RayJ Dennis",
           "Aaron Wiggins"
         ],
         "SG": [
-          "Jalen Wilson",
+          "CJ McCollum",
           "Jalen Johnson"
         ],
         "SF": [
+          "Jalen Wilson",
           "Corey Kispert"
         ],
         "PF": [
