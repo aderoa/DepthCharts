@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:02:51.734Z",
+  "generated_at": "2027-01-02T18:02:54.271Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -228,11 +228,11 @@
         ],
         "PF": [
           "Santiago Aldama",
-          "PJ Washington",
-          "Tobi Lawal"
+          "PJ Washington"
         ],
         "C": [
           "Moussa Cisse",
+          "Tobi Lawal",
           "Dereck Lively"
         ]
       }
