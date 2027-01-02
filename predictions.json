@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:03:36.689Z",
+  "generated_at": "2027-01-02T17:03:41.938Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -123,17 +123,16 @@
         ],
         "SF": [
           "Tidjane Salaun",
-          "Liam McNeeley",
-          "Lajae Jones"
+          "Liam McNeeley"
         ],
         "PF": [
           "Grant Williams",
-          "Royce O'Neale",
-          "PJ Hall"
+          "Royce O'Neale"
         ],
         "C": [
-          "Ryan Kalkbrenner",
-          "Hannes Steinbach"
+          "Hannes Steinbach",
+          "PJ Hall",
+          "Ryan Kalkbrenner"
         ]
       }
     },
