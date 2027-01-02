@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:03:41.938Z",
+  "generated_at": "2027-01-02T17:04:09.353Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -615,8 +615,8 @@
       "bench": {
         "PG": [
           "Terance Mann",
-          "Jaron Pierre",
-          "Herb Jones"
+          "Herb Jones",
+          "Jaron Pierre"
         ],
         "SG": [
           "Bennedict Mathurin",
@@ -624,18 +624,17 @@
           "Michael Porter"
         ],
         "SF": [
-          "Saddiq Bey",
-          "Julian Reese",
-          "Trey Kaufman-Renn"
+          "Saddiq Bey"
         ],
         "PF": [
           "Trendon Watford",
           "Karlo Matkovic",
-          "Malik Dia"
+          "Julian Reese"
         ],
         "C": [
           "Yves Missi",
-          "DeAndre Jordan"
+          "DeAndre Jordan",
+          "Malik Dia"
         ]
       }
     },
