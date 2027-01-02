@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:06:49.324Z",
+  "generated_at": "2027-01-02T02:10:28.869Z",
   "teams": {
     "ATL": {
       "starters": {
@@ -249,14 +249,14 @@
       "bench": {
         "PG": [
           "Ryan Nembhard",
-          "Tyus Jones"
+          "Tyus Jones",
+          "Kris Dunn"
         ],
         "SG": [
-          "Kris Dunn",
+          "Julian Strawther",
           "Spencer Jones"
         ],
         "SF": [
-          "Julian Strawther",
           "Alpha Diallo",
           "Derrick Jones"
         ],
